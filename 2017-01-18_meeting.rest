@@ -25,6 +25,7 @@ Agenda
 #. Michael: Update about CTF implementation (code stub for Edwin to work on).
 #. Michael: Scalable benchmark (about to start working on it).
 #. Michael: Update about FMI-QSS.
+#. DOE peer-review: Slides are due to DOE by Feb. 27.
 
 Participants
 ============
