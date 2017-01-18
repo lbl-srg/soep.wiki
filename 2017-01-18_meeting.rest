@@ -50,7 +50,10 @@ that ORNL started building. Mark said that the model is close to be ready.
 Michael prefers to start with 1 zone model to keep it simple, to faster debug in case of differences between
 E+ and Modelica, and also because work on QSS and the heat conduction needs to progress before we can look
 at computing performance.
-Mark said that for the next FY, we need larger models. Michael agrees.
+Mark said that some OpenStudio design work requires multiple zone.
+Michael said we could run them in parallel, but focus the translation first on a simple
+1 zone model to make sure we get this right before adding complexity and increasing computing time.
+Mark said that for the next FY, we need larger models for users. Michael agrees.
 
 Kyle said he will work on an OS measure to see how to 'pre-package' higher level components.
 We will discuss this on the next call with the intent to iterate on what information should be
