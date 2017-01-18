@@ -30,10 +30,9 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Mark Adams
 | Kyle Benne
+| David Blum
 | Edwin Lee
 | Thierry Nouidui
 | Amir Roth
@@ -42,17 +41,62 @@ Participants
 Minutes
 =======
 
-xxx
+Minimum viable product
+----------------------
 
+Dave showed slides with first steps in model for minimum viable product.
+We will first focus on a single zone VAV system, and later in the fiscal year also use a 5 zone VAV system
+that ORNL started building. Mark said that the model is close to be ready.
+Michael prefers to start with 1 zone model to keep it simple, to faster debug in case of differences between
+E+ and Modelica, and also because work on QSS and the heat conduction needs to progress before we can look
+at computing performance.
+Mark said that for the next FY, we need larger models. Michael agrees.
+
+Kyle said he will work on an OS measure to see how to 'pre-package' higher level components.
+We will discuss this on the next call with the intent to iterate on what information should be
+put in OS vs. Modelica vs. generated from Modelica.
+Michael said that there are two aspect: (i) what parameters and variables to expose to the user (and
+with what name), and (ii) what prepackaged system model (such as a VAV system for N zones and
+replaceable components) to expose to the user.
+
+CTF implementation
+------------------
+
+Michael showed the Modelica and C stub for the CTF implementation.
+Edwin started working on an implementation in a separate github repository. He said that in CTF,
+taking `Q_flow` as an input and computing `T` would require an iteration because CTF
+are set up to take `T` as an input and output `Q_flow`. 
+Michael prefers to use `T` as an output, as otherwise, the radiation network will need to be solved iteratively
+for the temperature (involving all surfaces).
+Edwin will look into using the Periodic Response Factor method which may be better applicable than CTF
+because it outputs `T`.
+
+Before implementation, Edwin will estimate the number of operations (multiplications and additions) for the
+Periodic Response Factor method and compare it against a finite difference method to
+see how much performance improvement is realistic.
+
+Scalable benchmark model
+------------------------
+
+LBNL will start setting up a model with `N` rooms that will be used to test how the computations scale.
+Currently, there is no such test case in E+.
+
+FMI-QSS
+-------
+
+Work is progressing on implementing QSS. Next is to see how to package a Modelica generated FMU
+as an FMU that contains the QSS solver.
 
 Previous action items
 =====================
 
-#. Kyle to set up a Slack channel.
-#. Michael to set up future meetings.
 #. Michael to work on small prototypical building in Modelica.
 #. Kyle to work on a measure for minimum viable product.
 #. Mark to rescope ORNL FY 17 work.
 
 New action items
 ================
+
+#. Dave to add VAV model to 1 zone test case.
+#. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
+
