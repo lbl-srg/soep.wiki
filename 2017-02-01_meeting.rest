@@ -26,6 +26,7 @@ Agenda
 #. Edwin: Update about heat conduction implementation.
 #. Michael: Scalable benchmark.
 #. Michael: Update about FMI-QSS.
+#. Michael O'Keefe: Documentation/Meta-data Generation Tool Support (see proposal `here <https://github.com/lbl-srg/soep/wiki/Feature-Specification:-Documentation-Processing-System>`_)
 #. DOE peer-review: Slides are due to DOE by Feb. 27.
 
 Participants
@@ -40,6 +41,7 @@ Participants
 | Thierry Nouidui
 | Amir Roth
 | Michael Wetter
+| Michael O'Keefe
 
 Minutes
 =======
