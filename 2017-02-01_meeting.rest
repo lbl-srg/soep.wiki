@@ -36,8 +36,8 @@ Participants
 
 | Mark Adams
 | Kyle Benne
-| David Blum
-| Edwin Lee
+| Ozgur Ozmen
+| Michael O'Keefe
 | Thierry Nouidui
 | Amir Roth
 | Michael Wetter
@@ -46,25 +46,57 @@ Participants
 Minutes
 =======
 
+OpenStudio API
+--------------
+
+Kyle presented two approaches for designing the API 
+for the OpenStudio to Modelica integration.
+The first approach is a 'type' safe approach which is currently 
+used in OpenStudio. In this approach, types of components or 
+subcomponents Modelica models are predefined. 
+This approach has the drawback that it is hard to maintain.
+The second approach is a a 'dynamic' approach where types are defined 
+on the fly based on Modelica models. 
+The second approach is more promising and will be used for the prototype.
+Details about the two approaches are at https://github.com/lbl-srg/soep/blob/master/example_api.rb
+Kyle raised the issues of combining sub-component models into 
+systems to ease the use of the library by energy modellers.
+
 Minimum viable product
 ----------------------
 
-xxx
+Work is in progress to develop a single zone model with a VAV system.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin out sick/ nothing to report
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Michael started working on a scalable benchmark. 
+The reference model used the BESTEST geometry with 
+modified material data taken from the medium office building. 
+The scaling of the benchmark will be done in Modelica.
+
 
 FMI-QSS
 -------
 
-xxx
+Stuart is working on integrating an FMI interface in the QSS solver.
+
+Documentation
+-------------
+
+Michael O presented the work intended to be done at BigLadder. 
+He raised several concerns which will be addressed offline.
+The issues raised are compiled `here <https://github.com/lbl-srg/soep/wiki/Feature-Specification:-Documentation-Processing-System>`_.
+
+DOE peer review
+---------------
+
+All should be thinking and preparing slides for the DOE peer review. 
 
 Previous action items
 =====================
@@ -77,4 +109,6 @@ Previous action items
 New action items
 ================
 
+#. Michael will send a JModelica docker file to the group.
+#. Kyle and Michael O will be meeting to discuss the work to be done at BigLadder.
 
