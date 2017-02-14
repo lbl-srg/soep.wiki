@@ -1,5 +1,7 @@
 # Feature Specification: Documentation Processing System
 
+This material has been [integrated into the design document](https://lbl-srg.github.io/soep/softwareArchitecture.html#automated-documentation-ast-support-tool). That material supersedes this material. This wiki has been left for historical purposes.
+
 ## Background 
 
 Big Ladder Software has been contracted by the National Renewable Energy Laboratory to work on "SOEP Automated Documentation Support". Big Ladder has a deliverable due February 10, 2017 titled: "Design describing agreed-upon workflow, toolchain and process to generate automated SOEP documentation". The write-up from our subcontract is as follows:
