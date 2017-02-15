@@ -1,6 +1,6 @@
 # Feature Specification: Documentation Processing System
 
-This material has been [integrated into the design document](https://lbl-srg.github.io/soep/softwareArchitecture.html#automated-documentation-ast-support-tool). That material supersedes this material. This wiki has been left for historical purposes.
+This material has been [integrated into the design document](https://github.com/lbl-srg/soep/blob/master/doc-design/source/automatedDocAstTool.rst). That material supersedes this material. This wiki has been left for historical purposes.
 
 ## Background 
 
