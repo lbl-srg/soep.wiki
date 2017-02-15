@@ -21,7 +21,7 @@ Or Telephone:
 Agenda
 ------
 
-#. DOE peer-review: Finish slides by Feb. 22 (dry-run on 23rd, due to DOE 27th)
+#. DOE peer-review: Finish slides by Feb. 21 (dry-run on 22rd, due to DOE 27th)
 #. Kyle: Example OS measure, discussion on how to develop OS-Modelica API.
 #. David: Setup for "minimum viable product" with an end-to-end demonstration for a 1 zone model and an idealized system.
 #. Edwin: Update about heat conduction implementation.
