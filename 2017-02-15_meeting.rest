@@ -37,8 +37,9 @@ Participants
 
 | Mark Adams
 | Kyle Benne
-| Ozgur Ozmen
+| David Blum
 | Thierry Nouidui
+| Edwin Lee
 | Amir Roth
 | Michael Wetter
 | Michael O'Keefe
@@ -49,37 +50,45 @@ Minutes
 DOE peer review
 ---------------
 
-xxx
+All should be ready to send slides for the DOE peer review.
 
 OpenStudio API
 --------------
 
-xxx
+Kyle has been working on testing the packaging of JModelica as an executable.
+He will be working on the OpenStudio API this week.
 
 Minimum viable product
 ----------------------
 
-xxx
+David is working on the single zone model. He is using the BESTEST model.
 
 Heat conduction implementation
 ------------------------------
-
-xxx
+Edwin will be working on the CTF in the next days.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Jianjun, a new hire, will work on the benchmark model.
 
 FMI-QSS
 -------
 
-xxx
+Stuart might have a version of the standalone FMI/QSS solver ready for the peer review.
 
 Documentation
 -------------
 
-xxx
+Michael O' Keefe had a meeting with Mark Adams. 
+It is not clear whether we will be using the commercial or open source version of the
+Optimica Compiler Toolset (OCT).
+
+General
+-------
+
+Michael Wetter met with Modelon which might be willing to license the commercial version of the Optimica Compiler Toolset to LBNL for a fee.
+The key benefits of OCT are high level functions to Abstract Syntax Tree, Access to analytic Jacobian, advanced steady state solvers.
 
 
 Previous action items
@@ -92,5 +101,7 @@ Previous action items
 
 New action items
 ================
+
+#. All to work on preparing slides for the peer review.
 
 
