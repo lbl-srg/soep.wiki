@@ -87,7 +87,7 @@ Optimica Compiler Toolset (OCT).
 General
 -------
 
-Michael Wetter met with Modelon which might be willing to license the commercial version of the Optimica Compiler Toolset to LBNL for a fee.
+Michael Wetter met with Modelon in Lund (Sweden) which might be willing to license the commercial version of the Optimica Compiler Toolset to LBNL for a fee.
 The key benefits of OCT are high level functions to Abstract Syntax Tree, Access to analytic Jacobian, advanced steady state solvers.
 
 
