@@ -54,32 +54,32 @@ xxx
 Minimum viable product
 ----------------------
 
-xxx.
+xxx
 
 Heat conduction implementation
 ------------------------------
 
-xxx.
+xxx
 
 Scalable benchmark model
 ------------------------
 
-xxx.
+xxx
 
 FMI-QSS
 -------
 
-xxx.
+xxx
 
 Documentation
 -------------
 
-xxx.
+xxx
 
 General
 -------
 
-xxx.
+xxx
 
 
 Previous action items
