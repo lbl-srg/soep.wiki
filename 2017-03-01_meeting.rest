@@ -21,65 +21,79 @@ Or Telephone:
 Agenda
 ------
 
-#. Kyle: Example OS measure, discussion on how to develop OS-Modelica API.
 #. David: Setup for "minimum viable product" with an end-to-end demonstration for a 1 zone model and an idealized system.
 #. Edwin: Update about heat conduction implementation.
 #. Michael: Scalable benchmark.
 #. Thierry: Update about FMI-QSS.
 #. Michael O'Keefe: Documentation/Meta-data Generation Tool Support (see proposal `here <https://github.com/lbl-srg/soep/blob/master/doc-design/source/automatedDocAstTool.rst>`_)
-
+#. Kyle: Example OS measure, discussion on how to develop OS-Modelica API.
+#. Other items
 
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
 | Kyle Benne
 | David Blum
-| Thierry Nouidui
-| Edwin Lee
 | Amir Roth
 | Michael Wetter
 | Michael O'Keefe
+| Joshua New
 
 Minutes
 =======
 
-OpenStudio API
---------------
-
-xxx
-
 Minimum viable product
 ----------------------
 
-xxx
+Dave made BESTEST model with ideal air and with VAV single zone
+with DX coil and heating coil. Has similar annual energy use between
+Modelica and OS generated E+.
+Next is adding mixing box and economizer control, and look at simulation
+time reduction.
+
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+No update.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+In progress.
 
 FMI-QSS
 -------
 
-xxx
+QSS1 works with a Dymola for BESTEST 600FF.
+Next is supporting QSS2 and hybrid systems, and optimization
+of getting derivatives.
 
 Documentation
 -------------
 
-xxx
+Michael O. works on how to flag changes in Buildings library.
+Waits for documentation of OCT API.
+
+Main focus now is on coil modeling.
+
+OpenStudio API
+--------------
+
+Kyle got OCT info from Christian Andersson.
+Christian will send an eval license to Kyle for OCT
+once he has Kyle's mac address.
+Kyle will ask for eval license for Michael O. too.
+
+Modelon wants their OCT code obfuscated.
+Kyle does not see a technical problem with obfuscating the code.
+
 
 General
 -------
 
-xxx
+Michael submitted slides for peer-review.
 
 
 Previous action items
@@ -88,7 +102,6 @@ Previous action items
 #. Michael to work on small prototypical building in Modelica.
 #. Dave to add VAV model to 1 zone test case.
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
-#. Kyle and Michael O will be meeting to discuss the work to be done at BigLadder.
 
 New action items
 ================
