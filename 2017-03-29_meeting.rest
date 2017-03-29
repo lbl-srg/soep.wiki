@@ -32,7 +32,13 @@ Agenda
 Participants
 ============
 
-| xxx
+| Ozgur
+| Thierry
+| Dave
+| Jianjun
+| Kyle
+| Mark
+| Michael
 
 Minutes
 =======
@@ -40,45 +46,66 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxxx
+Dave added mixing box, time varying internal loads and set point schedule.
+Both models give similar results.
+Now works on performance improvement.
+With outdoor mixing, heating and cooling coil, E+ FD takes 35 s,
+Modelica w. dassl 1E-4 takes 200 s. Radau is about 400 s.
 
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Is moving along, but Edwin is on travel today.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Jianjun profiled translation and computing time with JModelica
+and scalable model.
+JModelica scales linear in number of rooms
+if sufficient JV memory is available.
+10GB needed for 100 room, hence need to work on better memory management
+or parallel translation or use of precompiled code.
 
 FMI-QSS
 -------
 
-xxx
+Stuart added capability to import FMU-ME.
+First benchmarks started.
+Proposal developed for sparse FMU evaluation, to be discusses and
+implemented by Modelon. If proposal is efficient in JModelica, will
+be proposed to FMI committee.
 
 Documentation
 -------------
 
-xxx
+No update, Michael K. on travel.
 
 OpenStudio API
 --------------
 
-xxx
+No activity as Kyle worked on packaging.
+
+Packaging
+---------
+
+Kyle made an executable that packs JVM and JModelica compiler.
+Implemented C bindings for JModelica compiler.
+Currently works on dependencies of JVM.
 
 
 General
 -------
 
-xxx
+Need to discuss with Modelon whether PyFMI can be used with C++ or Java only,
+to avoid having to ship Python.
 
 
 New action items
 ================
 
-Prepare peer-review.
+None.
 
 Previous action items
 =====================
