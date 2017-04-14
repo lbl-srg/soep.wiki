@@ -21,6 +21,7 @@ Or Telephone:
 Agenda
 ------
 
+#. Previous action items.
 #. David: Setup for "minimum viable product" with an end-to-end demonstration for a 1 zone model and an idealized system.
 #. Edwin: Update about heat conduction implementation.
 #. Michael/Jianjun: Scalable benchmark.
@@ -32,7 +33,12 @@ Agenda
 Participants
 ============
 
-| xxxx
+| Mark Adams
+| Michael O'Keefe
+| David Blum
+| Thierry Nouidui
+| Kyle Benne
+| Michael Wetter
 
 Minutes
 =======
@@ -40,49 +46,61 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxx
+Dave added chiller to VAV single zone model.
+Model exists in OS and Modelica, about 2 to 3% difference in annual energy.
+Next, an economizer control will be added.
+
+Also, worked on using FMI containers for HVAC and room. This will also
+add in decomposing the model for separate compilation of HVAC and building.
 
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+No update.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Jianjun shared files with Modelon who will analyze the results further.
+Now works on adding heat gains and VAV system.
 
 FMI-QSS
 -------
 
-xxx
+Work is continuing in handling state events.
 
 Documentation
 -------------
 
-xxx
+Design docs have been updated to define what the public library API will
+be for change detection.
+Michael O'Keefe asks for side meeting to discuss what items to work on next.
 
 OpenStudio API
 --------------
 
-xxx
+No update.
 
 Packaging
 ---------
 
-xxx
+No update (from Kyle).
+Python will be in minimum viable product, but could be removed in 2 to 3 years.
+The rational is that working on performance has higher priority than ease
+of packaging and footprint. Funds will be used in subsequent year to remove Python
+dependency.
 
 General
 -------
 
-xxx
+No update.
 
 
 New action items
 ================
 
-None.
+#. Michael to schedule call with Christian and Kyle regarding minimum distributable.
 
 Previous action items
 =====================
