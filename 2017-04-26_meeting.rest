@@ -48,37 +48,49 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxx
+Dave added economizer control. Cooling and heating energy differs.
+Need to investigate how E+ controls economizer, probably due to mixed air temperature
+setpoint.
+Models are on SOEP repository.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+No update.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Added internal heat gain to zones. Added different zone orientations.
+Added ideal HVAC system. Next, will add fan and VAV damper control.
 
 FMI-QSS
 -------
 
-xxx
+Working on state event detection, no new update.
 
 Documentation
 -------------
 
-xxx
+Sketch out how to expose Buildings API for consumption by OS,
+e.g., what models should be exposed, what parameters are exposed (with what name).
+From there will be mapped to json or xml.
+Start with small model that has 3 to 4 components.
+OS code will be in C++.
+Should have side call with Kyle.
 
 OpenStudio API
 --------------
 
-xxx
+Java part ideally should be isolated with C++ wrapper.
 
 Packaging
 ---------
 
-xxx
+Developed self-contained executable that has JModelica and Java in it and compiles a Modelica model.
+Solver is not yet included.
+Demonstrated packaged self-contained executable that compiles .mo and calls
+FMI functions.
 
 General
 -------
@@ -89,10 +101,10 @@ No update.
 New action items
 ================
 
+None.
+
 Previous action items
 =====================
 
 #. Michael to schedule call with Christian and Kyle regarding minimum distributable.
-#. Michael to work on small prototypical building in Modelica.
-#. Dave to add VAV model to 1 zone test case.
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
