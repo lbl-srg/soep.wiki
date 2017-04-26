@@ -33,13 +33,13 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
-| Mark Adams
 | Michael O'Keefe
 | David Blum
+| Jianjun Hu
 | Thierry Nouidui
 | Kyle Benne
+| Ozgur Ozmen
+| Amir Roth
 | Michael Wetter
 
 Minutes
