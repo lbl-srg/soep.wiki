@@ -23,7 +23,7 @@ Agenda
 
 #. Previous action items.
 #. David: Setup for "minimum viable product" with an end-to-end demonstration for a 1 zone model and an idealized system.
-# Mark: OS to Modelica translation.
+#. Mark: OS to Modelica translation.
 #. Edwin: Update about heat conduction implementation.
 #. Michael: Buildings API.
 #. Michael/Jianjun: Scalable benchmark.
