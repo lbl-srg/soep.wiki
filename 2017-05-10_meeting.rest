@@ -35,15 +35,12 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Michael O'Keefe
 | David Blum
 | Jianjun Hu
-| Thierry Nouidui
-| Kyle Benne
-| Ozgur Ozmen
-| Amir Roth
+| Michael O'Keefe
+| Mark Adams
+| Edwin Lee
 | Michael Wetter
 
 Minutes
@@ -52,42 +49,67 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxx
+Dave works on fan energy discrepancy for single zone VAV. Reason is the E+ has higher supply air temperature
+leading to twice higher fan energy consumption.
+Discussions with E+ help desk are ongoing, not clear based on documentation how E+ controls system.
+
+A change to the Modelica fan model is close to completion. This change will allow avoiding algebraic loops
+that are caused in systems in which the fan static pressure is reset based on a measurement
+in the duct distribution downstream of the fan.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin didn't have much time to work on it.
+Best would be to use Spitlers's periodic transfer function approach.
+Edwin will have more time in June, but will do some more time before that.
+Michael said this will be critical for simulation time benchmarking
+as heat conduction leads to large computing time due to O(n^3) scaling.
 
 Buildings API
 -------------
 
-xxx
+Michael W. presented two outlines for library adaption.
+Michael O said a 3rd approach would be a text based template that generates the .mo file.
+
+Michael O presented JModelica-parsed AST for mover. This is well along.
+
+Next would be to further design and discuss among Michaels and with Kyle.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Jianjun reports that first version is finished, has vectorized VAV model with different internal
+heat gain, start points and magnitudes.
+Tested it in Dymola and JModelica.
+
+Now works on Python code to test translation and simulation time,
+then will work on QSS coupling when QSS becomes available.
 
 FMI-QSS
 -------
 
-xxx
+Work ongoing on zero crossing and state event detection, hopes to
+wrap it up this week.
 
 Documentation
 -------------
 
-xxx
+Presented demo for parsing AST of Buildings library.
+AST parser is based on Java.
 
 OpenStudio API
 --------------
 
-xxx.
+Mark needs to touch base with Kyle to design and develop parser
+that uses Michael O' AST.
 
 Packaging
 ---------
 
-xxx
+Last week Kyle and Michael had a talk with Modelon (Christian Winther and Hubertus Tummescheit).
+For now, we will need to ship Python, but this could be revisit in a year or two.
+Currently, we will need Python to prototype and implement the master algorithm.
 
 General
 -------
@@ -103,5 +125,4 @@ None.
 Previous action items
 =====================
 
-#. Michael to schedule call with Christian and Kyle regarding minimum distributable.
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
