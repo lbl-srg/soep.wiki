@@ -37,12 +37,13 @@ Participants
 
 *to be updated*
 
-| Michael O'Keefe
+| Mark Adams
+| Kyle Benne
 | David Blum
 | Jianjun Hu
+| Thierry Nouidui
 | Michael O'Keefe
-| Mark Adams
-| Edwin Lee
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -51,42 +52,59 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxx
+Work continued on determining the differences in economizer control
+between E+ and Modelica. It is not entirely clear how EnergyPlus controls
+the economizer.
+
+OS to Modelica translation
+--------------------------
+
+Start out with a toy problem with 2 pressure sources and flow resistance.
+Michael to point to a toy problem.
+
+Need to start working on VAV template translation, and linking it up
+to envelop model. Dampers most likely in separate template or instantiated
+as individual components.
+LBL to work on VAV template.
+
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+No update, Edwin on the move, will work afterwards on it.
 
 Buildings API
 -------------
 
-xxx
+Michael W. to work on refactoring of Buildings library.
+
+Michael O'Keefe developed Java-based parser for Modelica AST.
+2 CLI: One that outputs json-formated information about the class.
+Another that looks into non-backward compatible changes.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Tested up to 21 zones including HVAC system.
+Wrote script to extract time of translation steps.
+Most time consuming is flattening, then instantiation and compilation.
+Next need to share with Modelon and work on copying it to scalable benchmark suite
+of Francesco Casella.
 
 FMI-QSS
 -------
 
-xxx
-
-Documentation
--------------
-
-xxx
-
-OpenStudio API
---------------
-
-xxx
+Implemented first version of zero crossing in stand-alone solver.
+Identified limitations of FMI API that may degrade performance of QSS.
+Thierry to compile new requirements and communicate to Modelon.
 
 Packaging
 ---------
 
-xxx
+Further developed and can now simulate bouncing ball.
+Next try to simulate
+Buildings.Fluid.HeatExchangers.Ground.Boreholes.Examples.UTube
+which uses a C function.
 
 General
 -------
@@ -97,9 +115,13 @@ No update.
 New action items
 ================
 
-None.
+#. Michael W. to work on template for VAV model.
+#. Jianjun to share benchmark with Modelon.
+#. Thierry to compile new requirements for FMI-QSS and coordinate with Stuart and Modelon.
+
 
 Previous action items
 =====================
 
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
+#. Edwin to work on CTF implementation.
