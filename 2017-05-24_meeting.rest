@@ -35,8 +35,6 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
 | Kyle Benne
 | David Blum
