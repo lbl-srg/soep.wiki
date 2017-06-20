@@ -1,0 +1,98 @@
+SOEP Coordination meeting
+=========================
+
+Date: June 22, 2017, 10am-11am Pacific Times
+
+The purpose of this meeting is to coordinate the Modelica OS integration for SOEP.
+
+
+Meeting information
+-------------------
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/my/mwetter
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+Agenda
+------
+
+#. Previous action items.
+#. Progress and next steps towards minimum viable product.
+#. Mark: OS to Modelica translation.
+#. Edwin: Update about heat conduction implementation.
+#. Michael: Buildings API.
+#. Michael/Jianjun: Scalable benchmark.
+#. Thierry: Update about FMI-QSS.
+#. Michael O'Keefe: Documentation/Meta-data Generation Tool Support
+#. Kyle: Example OS measure.
+#. Other items
+
+Participants
+============
+
+| xxx
+
+Minutes
+=======
+
+Minimum viable product
+----------------------
+
+By 8/30/17, need to "Successfully prototyped robustness,	
+accuracy, and runtime of Modelica-based HVAC simulation
+linked to OpenStudio" with criteria "Can translate an OpenStudio model to Modelica, simulate it, and read results back to OpenStudio".
+
+OS to Modelica translation
+--------------------------
+
+xxx
+
+Heat conduction implementation
+------------------------------
+
+xxx
+
+Buildings API
+-------------
+
+xxx
+
+Scalable benchmark model
+------------------------
+
+xxx
+
+FMI-QSS
+-------
+
+xxx
+
+Packaging
+---------
+
+xxx
+
+General
+-------
+
+No update.
+
+
+New action items
+================
+
+xxx
+
+Previous action items
+=====================
+
+#. Michael W. to work on template for VAV model.
+#. Jianjun to share benchmark with Modelon.
+#. Thierry to compile new requirements for FMI-QSS and coordinate with Stuart and Modelon.
+#. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
+#. Edwin to work on CTF implementation.
