@@ -35,7 +35,13 @@ Agenda
 Participants
 ============
 
-| xxx
+| Mark Adams
+| Edwin Lee
+| Jianjun Hu
+| Dave Blum
+| Michael O'Keefe
+| Michael Wetter
+| Amir Roth
 
 Minutes
 =======
@@ -43,39 +49,58 @@ Minutes
 Minimum viable product
 ----------------------
 
-By 8/30/17, need to "Successfully prototyped robustness,	
+By 8/30/17, need to "Successfully prototyped robustness,
 accuracy, and runtime of Modelica-based HVAC simulation
 linked to OpenStudio" with criteria "Can translate an OpenStudio model to Modelica, simulate it, and read results back to OpenStudio".
+
+Mark said that ORNL has this milestone in mid September.
+
+Amir to check what date we should use collectively.
+
+Michael to schedule a call next week with Kyle, Michael, Edwin, Mark about OS to Modelica translation.
 
 OS to Modelica translation
 --------------------------
 
-xxx
+Single zone VAV system is available at
+Buildings.Air.Systems.SingleZone.VAV.Examples.ChillerDXHeatingEconomizer
+on the master of https://github.com/lbl-srg/modelica-buildings
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin discussed it with Spitler. Thinks it is doable to reformulate heat conduction
+to take as input the heat flow rate and produce as output the surface temperature.
+Should have a report by next meeting.
+Current implementation is in Python to speed up development, afterwards
+can move code to Modelica.
 
 Buildings API
 -------------
 
-xxx
+Michael O'Keefe delivered it to NREL.
+Kyle has access to this private repo.
+Michael O'Keefe to follow up with Luigi.
+
+Jianjun is looking into ANTLR parser, which only has Java dependency.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Models are ready to merge to master branch.
+Jianjun to test performance with latest JModelica versus latest release.
 
 FMI-QSS
 -------
 
-xxx
+Work on state event with multiple when branches is ongoing.
+
+CI setup with FMU coupled to QSS is next.
 
 Packaging
 ---------
 
-xxx
+No update.
 
 General
 -------
@@ -86,12 +111,13 @@ No update.
 New action items
 ================
 
-xxx
+#. Amir to check whether minimum viable product go/no-go date
+   is 8/30 (as in LBNL AOP) or 9/15 (as in ORNL AOP).
+#. Jianjun to make pull request for scaleable benchmark models.
 
 Previous action items
 =====================
 
-#. Michael W. to work on template for VAV model.
 #. Jianjun to share benchmark with Modelon.
 #. Thierry to compile new requirements for FMI-QSS and coordinate with Stuart and Modelon.
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
