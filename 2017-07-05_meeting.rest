@@ -55,6 +55,8 @@ On hold.
 Amir to check whether legacy E+ room heat balance or Modelica room heat balance
 should be worked on until the end of the fiscal year.
 
+Amir requested that 8/31 milestone is removed from sharepoint.
+
 OS to Modelica translation
 --------------------------
 
