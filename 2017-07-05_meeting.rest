@@ -1,7 +1,7 @@
 SOEP Coordination meeting
 =========================
 
-Date: June 28, 2017, 10am-11am Pacific Times
+Date: July 5, 2017, 10am-11am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica OS integration for SOEP.
 
@@ -37,8 +37,10 @@ Participants
 ============
 
 | Mark Adams
+| Kyle Bennet
 | Edwin Lee
 | Jianjun Hu
+| Michael O'Keefe
 | Michael Wetter
 | Amir Roth
 
@@ -48,46 +50,61 @@ Minutes
 Minimum viable product
 ----------------------
 
-xxx
+On hold.
+
+Amir to check whether legacy E+ room heat balance or Modelica room heat balance
+should be worked on until the end of the fiscal year.
 
 OS to Modelica translation
 --------------------------
 
-xxx
+On hold/no activity.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Worked up testbed to compute response factors.
+
+Both sides of heat balance shall take as input heat flow rate
+and as output produce surface temperatures.
 
 Buildings API
 -------------
 
-xxx
+Michael O'Keefe updated parser to get all annotations to json.
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Modelon reduced memory requirements.
+
+Modelica code needs to be cleaned up and then merged to master.
 
 FMI-QSS
 -------
 
-xxx
+Thierry and Stuart to set up small test cases to verify correctness of results.
+Setting up regression testing is ongoing.
+Able to run with QSS modified FMUs (that adds xml information, while keeping the dll).
+
 
 Packaging
 ---------
 
-xxx
+This is ready to be integrated.
+
+Additional work will be needed when master algorithm is clear/further developed,
+and when pieces of E+ to be included are clear.
 
 General
 -------
 
-xxx
+No updates.
 
 New action items
 ================
 
+None.
 
 Previous action items
 =====================
@@ -97,7 +114,6 @@ Previous action items
 #. Amir to check whether minimum viable product go/no-go date
    is 8/30 (as in LBNL AOP) or 9/15 (as in ORNL AOP).
 #. Jianjun to make pull request for scaleable benchmark models.
-#. Jianjun to share benchmark with Modelon.
-#. Thierry to compile new requirements for FMI-QSS and coordinate with Stuart and Modelon.
+#. Thierry to compile new requirements for FMI-QSS and coordinate with Modelon.
 #. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
 #. Edwin to work on CTF implementation.
