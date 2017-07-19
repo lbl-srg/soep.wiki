@@ -35,9 +35,8 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Mark Adams
+| Dave Blum
 | Kyle Bennet
 | Edwin Lee
 | Jianjun Hu
@@ -51,44 +50,57 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+Kyle and Mark to work on room refactoring, OK for Amir.
+
+Kyle commented out all calls to HVAC, airflow network and sizing.
+Code is on his kbenne github account.
+It appears that all idf files are working as free floating.
+
+Next will be to make nodes working and working towards API
+from Spring 2016.
+
+Edwin to discuss with Kyle whether access to nodes is really needed.
 
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Set up library for response factors based on temperature impulse,
+as base line for reversing causality.
+Next will be to put heat flux impulse and then look at temperature
+response.
 
 OS to Modelica translation
 --------------------------
 
-xxx
+No activity because of refocus on refactoring.
 
 Buildings API
 -------------
 
-xxx
+Jianjun works on parsing with ANTLR that will be used
+to extract annotations.
+
 
 Scalable benchmark model
 ------------------------
 
-xxx
+Pull request was issued. Needs review.
 
 FMI-QSS
 -------
 
-xxx
-
+No activity/update.
 
 General
 -------
 
-xxx
+From now on, start meeting at 8:15 to 9:00.
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
@@ -96,8 +108,6 @@ Previous action items
 #. Amir to decide on whether Kyle and Mark should work on room model
    refactoring.
 #. Amir to check whether minimum viable product go/no-go date
-   is 8/30 (as in LBNL AOP) or 9/15 (as in ORNL AOP).
-#. Jianjun to make pull request for scaleable benchmark models.
+   is 8/30 (as in LBNL AOP) or 9/15 (as in ORNL AOP). -- This has been removed from sharepoint.
+#. Jianjun to make pull request for scaleable benchmark models. -- Pull request made, waiting for yesterday.
 #. Thierry to compile new requirements for FMI-QSS and coordinate with Modelon.
-#. Kyle to prepare OS measures in order to move forward with how to design OS-Modelica API.
-#. Edwin to work on CTF implementation.
