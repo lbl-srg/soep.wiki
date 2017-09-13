@@ -10,6 +10,7 @@ Participants
 ------------
 
 | Christian Winther
+| Hubertus Tummescheit
 | Michael Wetter
 | Stuart Mentzer
 | Thierry Nouidui
