@@ -35,12 +35,12 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Mark Adams
 | Kyle Bennet
+| David Blum
 | Jianjun Hu
 | Michael O'Keefe
+| Amir Roth
 | Michael Wetter
 
 Minutes
