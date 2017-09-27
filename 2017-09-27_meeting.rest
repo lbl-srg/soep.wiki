@@ -33,14 +33,11 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Mark Adams
 | Kyle Bennet
-| David Blum
 | Jianjun Hu
 | Michael O'Keefe
-| Amir Roth
+| Neal Kruis
 | Michael Wetter
 
 Minutes
@@ -49,29 +46,39 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+Works on putting code into installer for end-to-end MVP.
+Includes compiler and "hacky" co-simulation as demonstrated earlier.
+Works on doc for how to put this stack into an FMU with control and simulation
+thread.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin is not on call.
 
 
-OS to Modelica translation
---------------------------
+OS front-end to Modelica
+------------------------
 
-xxx
-
+On hold.
 
 FMI-QSS
 -------
 
-xxx
+Further updated the requirement document with Stuart.
+Discussions ongoing with Modelon, and then implementation
+of FMI-QSS will proceed.
+
+See also
+http://www.modelon.com/blog/articles/co-simulation-using-the-open-source-python-package-pyfmi/
+for a master algorithm specification.
+We will need to see whether we want to use directly this syntax, or use
+SSP, http://www.ep.liu.se/ecp/124/005/ecp16124005.pdf
 
 General
 -------
 
-xxx
+Buildings library release, in next few weeks.
 
 New action items
 ================
