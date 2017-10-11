@@ -36,10 +36,9 @@ Participants
 *To be updated*
 
 | Mark Adams
-| Kyle Bennet
-| Jianjun Hu
 | Michael O'Keefe
-| Neal Kruis
+| Thierry Nouidui
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -48,12 +47,15 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+Edwin is not on the call.
+
+Michael reported speed-up if radiation network is time sampled
+provided that there is other time sampling in the model.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin not on the call.
 
 
 OS front-end to Modelica
@@ -64,7 +66,11 @@ On hold.
 FMI-QSS
 -------
 
-xxx
+Specification have further been refined. One more item needs to be clarified
+for Modelon to start implementation of FMU-QSS export.
+
+Simple FMUs can already be run with the QSS solver, but the above
+changes are needed for efficiency.
 
 General
 -------
