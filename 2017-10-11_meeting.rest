@@ -33,8 +33,6 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Mark Adams
 | Michael O'Keefe
 | Thierry Nouidui
