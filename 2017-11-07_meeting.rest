@@ -34,12 +34,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
+| Jianjun Hu
 | Michael O'Keefe
 | Thierry Nouidui
 | Amir Roth
+| Marina Sofos
 | Michael Wetter
 
 Minutes
@@ -48,17 +48,18 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+Kyle not on the call
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin not on the call.
 
 Benchmark problems
 ------------------
 
-xxx
+Set up about 7 benchmark problems. Would be good to set it up so it can be
+run with the minimum viable product.
 
 
 OS front-end to Modelica
@@ -66,15 +67,25 @@ OS front-end to Modelica
 
 On hold.
 
+Need plan to develop schema driven editor and who works on implementation.
+
 FMI-QSS
 -------
 
-xxx
+Changes to make QSS efficient are shared with Modelon,
+design doc have been agreed with Modelon.
+Modelon is now scoping the work that is needed for JModelica integration.
+This will be input into next scope of work.
+
+LBL to start benchmark suite that can be used for profiling.
+
+QSS code is at https://github.com/NREL/SOEP-QSS
+
 
 General
 -------
 
-xxx
+No discussion.
 
 New action items
 ================
