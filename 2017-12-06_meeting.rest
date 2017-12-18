@@ -34,11 +34,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
 | Jianjun Hu
-| Michael O'Keefe
+| Kyle Benne
 | Thierry Nouidui
 | Amir Roth
 | Marina Sofos
@@ -50,40 +48,43 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxxx
+No activity. FMI-ME interface would expose time derivative for
+room air temperature and humidity.
+
+May need to meet around Jan for larger design of overall software stack,
+maybe in Denver.
 
 Heat conduction implementation
 ------------------------------
 
-xxx.
+Edwin not on call.
 
 Visit to Modelon
 ----------------
 
-xxx.
+Michael reported about the visit to Modelon and presented summary slides.
 
 
 OS front-end to Modelica
 ------------------------
-
-xxx
 
 Need plan to develop schema driven editor and who works on implementation.
 
 FMI-QSS
 -------
 
-xxx
+Thierry to work on testing numerics.
 
 General
 -------
 
-xxx
+Need performance metrics for compilation and simulation.
+Could use prototype buildings as a benchmark.
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
