@@ -34,14 +34,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Mark Adams
 | Jianjun Hu
 | Kyle Benne
 | Thierry Nouidui
-| Amir Roth
-| Marina Sofos
 | Michael Wetter
 
 Minutes
@@ -50,21 +45,30 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-Defined variables exchanged (physical quanties, derivatives or states).
+Defined variables exchanged (physical quantities, derivatives or states).
 Define API.
 Define linkage in master algorithm.
 
 See also https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
 
+C++ has room T (this will be changed as it is received from the master algorithm) and room dT/dt. Input to C++ are air inflow (m, h, X) from FMI (and the new
+state for the room air T).
+
+Kyle to implement static or dynamic library with C API from report so that Thierry
+can implement the FMI-ME export.
+
+Michael to integrate design into latest design doc.
+
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin is out of office, will catch up with Kyle.
 
 JSON representation
 -------------------
 
-xxx.
+Michael provided an update about the ongoing work on parsing Modelica
+to JSON.
 
 
 OS front-end to Modelica
@@ -75,17 +79,21 @@ Need plan to develop schema driven editor and who works on implementation.
 FMI-QSS
 -------
 
-xxx
+Thierry to work with Stuart on scope of work for FMU-ME export with QSS
+solver as an FMU-ME (with discrete states only).
 
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
 
-None.
+Michael to add C function API and exchanged variables to design doc.
+
+Kyle to work on implementing the C functions (or stubs)
+so that Thierry can work on the FMU export.
 
 Previous action items
 =====================
