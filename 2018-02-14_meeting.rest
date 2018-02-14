@@ -49,6 +49,8 @@ Refactoring room air balance
 
 xxx
 
+Need to specify how to access E+ output variables and actuators through FMI API.
+
 Heat conduction implementation
 ------------------------------
 
