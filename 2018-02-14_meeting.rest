@@ -36,9 +36,12 @@ Participants
 
 *To be updated*
 
+| Mark Adams
 | Jianjun Hu
 | Kyle Benne
 | Thierry Nouidui
+| Marina Sofos
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -47,29 +50,49 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+First functions (instantiate etc) are stubbed.
+Implementation of other is progressing.
+Code is at
+https://github.com/kbenne/EnergyPlus/blob/nohvac-fmu/src/FMI/EPFMI.hpp
+and
+https://github.com/kbenne/EnergyPlus/blob/nohvac-fmu/src/FMI/EPFMI.cpp
+
+For actuators, LBL to declare naming scheme/setup to
+write to actuators. For now, E+ to throw an
+error if actuators are written to.
+Same for output variables in order to get traction.
 
 Need to specify how to access E+ output variables and actuators through FMI API.
+
+Thierry to add unsigned integer array (e.g., the value reference) to point to variables,
+EnergyPlus to assign the values for these integers
+when it writes the modelDescription.xml file.
 
 Heat conduction implementation
 ------------------------------
 
-xxx
+Edwin not on call.
 
 JSON representation
 -------------------
 
-xxx
+In progress at LBL.
 
 OS front-end to Modelica
 ------------------------
 
 Need plan to develop schema driven editor and who works on implementation.
 
+Get started on specification.
+Implementation may start in with funds from FY18
+when budget is clearer.
+
 FMI-QSS
 -------
 
-xxx
+Stuart and Thierry worked on scope of work
+for QSS-FMU export. Scope has been sent to Luigi,
+waiting currently for feedback.
 
 Other items
 -----------
@@ -79,12 +102,10 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
-
-Michael to add C function API and exchanged variables to design doc.
 
 Kyle to work on implementing the C functions (or stubs)
 so that Thierry can work on the FMU export.
