@@ -49,7 +49,7 @@ Refactoring room air balance
 ----------------------------
 New requirements for the EnergyPlus FMU were discussed per email. The new approach is to 
 let EnergyPlus compute heat conduction through constructions and link it up
-to the room air and HVAC system in Modelica.
+to the room air and HVAC system in Modelica. The new approach was explained and discussed.
 Kyle will take a deeper look at the requirement document prior to committing to the work.
 
 Thierry will send a link to an EnergyPlus branch where 
