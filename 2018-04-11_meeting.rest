@@ -32,12 +32,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Jianjun Hu
 | Kyle Benne
+| Michael O'Keefe
 | Thierry Nouidui
-| Amir Roth
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -47,22 +44,24 @@ Minutes
 Refactoring room air balance
 ----------------------------
 
-xxx
+With smaller sampling time, room temperature became stable.
+Kyle to send free floating E+ temperatures by Thursday for
+preliminary validation with coupled simulation.
 
 DOE peer review
 ---------------
 
-xxx
+No discussions.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussions.
 
 FMI-QSS
 -------
 
-xxx
+No discussions.
 
 Other items
 -----------
@@ -76,6 +75,8 @@ None.
 
 Previous action items
 =====================
+
+LBL to test EnergyPlus envelop model coupled to Modelica simulation.
 
 Kyle to work on implementing the C functions (or stubs)
 so that Thierry can work on the FMU export.
