@@ -46,22 +46,23 @@ Minutes
 Merit and peer review
 ---------------------
 
-xxx
+Kyle to provide input to reviewer comment and slide.
 
 Refactoring room air balance
 ----------------------------
 
-xxx
+Kyle and Thierry working on getting multiple buildings working.
+
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+Michael to start working on svg convertion of graphical annotations.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on creating FMU-QSS.
 
 Other items
 -----------
@@ -75,11 +76,6 @@ None.
 
 Previous action items
 =====================
-
-LBL to test EnergyPlus envelop model coupled to Modelica simulation.
-
-Kyle to work on implementing the C functions
-so that Thierry can work on the FMU export.
 
 Michael to work on JSON representation for Modelica HVAC that
 could become the basis for a schema-driven editor.
