@@ -32,8 +32,6 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Kyle Benne
 | Michael O'Keefe
 | Thierry Nouidui
