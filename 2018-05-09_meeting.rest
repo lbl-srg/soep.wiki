@@ -32,11 +32,10 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
+| Mark Adams
 | Kyle Benne
-| Michael O'Keefe
 | Thierry Nouidui
+| Marina Sofos
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -46,27 +45,39 @@ Minutes
 Merit and peer review
 ---------------------
 
-xxx
+Review went fine and reviewers seem to have been satisfied with the work/proposal,
+will share official feedback when we get it.
 
 Refactoring room air balance
 ----------------------------
 
-xxx
+Update to EnergyPlus 8.9.
+Completing API (all specified variables).
+Multiple buildings (global state).
+Investigate CTF heat balance w.r.t. stability.
+
+Move to Buildings.Experimental.
+Put .so on git repo of Buildings (git-lfs).
+Add reading capability of any EnergyPlus output variable.
+Writing to EMS actuators.
+Write to EnergyPlus meters for output file reporting?
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+LBL to work on parsing library and exporting graphical annotations.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on developing FMU-QSS export.
+Works on developing modelDescription.xml file.
 
 Other items
 -----------
 
-None.
+Regarding precompilation of models, see
+http://simulationresearch.lbl.gov/wetter/download/2015-WetterFuchsNouidui.pdf
 
 New action items
 ================
