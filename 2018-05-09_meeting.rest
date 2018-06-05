@@ -22,8 +22,7 @@ Agenda
 ------
 
 #. Previous action items.
-#. All: Merit and peer review.
-#. Kyle and Thierry: Refactoring room air heat and mass balance, and connecting to Modelica.
+#. Kyle, Michael, Thierry: Refactoring room air heat and mass balance, and connecting to Modelica.
 #. Michael: JSON representation for OS front-end to Modelica
 #. Thierry: FMI-QSS.
 #. Other items
@@ -32,6 +31,7 @@ Agenda
 Participants
 ============
 
+*to be updated*
 | Mark Adams
 | Kyle Benne
 | Thierry Nouidui
@@ -42,42 +42,24 @@ Participants
 Minutes
 =======
 
-Merit and peer review
----------------------
-
-Review went fine and reviewers seem to have been satisfied with the work/proposal,
-will share official feedback when we get it.
-
 Refactoring room air balance
 ----------------------------
-
-Update to EnergyPlus 8.9.
-Completing API (all specified variables).
-Multiple buildings (global state).
-Investigate CTF heat balance w.r.t. stability.
-
-Move to Buildings.Experimental.
-Put .so on git repo of Buildings (git-lfs).
-Add reading capability of any EnergyPlus output variable.
-Writing to EMS actuators.
-Write to EnergyPlus meters for output file reporting?
+xxx
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-LBL to work on parsing library and exporting graphical annotations.
+xxx
 
 FMI-QSS
 -------
 
-Stuart works on developing FMU-QSS export.
-Works on developing modelDescription.xml file.
+xxx
 
 Other items
 -----------
 
-Regarding precompilation of models, see
-http://simulationresearch.lbl.gov/wetter/download/2015-WetterFuchsNouidui.pdf
+xxx
 
 New action items
 ================
