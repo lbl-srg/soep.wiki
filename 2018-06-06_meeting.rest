@@ -31,13 +31,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
 | Kyle Benne
+| Scott Greenwood
+| Jianjun Hu
 | Thierry Nouidui
-| Marina Sofos
-| Hubertus Tummescheit
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -52,20 +51,32 @@ for open tasks.
 
 We need to decide on multiple building support which currently breaks the integration tests.
 
+Segfault may be due to file access by two dlls.
+
+Thierry has C code that loads dlls without Modelica to reproduce problem.
+
+Let's try to have multiple buildings supported before changing the Modelica
+code.
+
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+Jianjun works on adding support for extend and for graphical
+annotations.
 
 FMI-QSS
 -------
 
-xxx
+Work is currently on exporting FMU + QSS solver.
+
+Thierry tests now the new modelDescription.xml file.
+
+Work started on creating QSS libraries, should be done next week.
 
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
