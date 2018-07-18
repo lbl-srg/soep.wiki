@@ -1,0 +1,71 @@
+SOEP Coordination meeting
+=========================
+
+Date: August 15, 2018, 8:15am-9am Pacific Times
+
+The purpose of this meeting is to coordinate the Modelica integration for SOEP.
+
+Meeting information
+-------------------
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/my/mwetter
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+
+Agenda
+------
+
+#. Previous action items.
+#. Kyle, Michael: Refactoring room air heat and mass balance, and connecting to Modelica.
+#. Michael: JSON representation for OS front-end to Modelica
+#. Michael: FMI-QSS.
+#. Other items
+
+
+Participants
+============
+
+| xxx
+| xxx
+
+Minutes
+=======
+
+Refactoring room air balance
+----------------------------
+
+See
+https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
+for open tasks.
+
+JSON representation for OS front-end to Modelica
+------------------------------------------------
+
+xxx
+
+FMI-QSS
+-------
+
+xxx
+
+Other items
+-----------
+
+None.
+
+New action items
+================
+
+None.
+
+Previous action items
+=====================
+
+Michael to work on JSON representation for Modelica HVAC that
+could become the basis for a schema-driven editor.
