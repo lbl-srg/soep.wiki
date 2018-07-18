@@ -31,8 +31,10 @@ Agenda
 Participants
 ============
 
-| xxx
-| xxx
+| Kyle Benne
+| Mark Adams
+| Jianjun Hu
+| Bo Shen
 
 Minutes
 =======
@@ -44,15 +46,22 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
+Priority is multiple building support and then addressing the
+other items in the issue.
+
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+Jianjun parsed 'extends' statement and parsed the graphical annotations
+(icon and diagram layer) to svg.
+Next works on json syntax validation.
 
 FMI-QSS
 -------
 
-xxx
+Stuart implemented QSS-FMU output.
+Michael worked with Stuart on next subcontract, Stuart will work
+on Luigi on formalizing it.
 
 Other items
 -----------
