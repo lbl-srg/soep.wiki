@@ -23,6 +23,7 @@ Agenda
 
 #. Previous action items.
 #. Kyle, Michael: Refactoring room air heat and mass balance, and connecting to Modelica.
+#. Kyle, Michael: Optimica license protection.
 #. Michael: JSON representation for OS front-end to Modelica
 #. Michael: FMI-QSS.
 #. Other items
