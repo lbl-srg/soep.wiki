@@ -32,9 +32,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
+| Mark Adams
 | Kyle Benne
+| Jianjun Hu
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -47,32 +48,43 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
-xxx
+No progress on multiple libraries.
+May change to new compiler that has better support on OS X.
+Kyle added gTest for multiple buildings.
+Kyle to send updated library for Linux.
+
 
 Optimica license protection
 ---------------------------
 
-xxx
+Kyle talked to Christian who puts together a design document by end of month.
+He wants to put a key into Modelica model from OpenStudio.
+Kyle wants to do it from an executable to allow CI and don't rely on OpenStudio.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+Jianjun worked on parsing graphical elements to svg format.
+More work is needed to deal with some graphics that does not get
+parsed or rendered correctly.
 
 FMI-QSS
 -------
 
-xxx
+Stuart looked into QSS variants and identified a promising change
+that he called xQSS.
 
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
 
-xxx
+Michael to add Stuart to meetings.
+
+Labs to upload AOP to Sharepoint.
 
 Previous action items
 =====================
