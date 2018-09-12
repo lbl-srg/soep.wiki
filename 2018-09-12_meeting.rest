@@ -32,11 +32,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Mark Adams
 | Kyle Benne
-| Jianjun Hu
+| Stuart Mentzer
 | Amir Roth
 | Michael Wetter
 
@@ -48,23 +46,29 @@ Refactoring room air balance
 
 See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
-for open tasks.
+for open tasks, and a new bug regarding announcing the next event time.
 
 
 Optimica license protection
 ---------------------------
 
-xxx
+No update since last call.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No activity.
 
 FMI-QSS
 -------
 
-xxx
+Stuart now finishes up QSS3 and LIQSS3.
+
+Next is IO connections among multiple FMUs.
+Stuart can soon use atomic access to derivative, need FMU functionality from Modelon.
+Also higher order derivatives would be useful now.
+
+LBL/Kyle to work on room model and HVAC for benchmark preparations for Stuart.
 
 Other items
 -----------
@@ -78,10 +82,6 @@ xxx
 
 Previous action items
 =====================
-
-Michael to add Stuart to meetings.
-
-Labs to upload AOP to Sharepoint.
 
 Michael to work on JSON representation for Modelica HVAC that
 could become the basis for a schema-driven editor.
