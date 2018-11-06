@@ -55,6 +55,25 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
+EnergyPlus I/O variables
+------------------------
+
+Implement code for
+- ExternalInterface:FunctionalMockupUnitExport:From:Variable
+- ExternalInterface:FunctionalMockupUnitExport:To:Schedule
+- ExternalInterface:FunctionalMockupUnitExport:To:Actuator
+- ExternalInterface:FunctionalMockupUnitExport:To:Variable
+
+Exchange at zone time step?
+
+How to handle algebraic loops. Example: EnergyPlus retrieves a shading control signal
+that is computed in Modelica based on the illuminance reported by an EnergyPlus variable:
+
+| y_illuminance = f(u_shade) [Computed by EnergyPlus]
+| u_shade = g(y_illuminance) [Computed by Modelica]
+
+Suggestion: Modelica to delay by one time step. (EnergyPlus already implements direct feedthrough, e.g., to compute dQCon/dTAir).
+
 Optimica license protection
 ---------------------------
 
