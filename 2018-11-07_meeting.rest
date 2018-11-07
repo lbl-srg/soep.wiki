@@ -32,16 +32,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Mark Adams
-| Brian Ball
 | Kyle Benne
+| Jianjun Hu
 | Yanfei Li
 | Stuart Mentzer
-| Joshua New
 | Amir Roth
-| Bo Shen
 | Michael Wetter
 | Kun Zhang
 
@@ -65,7 +60,12 @@ Implement code for
 - ExternalInterface:FunctionalMockupUnitExport:To:Actuator
 - ExternalInterface:FunctionalMockupUnitExport:To:Variable
 
-Exchange at zone time step?
+Reuse parameterNames, design such that no entry in idf is required.
+
+Change comma to period, unless period is a valid character in an EnergyPlus name.
+See parameterNames.
+
+Exchange at zone time step.
 
 How to handle algebraic loops. Example: EnergyPlus retrieves a shading control signal
 that is computed in Modelica based on the illuminance reported by an EnergyPlus variable:
@@ -73,12 +73,18 @@ that is computed in Modelica based on the illuminance reported by an EnergyPlus 
 | y_illuminance = f(u_shade) [Computed by EnergyPlus]
 | u_shade = g(y_illuminance) [Computed by Modelica]
 
-Suggestion: Modelica to delay by one time step. (EnergyPlus already implements direct feedthrough, e.g., to compute dQCon/dTAir).
+Suggestion: Modelica to delay by one sampling time step.
+(EnergyPlus already implements direct feedthrough, e.g., to compute dQCon/dTAir.)
+
+Design pattern: Any outputs are always recomputed on request,
+returning the value for the updated input, as specified in the FMI standard.
 
 Optimica license protection
 ---------------------------
 
-xxx
+No update.
+
+Michael to make sure it is on December agenda.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
@@ -88,12 +94,14 @@ No activity.
 FMI-QSS
 -------
 
-xxx
+Build out QSS aware master algorithm, then start to spec how FMI would need to be extended.
+FMI-ME that comes from JModelica may use extensions (as already specified).
+FMU-QSS has direct coupling among FMUs as needed for performance.
 
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
