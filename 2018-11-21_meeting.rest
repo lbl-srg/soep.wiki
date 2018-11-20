@@ -50,7 +50,12 @@ Minutes
 Building Simulation paper
 ------------------------
 
-xxx
+Who should the paper be addressed to?
+The practioner,
+a researcher who designs new controls, HVAC and grid integration,
+a simulation tool developer?
+
+How to differentiate from previous paper: http://simulationresearch.lbl.gov/wetter/download/2015-ibpsa-p2419.pdf
 
 Refactoring room air balance
 ----------------------------
