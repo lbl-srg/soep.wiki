@@ -1,6 +1,8 @@
 SOEP Coordination meeting
 =========================
 
+**Cancelled due to Thanksgiving. We will meet again in two weeks.**
+
 Date: November 21, 2018, 8:15am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica integration for SOEP.
