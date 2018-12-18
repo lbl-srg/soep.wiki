@@ -1,9 +1,7 @@
 SOEP Coordination meeting
 =========================
 
-**Cancelled due to Thanksgiving. We will meet again in two weeks.**
-
-Date: November 21, 2018, 8:15am-9am Pacific Times
+Date: December 19 2018, 8:15am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica integration for SOEP.
 
@@ -24,6 +22,7 @@ Agenda
 ------
 
 #. Previous action items.
+#. Michael: Modelon visit
 #. Michael: Building Simulation paper.
 #. Kyle, Michael: Refactoring room air heat and mass balance, and connecting to Modelica.
 #. Kyle, Michael: Optimica license protection.
@@ -49,15 +48,15 @@ Participants
 Minutes
 =======
 
+Modelon visit
+-------------
+
+xxx
+
 Building Simulation paper
 ------------------------
 
-Who should the paper be addressed to?
-The practioner,
-a researcher who designs new controls, HVAC and grid integration,
-a simulation tool developer?
-
-How to differentiate from previous paper: http://simulationresearch.lbl.gov/wetter/download/2015-ibpsa-p2419.pdf
+xxx
 
 Refactoring room air balance
 ----------------------------
