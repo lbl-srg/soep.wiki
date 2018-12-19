@@ -35,13 +35,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
+| Brian Ball
 | Kyle Benne
+| Antoine Gautier
 | Jianjun Hu
-| Yanfei Li
-| Stuart Mentzer
 | Amir Roth
+| Bo Shen
 | Michael Wetter
 | Kun Zhang
 
@@ -51,12 +50,12 @@ Minutes
 Modelon visit
 -------------
 
-xxx
+Michael presented summary of visit last week.
 
 Building Simulation paper
-------------------------
+-------------------------
 
-xxx
+Work towards a journal paper.
 
 Refactoring room air balance
 ----------------------------
@@ -65,30 +64,34 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
+Kyle to work on packaging Spawn on all platforms, for now with JModelica rather than OCT.
+
+
 EnergyPlus I/O variables
 ------------------------
 
-xxx
+Michael works on specification.
 
 Optimica license protection
 ---------------------------
 
-xxx
+Need to schedule in January to move this forward.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+Jianjun to work on graphical output (svg) and on JSON schema.
 
 FMI-QSS
 -------
 
-xxx
+Michael to formalize specification of event indicator in modelDescription.xml file.
 
 CI testing (funnel)
 -------------------
 
-xxx
+Antoine works on test cases for funnel and on integration testing for
+different operating systems.
 
 Other items
 -----------
@@ -98,16 +101,16 @@ None.
 New action items
 ================
 
-xxx
+Work on subcontracts.
 
 Previous action items
 =====================
 
-Kyle to look into segfault.
+Kyle to look into library unloading and missing time step issue.
 
 Multiple FMUs: Kyle to work on accessing variables.
 
 Michael to scope how to access controls I/O, building on external interface.
 
-Michael to work on JSON representation for Modelica HVAC that
+Jianjun to work on JSON representation for Modelica HVAC that
 could become the basis for a schema-driven editor.
