@@ -38,8 +38,10 @@ Participants
 
 | Brian Ball
 | Kyle Benne
+| Yan Fei
 | Antoine Gautier
 | Jianjun Hu
+| Stuart Mentzer
 | Amir Roth
 | Bo Shen
 | Michael Wetter
@@ -55,12 +57,22 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
+Kyle worked on packaging on gitlab.
+New package was uploaded yesterday to https://gitlab.com/kylebenne/spawn.
+
+Next is Michael to try if new build works (simulation test is failing).
+EnergyPlus dll and Buildings dll should be in same directory as specified
+by Modelica annotation.
+
 EnergyPlus I/O variables
 ------------------------
 
 Review specification
 https://github.com/lbl-srg/soep/issues/43
 
+Next is for Kyle to review the specification, in particular what is marked
+as "todo", and also review side effects if the new parameter `sampleAtZoneTimeStep`
+is set to `false`.
 
 FMI-QSS Specification
 ---------------------
@@ -68,11 +80,15 @@ FMI-QSS Specification
 Review specification
 https://github.com/lbl-srg/soep/issues/44
 
+Stuart is fine with new specification.
+
+Waiting for feedback from Modelon.
+
 
 FMI-QSS
 -------
 
-xxx
+No major activity, waiting for subcontract.
 
 CI testing (funnel)
 -------------------
@@ -83,17 +99,20 @@ different operating systems.
 CI testing (JModelica)
 ----------------------
 
-xxx
+Set up BuildingsPy to simulate with JModelica.
+Next is to do more testing, add it to the master, and then
+integrate the funnel from above.
 
 Optimica license protection
 ---------------------------
 
-xxx
+Kyle to set up calls with Modelon.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-Jianjun to work on graphical output (svg) and on JSON schema.
+Jianjun finished graphical svg output.
+Next is to clean up html and work on json schema.
 
 
 Other items
@@ -104,20 +123,16 @@ None.
 New action items
 ================
 
-xxx
+Michael to test new envelope model.
+
+Kyle to review controls I/O specification.
 
 Previous action items
 =====================
-
-Kyle to look into library unloading and missing time step issue.
-
-Multiple FMUs: Kyle to work on accessing variables.
-
-Michael to scope how to access controls I/O, building on external interface.
 
 Jianjun to work on JSON representation for Modelica HVAC that
 could become the basis for a schema-driven editor.
 
 Michael/Hubertus/Stuart to finalize subcontracts.
 
-Michael/Modelon/Stuart to finalize FMI-QSS API specification.
+Michael/Modelon to finalize FMI-QSS API specification.
