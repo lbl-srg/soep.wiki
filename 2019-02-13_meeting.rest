@@ -36,18 +36,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Brian Ball
 | Kyle Benne
 | Yan Fei
 | Antoine Gautier
 | Jianjun Hu
-| Stuart Mentzer
 | Amir Roth
-| Bo Shen
 | Michael Wetter
-| Kun Zhang
 
 Minutes
 =======
@@ -59,7 +53,32 @@ See
 https://github.com/lbl-srg/modelica-buildings/issues/1129#issuecomment-393285857
 for open tasks.
 
-xxx
+New package to be posted in gitlab soon.
+
+Michael to look into section
+```
+const char* pre = "tmp-eplus-\0";
+  size_t lenPre = strlen(pre);
+```
+regarding temp directory.
+
+Kyle to look into
+```
+==6576== 2740 errors in context 53 of 53:
+==6576== Conditional jump or move depends on uninitialised value(s)
+==6576==    at 0x795F39B: re2::Prog::MarkSuccessors(re2::SparseArray<int>*, re2::SparseArray<int>*, std::vector<std::vector<int, std::allocator<int> >, std::allocator<std::vector<int, std::allocator<int> > > >*, re2::SparseSetT<void>*, std::vector<int, std::allocator<int> >*) (in /home/mwetter/proj/ldrd/bie/modeling/github/lbl-srg/modelica-buildings/Buildings/Resources/Library/linux64/libepfmi-9.0.1.so)
+
+```
+produced by
+```
+valgrind -v ./dymosim
+```
+for Buildings.Experimental.EnergyPlus.Validation.ThreeZonesTwoBuildings with dassl solver.
+
+Need to see how to link to ModelicaMessage, and if needed contact support-OCT@modelon.com
+
+Work on moving C and header files from Buildings repo to gitlab, and have a permanent
+link to download the built binaries (once the other bug is fixed).
 
 EnergyPlus I/O variables
 ------------------------
@@ -67,12 +86,14 @@ EnergyPlus I/O variables
 Review specification
 https://github.com/lbl-srg/soep/issues/43
 
-xxx
+Brian looked at it, is OK with the I/O part.
+
 
 FMI-QSS Specification
 ---------------------
 
-xxx
+New specification is fine with Objexx and Modelon (Agnes), and posted at
+https://lbl-srg.github.io/soep/softwareArchitecture.html
 
 
 FMI-QSS
@@ -83,22 +104,26 @@ No major activity, waiting for subcontract.
 CI testing (funnel)
 -------------------
 
-xxx
+Antoine now working on integration in BuildingsPy.
 
 CI testing (JModelica)
 ----------------------
 
-xxx
+Simulation is enabled now.
 
 Optimica license protection
 ---------------------------
 
 Kyle to set up calls with Modelon.
 
+Potential paths:
+Check diff to frozen library. Allow n models to be changed.
+Upgrade path to full OCT version (with access to cloud version in an integrated way).
+
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussions.
 
 
 Other items
@@ -109,9 +134,9 @@ None.
 New action items
 ================
 
-Michael to test new envelope model.
+Michael to test new envelope model, after Kyle posted new version.
 
-Kyle to review controls I/O specification.
+See how to migrate C code from Buildings to EnergyPlus repository.
 
 Previous action items
 =====================
