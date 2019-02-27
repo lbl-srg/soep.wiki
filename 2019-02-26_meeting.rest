@@ -70,6 +70,20 @@ Problem with dassl in Dymola
    simulateModel("Buildings.Experimental.EnergyPlus.Validation.OneZone", stopTime=86400, method="radau", tolerance=1e-06, resultFile="OneZone");
       = true
 
+Compiled with
+```
+$ gcc -v
+Using built-in specs.
+COLLECT_GCC=gcc
+COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/7/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Ubuntu 7.3.0-27ubuntu1~18.04' --with-bugurl=file:///usr/share/doc/gcc-7/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++ --prefix=/usr --with-gcc-major-version-only --program-suffix=-7 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --with-sysroot=/ --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-libmpx --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+Thread model: posix
+gcc version 7.3.0 (Ubuntu 7.3.0-27ubuntu1~18.04)
+```
+
 Both seem to run to the end (dslog.txt and .mat file look OK).
 
 Need to see how to link to ModelicaMessage, and if needed contact support-OCT@modelon.com
@@ -90,12 +104,13 @@ Elapsed time: 0 s. (time), 0.000628 s. (clock)
 Elapsed time: 0 s. (time), 0.000616 s. (clock)
 ```
 
-Work on
+Next, work on
 
-  * moving C from dll to code that is compiled (hence we can use ModelicaMessage and ModelicaError without problem),
-  * inspect and decide whether to fix the 30 occurances of "Conditional jump or move depends on uninitialised value(s)" in libepfmi-9.0.1.so,
-  * moving C and header files from Buildings repo to gitlab, and
+  * moving C from dll to code that is compiled (hence we can use ModelicaMessage and ModelicaError without problem, and avoid loading directly
+    a dll from Modelica which we have not yet done in other models as they all use C as an interface to a dll),
+  * inspect and decide whether to fix the 30 occurances of "Conditional jump or move depends on uninitialised value(s)" in libepfmi-9.0.1.so, and
   * have a permanent link to download the built binaries (once the other bug is fixed).
+
 
 
 EnergyPlus I/O variables
@@ -109,7 +124,7 @@ when approve problem is solved.
 FMI-QSS
 -------
 
-No major activity, waiting for subcontract.
+Subcontract is finalized.
 
 Next is Objexx and Modelon to implement new specification from
 https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
@@ -133,7 +148,7 @@ Upgrade path to full OCT version (with access to cloud version in an integrated 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-No discussions.
+Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
 
 
 Other items
@@ -144,14 +159,15 @@ None.
 New action items
 ================
 
-Michael to test new envelope model, after Kyle posted new version.
-
-See how to migrate C code from Buildings to EnergyPlus repository.
+None.
 
 Previous action items
 =====================
 
+Michael to move C code on the Modelica side from dll back to C that is compiled
+with the Modelica model to see if this solves the problem.
+
 Jianjun to work on JSON representation for Modelica HVAC that
 could become the basis for a schema-driven editor.
 
-Michael/Hubertus/Stuart to finalize subcontracts.
+Michael/Hubertus to finalize subcontracts.
