@@ -1,7 +1,7 @@
 SOEP Coordination meeting
 =========================
 
-Date: February 13, 2019, 8:15am-9am Pacific Times
+Date: February 27, 2019, 8:15am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica integration for SOEP.
 
