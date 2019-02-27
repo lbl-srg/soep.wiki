@@ -92,6 +92,7 @@ Elapsed time: 0 s. (time), 0.000616 s. (clock)
 
 Work on
 
+  * moving C from dll to code that is compiled (hence we can use ModelicaMessage and ModelicaError without problem),
   * moving C and header files from Buildings repo to gitlab, and
   * have a permanent link to download the built binaries (once the other bug is fixed).
 
@@ -101,7 +102,6 @@ EnergyPlus I/O variables
 
 Michael to merge
 https://github.com/lbl-srg/soep/issues/43
-
 when approve problem is solved.
 
 
