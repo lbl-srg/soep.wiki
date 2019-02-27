@@ -36,10 +36,10 @@ Participants
 ============
 
 | Kyle Benne
-| Yan Fei
-| Antoine Gautier
+| Yanfei Li
 | Jianjun Hu
-| Amir Roth
+| Bo Shen
+| Stuart Mentzer
 | Michael Wetter
 
 Minutes
