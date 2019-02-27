@@ -93,6 +93,7 @@ Elapsed time: 0 s. (time), 0.000616 s. (clock)
 Work on
 
   * moving C from dll to code that is compiled (hence we can use ModelicaMessage and ModelicaError without problem),
+  * inspect and decide whether to fix the 30 occurances of "Conditional jump or move depends on uninitialised value(s)" in libepfmi-9.0.1.so,
   * moving C and header files from Buildings repo to gitlab, and
   * have a permanent link to download the built binaries (once the other bug is fixed).
 
