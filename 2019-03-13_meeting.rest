@@ -36,8 +36,8 @@ Participants
 ============
 
 | Kyle Benne
+| Antoine Gautier
 | Yanfei Li
-| Jianjun Hu
 | Bo Shen
 | Stuart Mentzer
 | Michael Wetter
@@ -57,7 +57,6 @@ JModelica, Dymola and OpenModelica.
 
 Next, work on
 
-  * inspect and decide whether to fix the 30 occurrence of "Conditional jump or move depends on uninitialised value(s)" in libepfmi-9.0.1.so, and
   * have a permanent link to download the built binaries (once the other bug is fixed).
   * replace custom C function calls with calls to proper fmi2 functions (ongoing on branch issue1129_energyPlus_zone_fmiSignature which is based on issue1129_energyPlus_zone)
   * address loading .so file, look into using FMILibrary from https://jmodelica.org/
@@ -70,6 +69,14 @@ modelDescription.xml and Modelica reads it with FMILibrary?
 New design has advantage that we can easier add variables, are closer to fmi spec, but more overhead for file I/O
 during the initialization.
 
+Discussion:
+- Look into using FMILibrary.
+- Modelica write json file and sends it as a string argument.
+- E+ determines value references.
+- E+ writes modelDescription.xml file to path that was in json file.
+
+
+End of months milestone: Disseminate installer package for all three platforms.
 
 
 EnergyPlus I/O variables
@@ -90,13 +97,21 @@ https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
 CI testing (funnel)
 -------------------
 
-xxx
+Integrated funnel in BuildingsPy.
+Tested on whole Buildings library.
+
+Next:
+
+- Test using funnel as the default diff tool in BuildingsPy.
+- Use funnel for cross comparison between dymola and jmodelica.
+- Work on experiment specification.
 
 
 Optimica license protection
 ---------------------------
 
 Kyle to set up calls with Modelon.
+Kyle sent email to Hubertus to move this item forward.
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -106,6 +121,8 @@ JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
+
+In Modelica mode, most models parse to JSON, but not all to simplified JSON.
 
 
 Other items
