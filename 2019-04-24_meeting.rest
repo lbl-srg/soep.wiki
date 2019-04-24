@@ -33,10 +33,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
+| Antoine Gautier
 | Yanfei Li
 | Stuart Mentzer
+| Joshua New
 | Bo Shen
 | Hubertus Tummescheit
 | Michael Wetter
@@ -52,6 +53,12 @@ Branch `issue1129_energyPlus_zone` now works for one building for
 JModelica, Dymola and OpenModelica.
 
 Debugging is ongoing to correct synchronization of a JModelica generated FMU with two thermal zones.
+
+Try calling fmi2CompletedIntegratorStep in API.
+
+Make sure parameters are also outputs:
+		<ScalarVariable name="Core_ZN_AFlo" valueReference="2"
+    description="Floor area" causality="output" variability="fixed" initial="exact">
 
 Next, work on
 
@@ -77,19 +84,24 @@ Coordinate NREL subcontract. Next is Modelon to make proposal for license protec
   - Add Python 3 support as Python 2.x is end of its lifetime.
   - Support NREL in compiling binaries from OpenStudio through Java API.
   - Ideally add binary from Modelon.
+  - Mac to be added next year, and Ubuntu 18.04 LTS this year (and Windows).
 
 
 FMI-QSS
 -------
 
-[No discussion.]
-
 Next is Objexx and Modelon to implement new specification from
 https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
 
+Mostly done with connected FMUs and event handling.
+
+For next gen branch, next is to update to actual API from Modelon.
+Need to work out on what to do with discrete inputs.
 
 CI testing (funnel)
 -------------------
+
+Works on some corner cases on the cross comparison.
 
 Next:
 
@@ -113,9 +125,9 @@ Java API would be needed for interactive mode.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-[No discussion.]
-
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
+
+Ongoing is dealing with replaceable models.
 
 
 Other items
