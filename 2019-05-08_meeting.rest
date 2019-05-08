@@ -33,13 +33,10 @@ Agenda
 Participants
 ============
 
+| Brian Ball
 | Kyle Benne
-| Antoine Gautier
-| Yanfei Li
 | Stuart Mentzer
-| Joshua New
 | Bo Shen
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -62,8 +59,8 @@ Make sure parameters are also outputs:
 
 Next, work on
 
+  * Kyle to provide a .so file and a idf file with 3 identical rooms.
   * have a permanent link to download the built binaries (once the other bug is fixed).
-  * replace custom C function calls with calls to proper fmi2 functions (ongoing on branch issue1129_energyPlus_zone_fmiSignature which is based on issue1129_energyPlus_zone)
   * installer package for all three platforms.
   * then implement control I/O.
 
@@ -101,8 +98,9 @@ https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
 
 Mostly done with connected FMUs and event handling.
 
+Now works on robust handling of zero crossing.
+
 For next gen branch, next is to update to actual API from Modelon.
-Need to work out on what to do with discrete inputs.
 
 CI testing (funnel)
 -------------------
