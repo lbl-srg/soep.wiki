@@ -85,9 +85,11 @@ Compliance testing
 
  - FFD and Python (wrong symbols)
  - Numerics
+
    - Buildings.Fluid.Examples.FlowSystem
    - Buildings.Applications.DataCenters.ChillerCooled.Equipment.Validation.PumpParallel
    - Buildings.Examples.VAVCO2.VAVSystemCTControl
+
  - various timeouts
 
 FMI-QSS
