@@ -1,7 +1,7 @@
 SOEP Coordination meeting
 =========================
 
-Date: May 8, 2019, 8:15am-9am Pacific Times
+Date: May 22, 2019, 8:15am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica integration for SOEP.
 
@@ -33,6 +33,8 @@ Agenda
 Participants
 ============
 
+*to be updated*
+
 | Brian Ball
 | Kyle Benne
 | Stuart Mentzer
@@ -49,9 +51,8 @@ Refactoring room air balance
 Branch `issue1129_energyPlus_zone` now works for one building for
 JModelica, Dymola and OpenModelica.
 
-Debugging is ongoing to correct synchronization of a JModelica generated FMU with two thermal zones.
-
-Calling fmi2CompletedIntegratorStep in API did not help.
+Branch `issue1129_energyPlus_zone_fmiSignature` works with building exported
+from JModelica as an FMU.
 
 Make sure parameters are also outputs:
 		<ScalarVariable name="Core_ZN_AFlo" valueReference="2"
