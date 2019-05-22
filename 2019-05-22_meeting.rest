@@ -33,12 +33,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Brian Ball
 | Kyle Benne
-| Stuart Mentzer
 | Bo Shen
+| Yanfei Li
 | Michael Wetter
 
 Minutes
@@ -60,11 +57,23 @@ Make sure parameters are also outputs:
 
 Next, work on
 
+  * Michael to integrate fmu generation from Kyle.
+  * Kyle to run through compliance checker.
+  * Kyle to add error handling and flag to clean temporary files.
   * Kyle to provide a .so file and a idf file with 3 identical rooms.
-  * have a permanent link to download the built binaries (once the other bug is fixed).
   * installer package for all three platforms.
   * then implement control I/O.
 
+Contract:
+.........
+
+1. All zones in the idf file must have a zone model in Modelica. Otherwise
+   the simulation stops with an error.
+2. If there is an HVAC system in the idf file, then EnergyPlus issues a warning,
+   the EnergyPlus HVAC system is not simulated, but the coupled EnergyPlus/Modelica
+   simulation proceeds.
+3. For the EnergyPlus envelope, either the CTF transfer function or the finite difference
+   method can be used.
 
 
 EnergyPlus I/O variables
