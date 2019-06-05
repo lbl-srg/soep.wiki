@@ -33,16 +33,17 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Bo Shen
+| Jianjun Hu
 | Yanfei Li
+| Stuart Mentzer
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
 =======
 
+No meeting on June 19.
 
 Refactoring room air balance
 ----------------------------
@@ -53,9 +54,14 @@ JModelica, Dymola and OpenModelica.
 Branch `issue1129_energyPlus_zone_fmiSignature` works with building exported
 from JModelica as an FMU.
 
+Kyle added FMI stubs based on feedback from FMU validator,
+and works on adding logging.
+
 Next, work on
 
+  * Kyle to work on getting FMU to work in FMU validator.
   * Michael to integrate fmu generation from Kyle.
+  * Michael to finalize and merge https://github.com/lbl-srg/soep/tree/issue47_fmiSignature
   * Kyle to run through compliance checker.
   * Kyle to add error handling and flag to clean temporary files.
   * Kyle to provide a .so file and a idf file with 3 identical rooms.
@@ -82,7 +88,7 @@ No activity until room model is finished.
 Modelon
 -------
 
-Coordinate NREL subcontract. Next is Modelon to make proposal for license protection.
+NREL should send contract within a week. Next is Modelon to make proposal for license protection.
 
   - Add Python 3 support as Python 2.x is end of its lifetime.
   - Support NREL in compiling binaries from OpenStudio through Java API.
@@ -107,8 +113,9 @@ Next is Objexx and Modelon to implement new specification from
 https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
 
 Mostly done with connected FMUs and event handling.
+Next is performance comparison for connected FMUs.
 
-Now works on robust handling of zero crossing.
+Robust handling of zero crossing implemented and tested.
 
 For next gen branch, next is to update to actual API from Modelon.
 
