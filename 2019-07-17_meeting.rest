@@ -59,24 +59,32 @@ anyway be deleted after the execution.
 
 To reproduce, run
 
-$ cd Buildings/Resources/src/EnergyPlus/spawn/
-$ python install.py
-$ cd -
-$ jm_ipython.sh jmodelica.py Buildings.Experimental.EnergyPlus.Validation.OneZone
+.. code::
+
+  $ cd Buildings/Resources/src/EnergyPlus/spawn/
+  $ python install.py
+  $ cd -
+  $ jm_ipython.sh jmodelica.py Buildings.Experimental.EnergyPlus.Validation.OneZone
 
 
 The produces output of the form:
-| mode instantiation
-| fmi2SetupExperiment called
-| ERROR: Could not open output debug file: /tmp/JModelica.org/jm_tmpYaaOE6/resources/0/RefBldgSmallOfficeNew2004_Chicago.idf/eplusout.dbg.
+
+.. code::
+
+  mode instantiation
+  fmi2SetupExperiment called
+  ERROR: Could not open output debug file: 
+  /tmp/JModelica.org/jm_tmpYaaOE6/resources/0/RefBldgSmallOfficeNew2004_Chicago.idf/eplusout.dbg.
 
 Inside the docker, the permissions are
 
-| $ ls -lh resources
-| total 12K
-| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 0
-| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 1
-| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 2
+.. code::
+
+  $ ls -lh resources
+  total 12K
+  drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 0
+  drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 1
+  drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 2
 
 
 
