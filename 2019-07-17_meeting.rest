@@ -33,13 +33,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Jianjun Hu
 | Yanfei Li
 | Stuart Mentzer
-| Hubertus Tummescheit
+| Bo Shen
 | Michael Wetter
 
 Minutes
@@ -57,16 +54,41 @@ from JModelica as an FMU.
 Kyle added FMI stubs based on feedback from FMU validator,
 and works on adding logging.
 
+EnergyPlus appears to write to a directory that is read only, and will
+anyway be deleted after the execution.
+
+To reproduce, run
+
+$ cd Buildings/Resources/src/EnergyPlus/spawn/
+$ python install.py
+$ cd -
+$ jm_ipython.sh jmodelica.py Buildings.Experimental.EnergyPlus.Validation.OneZone
+
+
+The produces output of the form:
+| mode instantiation
+| fmi2SetupExperiment called
+| ERROR: Could not open output debug file: /tmp/JModelica.org/jm_tmpYaaOE6/resources/0/RefBldgSmallOfficeNew2004_Chicago.idf/eplusout.dbg.
+
+Inside the docker, the permissions are
+
+| $ ls -lh resources
+| total 12K
+| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 0
+| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 1
+| drwxr-xr-x 2 developer developer 4.0K Jul 17 15:00 2
+
+
+
 Next, work on
 
-  * Kyle to work on getting FMU to work in FMU validator.
-  * Michael to integrate fmu generation from Kyle.
+  * Kyle to work on getting FMU to work in FMU validator. Done, steps through a simulation.
+  * Michael to integrate fmu generation from Kyle. On hold because of write permission above.
   * Michael to finalize and merge https://github.com/lbl-srg/soep/tree/issue47_fmiSignature
-  * Kyle to run through compliance checker.
   * Kyle to add error handling and flag to clean temporary files.
-  * Kyle to provide a .so file and a idf file with 3 identical rooms.
-  * installer package for all three platforms.
-  * then implement control I/O.
+  * Kyle to provide an idf file with 3 identical rooms.
+  * Installer package for all three platforms.
+  * Then implement control I/O.
 
 Contract:
 .........
@@ -88,41 +110,17 @@ No activity until room model is finished.
 Modelon
 -------
 
-NREL should send contract within a week. Next is Modelon to make proposal for license protection.
-
-  - Add Python 3 support as Python 2.x is end of its lifetime.
-  - Support NREL in compiling binaries from OpenStudio through Java API.
-  - Ideally add binary from Modelon.
-  - Mac to be added next year, and Ubuntu 18.04 LTS this year (and Windows).
-
-Compliance testing
-
- - FFD and Python (wrong symbols)
- - Numerics
-
-   - Buildings.Fluid.Examples.FlowSystem
-   - Buildings.Applications.DataCenters.ChillerCooled.Equipment.Validation.PumpParallel
-   - Buildings.Examples.VAVCO2.VAVSystemCTControl
-
- - various timeouts
+No discussions.
 
 FMI-QSS
 -------
 
-Next is Objexx and Modelon to implement new specification from
-https://lbl-srg.github.io/soep/softwareArchitecture.html#jmodelica-integration
-
-Mostly done with connected FMUs and event handling.
-Next is performance comparison for connected FMUs.
-
-Robust handling of zero crossing implemented and tested.
-
-For next gen branch, next is to update to actual API from Modelon.
+No discussions.
 
 CI testing (funnel)
 -------------------
 
-Works on some corner cases on the cross comparison.
+No discussions.
 
 Next:
 
@@ -133,6 +131,8 @@ Next:
 
 Optimica license protection
 ---------------------------
+
+No discussions.
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -145,6 +145,8 @@ Java API would be needed for interactive mode.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
+
+No discussions.
 
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
 
