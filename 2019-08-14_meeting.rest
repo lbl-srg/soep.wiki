@@ -33,6 +33,8 @@ Agenda
 Participants
 ============
 
+*to be updated*
+
 | Kyle Benne
 | Yanfei Li
 | Stuart Mentzer
@@ -79,17 +81,17 @@ No activity until room model is finished.
 Modelon
 -------
 
-xxx.
+xxx
 
 FMI-QSS
 -------
 
-xxx.
+xxx
 
 CI testing (funnel)
 -------------------
 
-xxx.
+xxx
 
 Next:
 
@@ -101,7 +103,7 @@ Next:
 Optimica license protection
 ---------------------------
 
-xxx.
+xxx
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -115,7 +117,7 @@ Java API would be needed for interactive mode.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx.
+xxx
 
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
 
