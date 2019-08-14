@@ -33,12 +33,13 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Yanfei Li
+| Antoine Gautier
+| Jianjun Hu
 | Stuart Mentzer
 | Bo Shen
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -50,12 +51,16 @@ Refactoring room air balance
 Branch `issue1129_energyPlus_zone` now works for one building for
 JModelica, Dymola and OpenModelica.
 
-Branch `issue1129_energyPlus_zone_fmiSignature` works with building exported
+Branch `issue1129_energyPlus_zone_fmiSignature` works with one and multiple buildings exported
 from JModelica as an FMU.
 
 Next, work on
 
   * Kyle to look into numerical instability (walls may be initialized to wrong temperature)
+  * Michael to look into where segfault happens for
+    `jm_ipython.sh jmodelica.py Buildings.Experimental.EnergyPlus.Validation.ThreeZonesTwoBuildings`
+    It works for JModelica generated FMUs, but not for EnergyPlus.
+    However, Kyle has a unit test that works for multiple EnergyPlus FMUs.
   * Kyle to add error handling and flag to clean temporary files.
   * Kyle to provide an idf file with 3 identical rooms.
   * Installer package for all three platforms.
@@ -81,17 +86,20 @@ No activity until room model is finished.
 Modelon
 -------
 
-xxx
+Hubertus updates about new compilation.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on using the directional derivatives, has it working now in OCT.
+Now updates QSS code to use directional derivatives, sees no significant performance hit.
+
+Stuart works with Agnes as reverse dependencies seem missing in the modelDescription.xml file.
 
 CI testing (funnel)
 -------------------
 
-xxx
+No discussion.
 
 Next:
 
@@ -103,7 +111,8 @@ Next:
 Optimica license protection
 ---------------------------
 
-xxx
+Subcontract between Modelon and NREL still not in place.
+Hubertus asks how to speed up issuing the contract.
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -117,7 +126,7 @@ Java API would be needed for interactive mode.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussion.
 
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
 
