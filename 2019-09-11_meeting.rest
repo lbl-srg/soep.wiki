@@ -34,14 +34,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Kyle Benne
 | Yanfei Li
 | Antoine Gautier
 | Jianjun Hu
 | Stuart Mentzer
-| Bo Shen
+| Joshua New
+| Agnes Ramle
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -51,10 +49,22 @@ Minutes
 Numerical investigations
 ------------------------
 
-xxxx
+Agnes presented the analysis of the nonlinear equations.
+
+Jianjun will change nle_solver_tol_factor to 1E-2 instead of 1E-4
+in regression testing.
+
+Michael will look into making dp of pressure drop elements
+a state rather than p using stateSelect.
+
+Fall back to avoid tearing should be added to next subcontract.
+
+Agnes to get back regarding debug information for user for nonlinear solver.
 
 Refactoring room air balance
 ----------------------------
+
+No discussion. Will need updated EnergyPlus FMU from Kyle.
 
 Branch `issue1129_energyPlus_zone` now works for one building for
 JModelica, Dymola and OpenModelica.
@@ -95,7 +105,7 @@ No activity until room model is finished.
 FMI-QSS
 -------
 
-xxx
+No discussion.
 
 Stuart works on using the directional derivatives, has it working now in OCT.
 Now updates QSS code to use directional derivatives, sees no significant performance hit.
@@ -105,7 +115,6 @@ Stuart works with Agnes as reverse dependencies seem missing in the modelDescrip
 CI testing (funnel)
 -------------------
 
-xxx
 
 No discussion.
 
@@ -119,10 +128,8 @@ Next:
 Optimica license protection
 ---------------------------
 
-xxx
-
 Subcontract between Modelon and NREL still not in place.
-Hubertus asks how to speed up issuing the contract.
+Hubertus will have a call with Luigi.
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -135,8 +142,6 @@ Java API would be needed for interactive mode.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
-
-xxx
 
 No discussion.
 
@@ -153,7 +158,18 @@ None.
 New action items
 ================
 
-None.
+Jianjun will change nle_solver_tol_factor to 1E-2 instead of 1E-4
+in regression testing.
+
+Michael will look into making dp of pressure drop elements
+a state rather than p using stateSelect.
+
+Michael to add to next Modelon subcontract fall back to avoid tearing.
+
+Agnes to get back regarding debug information for user for nonlinear solver.
+
+Kyle to produce updated EnergyPlus FMU that does not show large convective load
+(which may be caused by wrong initialization).
 
 Previous action items
 =====================
