@@ -34,15 +34,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Yanfei Li
 | Antoine Gautier
 | Jianjun Hu
 | Stuart Mentzer
 | Joshua New
-| Agnes Ramle
-| Hubertus Tummescheit
+| Bo Shen
 | Michael Wetter
 
 Minutes
@@ -51,28 +48,26 @@ Minutes
 Numerical investigations
 ------------------------
 
-xxx
+No work conducted.
 
 Refactoring room air balance
 ----------------------------
 
-xxx
+Branch `issue1129_energyPlus_zone` now works for multiple buildings for
+JModelica, Dymola and OpenModelica. This has the FMI interface now.
 
-Branch `issue1129_energyPlus_zone` now works for one building for
-JModelica, Dymola and OpenModelica.
-
-Branch `issue1129_energyPlus_zone_fmiSignature` works with one and multiple buildings exported
-from JModelica as an FMU.
+Branch `issue1129_energyPlus_zone_fmiSignature` deleted.
 
 Next, work on
 
-  * Kyle to look into numerical instability (walls may be initialized to wrong temperature)
-  * Michael to look into where segfault happens for
-    `jm_ipython.sh jmodelica.py Buildings.Experimental.EnergyPlus.Validation.ThreeZonesTwoBuildings`
-    It works for JModelica generated FMUs, but not for EnergyPlus.
-    However, Kyle has a unit test that works for multiple EnergyPlus FMUs.
-  * Kyle to add error handling and flag to clean temporary files.
-  * Kyle to provide an idf file with 3 identical rooms.
+  * Kyle to make an FMU that does not compress the files.
+  * Michael look into multiple copies of binaries.
+  * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones
+  * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
+    See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
+    `Experimental/EnergyPlus/Validation/OneZone` and set the initial room temperature to 10 degC.
+  * Michael and Kyle to work out how to filter level of info/error/fatal errors.
+  * Yanfei to clean up idf file for 2 identical rooms to avoid EnergyPlus errors.
   * Installer package for all three platforms.
   * Then implement control I/O.
 
@@ -91,16 +86,14 @@ Contract:
 EnergyPlus I/O variables
 ------------------------
 
-No activity until room model is finished.
+Kyle added EMS actuators and output variables.
 
 
 FMI-QSS
 -------
 
-No discussion.
-
 Stuart works on using the directional derivatives, has it working now in OCT.
-Now updates QSS code to use directional derivatives, sees no significant performance hit.
+Updated QSS code to use directional derivatives. Now works on parallelization.
 
 Stuart works with Agnes as reverse dependencies seem missing in the modelDescription.xml file.
 
@@ -118,6 +111,8 @@ Next:
 
 Optimica license protection
 ---------------------------
+
+No discussion.
 
 Subcontract between Modelon and NREL still not in place.
 Hubertus will have a call with Luigi.
@@ -149,6 +144,11 @@ None.
 New action items
 ================
 
+None, but see next steps under "Refactoring room air balance".
+
+Previous action items
+=====================
+
 Jianjun will change nle_solver_tol_factor to 1E-2 instead of 1E-4
 in regression testing.
 
@@ -158,11 +158,3 @@ a state rather than p using stateSelect.
 Michael to add to next Modelon subcontract fall back to avoid tearing.
 
 Agnes to get back regarding debug information for user for nonlinear solver.
-
-Kyle to produce updated EnergyPlus FMU that does not show large convective load
-(which may be caused by wrong initialization).
-
-Previous action items
-=====================
-
-None.
