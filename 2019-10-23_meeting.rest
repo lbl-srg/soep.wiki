@@ -64,7 +64,15 @@ Next, work on
 
   * Yanfei to clean up idf file for 2 identical rooms to avoid EnergyPlus errors.
   * Kyle to implement EnergyPlus output variables.
+    * Do we need all of them:
+      * `Output:Variable` (implemented)
+      * `EnergyManagementSystem:OutputVariable` (or is this simply a special case with `key=Erl` or `key=EMS`?)
+      * `EnergyManagementSystem:Actuator` (aren't they all output variables?)
   * Michael to specify what variables to write to in EnergyPlus.
+    * Do we need all of them:
+      * EMS variable
+      * EMS actuator
+      * Schedule
   * Kyle to implement variables to write to in EnergyPlus.
   * Kyle to make an FMU that does not compress the files.
   * Michael look into multiple copies of binaries.
