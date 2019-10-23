@@ -34,14 +34,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
+| Kyle Benne
 | Yanfei Li
-| Antoine Gautier
 | Jianjun Hu
 | Stuart Mentzer
-| Joshua New
 | Bo Shen
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -67,23 +65,23 @@ Next, work on
   * Kyle to implement EnergyPlus output variables.
     * Do we need all of them:
       * `Output:Variable` (implemented)
-      * `EnergyManagementSystem:OutputVariable` (or is this simply a special case with `key=Erl` or `key=EMS`?)
-      * `EnergyManagementSystem:Actuator` (aren't they all output variables?)
+      * `EnergyManagementSystem:OutputVariable`. These are all also `Output:Variable`.
+         There is no need to support them in Spawn.
+      * `EnergyManagementSystem:Sensor`. These are all also `Output:Variable`.
+         There is no need to support them in Spawn.
   * Michael to specify what variables to write to in EnergyPlus.
     * Do we need all of them:
-      * EMS variable
-      * EMS actuator
-      * Schedule
-  * Kyle to implement variables to write to in EnergyPlus.
+      * EMS variable. Ignore for now as this would only allow to mix Modelica and ERL.
+      * EMS actuator. Support for Spawn. All EMS actuators are for now available to fmi. Will be required to be defined only in .json file.
+      * Schedule. Support for Spawn.
   * Kyle to make an FMU that does not compress the files.
-  * Michael look into multiple copies of binaries.
   * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones
   * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
     See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
     `Experimental/EnergyPlus/Validation/OneZone` and set the initial room temperature to 10 degC.
-  * Michael and Kyle to work out how to filter level of info/error/fatal errors.
+  * Michael and Kyle to work out how to filter level of info/error/fatal errors. See code near
+  ``const size_t nCat = fmi2_import_get_log_categories_num(bui->fmu);``
   * Installer package for all three platforms.
-  * Then implement control I/O.
 
 Contract:
 .........
@@ -97,14 +95,10 @@ Contract:
    method can be used.
 
 
-EnergyPlus I/O variables
-------------------------
-
-Kyle added EMS actuators and output variables.
-
-
 FMI-QSS
 -------
+
+No discussions.
 
 Stuart works on using the directional derivatives, has it working now in OCT.
 Updated QSS code to use directional derivatives. Now works on parallelization.
@@ -114,10 +108,10 @@ Stuart works with Agnes as reverse dependencies seem missing in the modelDescrip
 CI testing (funnel)
 -------------------
 
+No discussions.
+
 Next:
 
-- Test using funnel as the default diff tool in BuildingsPy.
-- Use funnel for cross comparison between dymola and jmodelica.
 - Work on experiment specification.
 
 
