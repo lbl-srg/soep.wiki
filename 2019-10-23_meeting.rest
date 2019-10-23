@@ -22,6 +22,7 @@ Agenda
 ------
 
 #. Previous action items.
+#. SimBuild paper.
 #. Kyle, Michael: Refactoring room air heat and mass balance.
 #. Kyle, Michael: EnergyPlus I/O variables.
 #. Stuart: FMI-QSS.
