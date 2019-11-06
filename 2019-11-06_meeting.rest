@@ -35,18 +35,32 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Yanfei Li
 | Jianjun Hu
 | Stuart Mentzer
-| Bo Shen
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
 =======
+
+SimBuild paper
+--------------
+
+Paper is developed at https://bitbucket.org/berkeleylab/srg-soep-papers/src/master/,
+see https://bitbucket.org/berkeleylab/srg-soep-papers/src/master/2020-simbuild/1_manuscript/
+
+Michael to review outline with Amir.
+
+Michael to point Stuart to a model for QSS, a couple of event indicator would be fine.
+Maybe use BESTEST with thermostat?
+
+NREL/Modelon subcontract
+------------------------
+
+Kyle communicated urgency to Luigi.
+Kyle to follow up with Luigi and cc Michael and Hubertus,
+maybe untangle the two subcontracts (technical and licensing).
 
 Numerical investigations
 ------------------------
@@ -66,7 +80,8 @@ for schedules and EMS actuators.
 
 Next, work on
 
-  * Yanfei to clean up idf file for 2 identical rooms to avoid EnergyPlus errors. (Branch `issue1575_spawn_eplus_twozones`.)
+  * Yanfei to clean up idf file for 2 identical rooms to avoid EnergyPlus errors. (Branch `issue1575_spawn_eplus_twozones`.). Use clean idf file with only what is needed, and provide
+    script that generates `TwoIdenticalZones.dat` file. Make pull request to `issue1575_spawn_eplus_twozones`.
   * Kyle to implement EnergyPlus output variables.
   * Michael to implement schedules and EMS actuators.
   * Kyle to implement schedules and EMS actuators.
@@ -78,6 +93,7 @@ Next, work on
   * Michael and Kyle to work out how to filter level of info/error/fatal errors. See code near
   ``const size_t nCat = fmi2_import_get_log_categories_num(bui->fmu);``
   * Installer package for all three platforms.
+  * Michael to add download information to https://lbl-srg.github.io/soep/ to check out development branch.
 
 Contract:
 .........
