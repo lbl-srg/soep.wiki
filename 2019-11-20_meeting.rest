@@ -60,7 +60,7 @@ Maybe use BESTEST with thermostat?
 NREL/Modelon subcontract
 ------------------------
 
-xxx
+This is executed on both side.
 
 Numerical investigations
 ------------------------
@@ -107,7 +107,12 @@ Contract:
 FMI-QSS
 -------
 
-xxx
+Stuart to work on updating 3rd order QSS with numerical differentiation.
+
+Next will be work on performance estimation assuming we would have automatic differentiation.
+
+Michael to set up simple control example with time sampling, PI and hysteresis.
+Put example to https://github.com/NREL/SOEP-QSS-Test
 
 CI testing (funnel)
 -------------------
@@ -154,13 +159,13 @@ None.
 New action items
 ================
 
-None, but see next steps under "Refactoring room air balance".
+Michael to set up simple control example for QSS with time sampling, PI and hysteresis.
+
+See next steps under "Refactoring room air balance".
 
 Previous action items
 =====================
 
-Jianjun will change nle_solver_tol_factor to 1E-2 instead of 1E-4
-in regression testing.
 
 Michael will look into making dp of pressure drop elements
 a state rather than p using stateSelect.
