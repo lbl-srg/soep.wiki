@@ -58,7 +58,7 @@ Review of current version.
 Contributions due by the end of this week, the earlier the better.
 Final submission to conference due Fr Dec 13.
 
-Stuart to try to figure out the event dependencies and simplifications for ``SimpleHous``. See also Optimica guides:
+Stuart to try to figure out the event dependencies and simplifications for ``SimpleHouse``. See also Optimica guides:
 
 So, one flag for you is generate_mof_files, which will give you a flat Modelica model for finding all event-generating expressions
 There is a lot of info in Chapter 15 of the Optimica users guide about smoothness. There are various options on how to find everhting non-smooth, i.e. that generates switches
