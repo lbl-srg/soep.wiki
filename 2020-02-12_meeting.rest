@@ -76,7 +76,7 @@ Next, work on
   * Kyle to correct delayed output variable, https://github.com/lbl-srg/modelica-buildings/issues/1679
   * Kyle to support unit declarations (blocker), https://github.com/lbl-srg/modelica-buildings/issues/1680
   * Kyle to support reading zone air temperature, https://github.com/lbl-srg/modelica-buildings/issues/1681
-  * Kyle to make EnergyPlus ignore RunPeriod, https://github.com/lbl-srg/modelica-buildings/issues/1678
+  * Kyle to make EnergyPlus ignore RunPeriod (currently Spawn just hangs), https://github.com/lbl-srg/modelica-buildings/issues/1678
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
   * Michael/Kun to implement example with single zone model, https://github.com/lbl-srg/modelica-buildings/issues/1582
   * Kyle to trigger an error if condition 1 below is not satisfied (or we need to change the contract)
