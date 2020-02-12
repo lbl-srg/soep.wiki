@@ -35,15 +35,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Yanfei Li
-| Jianjun Hu
-| Antoine Gautier
-| Stuart Mentzer
-| Amir Roth
-| Bo Shen
-| Hubertus Tummescheit
+| Kyle Benne
 | Michael Wetter
 
 Minutes
@@ -57,7 +49,7 @@ No feedback yet.
 Numerical investigations
 ------------------------
 
-xxx
+No discussions.
 
 
 Refactoring room air balance
@@ -104,7 +96,7 @@ Contract:
 FMI-QSS
 -------
 
-xxx
+No discussions.
 
 CI testing (funnel)
 -------------------
@@ -153,7 +145,5 @@ See next steps under "Refactoring room air balance".
 Previous action items
 =====================
 
-Michael to set up simple control example for QSS with time sampling, PI and hysteresis.
-
-Michael will look into making dp of pressure drop elements
+Michael to keep working with Modelon on making dp of pressure drop elements
 a state rather than p using stateSelect.
