@@ -34,6 +34,8 @@ Participants
 ============
 
 | Kyle Benne
+| Jianjun Hu
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -43,7 +45,7 @@ Minutes
 Numerical investigations
 ------------------------
 
-No discussions.
+This needs analysis of a Modelon staff who can look into the solver.
 
 
 Refactoring room air balance
@@ -75,6 +77,12 @@ Next, work on
   ``const size_t nCat = fmi2_import_get_log_categories_num(bui->fmu);``
   * Kyle to create installer package for all three platforms.
 
+
+Kyle works on actuators and schedule support. Goal is to have a Buildings library release with Spawn before the peer-review.
+
+Next binary of EnergyPlus will have idf file with unsupported objects removed.
+Kyle to also work on emitting all EnergyPlus objects that are supported by Spawn.
+
 Contract:
 .........
 
@@ -90,7 +98,8 @@ Contract:
 FMI-QSS
 -------
 
-No discussions.
+Stuart to work on small example with time events (sampler) and with reinit.
+Inform Modelon about any open issues for these constructs.
 
 CI testing (funnel)
 -------------------
@@ -101,11 +110,17 @@ Next:
 
 - Work on experiment specification.
 
+MSL 4.0 alpha testing
+---------------------
+
+Would need to apply an update script to Buildings Library.
+Best is to first test with Dymola, then with Optimica.
+
 
 Optimica license protection
 ---------------------------
 
-No discussion.
+No discussion, waiting for NREL contract.
 
 Potential paths:
 Check diff to frozen library. Allow n models to be changed.
@@ -119,7 +134,7 @@ Java API would be needed for interactive mode.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-No discussion.
+Jianjun works on testing on Windows and parsing package in CDL mode.
 
 Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
 
@@ -135,6 +150,8 @@ New action items
 ================
 
 See next steps under "Refactoring room air balance".
+
+Michael to test MSL alpha with Buildings Library.
 
 Previous action items
 =====================
