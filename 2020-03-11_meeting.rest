@@ -33,10 +33,9 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Kyle Benne
-| Jianjun Hu
+| Stuart Mentzer
+| Amir Roth
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -61,7 +60,7 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 
 Next, work on
 
-  * Kyle to implement schedules and EMS actuators on EnergyPlus side (blocker).
+  * Kyle to implement schedules and EMS actuators on EnergyPlus side (blocker), https://github.com/lbl-srg/modelica-buildings/issues/1818.
   * Michael to add validation for schedules and EMS actuators, https://github.com/lbl-srg/modelica-buildings/issues/1633
   * Kyle to correct delayed output variable, https://github.com/lbl-srg/modelica-buildings/issues/1679
   * Kyle to support unit declarations (blocker), https://github.com/lbl-srg/modelica-buildings/issues/1680
@@ -95,6 +94,7 @@ Contract:
    simulation proceeds.
 3. For the EnergyPlus envelope, either the CTF transfer function or the finite difference
    method can be used.
+4. Output variables and EMS actuators need not be present in the idf file.
 
 
 FMI-QSS
@@ -115,8 +115,8 @@ Next:
 MSL 4.0 alpha testing
 ---------------------
 
-Would need to apply an update script to Buildings Library.
-Best is to first test with Dymola, then with Optimica.
+Michael tested Buildings library with MSL 4.0.0.
+Tests were successful and feedback was provided to the Modelica Association.
 
 
 Optimica license protection
@@ -136,11 +136,14 @@ Java API would be needed for interactive mode.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-Jianjun works on testing on Windows and parsing package in CDL mode.
+Enabled installation and run on Windows OS.
+Fixed failed parsing due to the DynamicSelect.
 
-Jianjun to work on modelica-json parsing in Modelica rather than CDL mode.
+To do:
 
-Ongoing is dealing with replaceable models.
+Address TypeError issues reported in #106, #107.
+Enable parsing packages in CDL mode.
+Handling replaceable models.
 
 
 Other items
@@ -153,7 +156,7 @@ New action items
 
 See next steps under "Refactoring room air balance".
 
-Michael to test MSL 4.0.0 alpha with Buildings Library.
+Michael to test MSL 4.0.0 alpha with Buildings Library. Done.
 
 Previous action items
 =====================
