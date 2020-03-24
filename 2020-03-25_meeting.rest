@@ -95,6 +95,17 @@ Contract:
    method can be used.
 4. Output variables and EMS actuators need not be present in the idf file.
 
+Radiant systems
+---------------
+
+Need to specify contract for coupling radiant systems, such as
+slab with pipes embedded, or radiant panel.
+
+Suggestion: Modelica sends surface temperature to EnergyPlus,
+and EnergyPlus returns to Modelica heat flow rates from room air, solar,
+and infrared gains.
+The vertices of the object are determined in EnergyPlus idf file.
+
 
 FMI-QSS
 -------
