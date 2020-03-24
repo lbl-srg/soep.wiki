@@ -24,6 +24,7 @@ Agenda
 #. Previous action items.
 #. Kyle, Michael: Refactoring room air heat and mass balance.
 #. Kyle, Michael: EnergyPlus I/O variables.
+#. Michael, Kyle: Support for radiant systems.
 #. Stuart: FMI-QSS.
 #. Kyle, Michael: Optimica license protection.
 #. Jianjun: JSON representation for OS front-end to Modelica
