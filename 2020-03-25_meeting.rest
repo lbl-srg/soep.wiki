@@ -61,16 +61,22 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 Next, work on
 
   * Kyle to implement schedules and EMS actuators on EnergyPlus side (blocker), https://github.com/lbl-srg/modelica-buildings/issues/1818.
+    Support now implemented, schedules and actuators have unit not defined, will be fixed in the future.
   * Michael to add validation for schedules and EMS actuators, https://github.com/lbl-srg/modelica-buildings/issues/1633
   * Kyle to correct delayed output variable, https://github.com/lbl-srg/modelica-buildings/issues/1679
+    Should be addressed in next built.
   * Kyle to support unit declarations (blocker), https://github.com/lbl-srg/modelica-buildings/issues/1680
-  * Kyle to support reading zone air temperature, https://github.com/lbl-srg/modelica-buildings/issues/1681
-  * Kyle to make EnergyPlus ignore RunPeriod (currently Spawn just hangs), https://github.com/lbl-srg/modelica-buildings/issues/1678
+  * Kyle to support reading zone air temperature, https://github.com/lbl-srg/modelica-buildings/issues/1681.
+    Should be addressed in next built.
+  * Kyle to make EnergyPlus ignore RunPeriod (currently Spawn just hangs), https://github.com/lbl-srg/modelica-buildings/issues/1678.
+    Should be addressed in next built.
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
   * Michael/Kun to implement example with single zone model, https://github.com/lbl-srg/modelica-buildings/issues/1582
   * Kyle to trigger an error if condition 1 below is not satisfied (or we need to change the contract)
   * Kyle to make an FMU that does not compress the files.
-  * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones
+    Should be addressed in next built, by default no compression, but also has option not to zip it.
+  * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones.
+    Kyle will add a flag to be used to specify the output file directory.
   * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
     See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
     `Experimental/EnergyPlus/Validation/OneZone` and set the initial room temperature to 10 degC.
@@ -104,14 +110,17 @@ slab with pipes embedded, or radiant panel.
 
 Suggestion: Modelica sends surface temperature to EnergyPlus,
 and EnergyPlus returns to Modelica heat flow rates from room air, solar,
-and infrared gains.
+and infrared gains to the surface.
 The vertices of the object are determined in EnergyPlus idf file.
+This is similar than an other-side surface in EnergyPlus.
 
 
 FMI-QSS
 -------
 
 Stuart to work on small example with time events (sampler) and with reinit.
+Need updated OCT distribution.
+
 Inform Modelon about any open issues for these constructs.
 
 CI testing (funnel)
@@ -127,6 +136,13 @@ MSL 4.0 beta testing
 ---------------------
 
 Michael to test Buildings library with MSL 4.0.0 beta.
+
+
+OS X
+----
+
+Include in this year's NREL contract.
+Support for Spawn on OS X (won't include the optimization and other Modelon libraries).
 
 
 Optimica license protection
