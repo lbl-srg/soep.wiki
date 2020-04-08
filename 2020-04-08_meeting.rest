@@ -35,8 +35,8 @@ Participants
 ============
 
 | Kyle Benne
+| Jianjun Hu
 | Stuart Mentzer
-| Amir Roth
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -84,8 +84,12 @@ Next, work on
   ``const size_t nCat = fmi2_import_get_log_categories_num(bui->fmu);``
   * Kyle to create installer package for all three platforms.
 
+Kyle addressed start time. Next addressing zones that are not in Modelica
+but in idf.
 
-Kyle works on actuators and schedule support.
+
+Actuators and schedule should work on the EnergyPlus side.
+
 Goal is to have a Buildings library release with Spawn before the peer-review.
 
 Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
@@ -93,27 +97,30 @@ Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
 Contract:
 .........
 
-1. All zones in the idf file must have a zone model in Modelica. Otherwise
-   the simulation stops with an error.
-2. If there is an HVAC system in the idf file, then EnergyPlus issues a warning,
-   the EnergyPlus HVAC system is not simulated, but the coupled EnergyPlus/Modelica
-   simulation proceeds.
-3. For the EnergyPlus envelope, either the CTF transfer function or the finite difference
+1. If there is a thermal zone in Modelica, then there need to be a Zone object in the idf file.
+   Otherwise the simulation stops with an error. EnergyPlus reports a Fatal Error to its error file
+   and to the FMI API call.
+2. If there is an Zone object in the idf file but no thermal zone in Modelica for this EnergyPlus zone,
+   then EnergyPlus simulates the zone using free floating temperature. There is no HVAC system, but may
+   be internal gains. EnergyPlus reports an information message to its error file and to the FMI API call.
+3. All HVAC objects in the idf file will be removed by the Spawn executable
+   before it writes the idf file to the FMU.
+4. For the EnergyPlus envelope, either the CTF transfer function or the finite difference
    method can be used.
-4. Output variables and EMS actuators need not be present in the idf file.
+5. Output variables and EMS actuators need not be present in the idf file.
 
 Radiant systems
 ---------------
 
 Posted specification.
 
+Kyle to review specification.
+
 FMI-QSS
 -------
 
 Stuart to work on small example with time events (sampler) and with reinit.
 Need updated OCT distribution.
-
-Inform Modelon about any open issues for these constructs.
 
 CI testing (funnel)
 -------------------
@@ -127,7 +134,8 @@ Next:
 MSL 4.0 beta testing
 ---------------------
 
-Michael to test Buildings library with MSL 4.0.0 beta.
+Michael test Buildings library with MSL 4.0.0 beta. All tests work.
+Same for MSL 3.2.3 build4 beta.
 
 
 OS X
