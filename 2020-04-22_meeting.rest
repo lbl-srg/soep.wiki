@@ -34,12 +34,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Jianjun Hu
 | Stuart Mentzer
-| Hubertus Tummescheit
+| Joshua New
 | Michael Wetter
 
 Minutes
@@ -89,6 +86,12 @@ Next, work on
 Kyle addressed start time. Next addressing zones that are not in Modelica
 but in idf.
 
+Kyle posted new binary. Now all room air temperatures are computed using warm up,
+which is not good. Need to refactor to freeze room air temperatures at initial temperature
+as requested from Modelica.
+Rooms not in Modelica will do warm-up to compute their room
+temperature. Warm-up stops when *all* inside-facing surface temperatures stabilized at mid-night
+in all rooms, whether present or not in Modelica.
 
 Actuators and schedule should work on the EnergyPlus side.
 
@@ -125,6 +128,22 @@ Stuart to work on small example with time events (sampler) and with reinit.
 Need updated OCT distribution.
 
 Decide when to update output variables that have no state dependency.
+
+| u = if t > 1 then 1 else 2;
+| s = 2 * u; // local variable, not reported at a QSS step
+| dx/dt = s-x;
+
+Output variables:
+
+| s = 2 * u;
+| y = 2*x;
+
+Make evaluating all internal (non-output) variables an optional flag
+at discrete sample times (say 2 minutes),
+and then benchmark using a large model to see the cost.
+
+Optionally, allow all variables to be reported at each QSS step
+inside a user specified time interval.
 
 CI testing (funnel)
 -------------------
