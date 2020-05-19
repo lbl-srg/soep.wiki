@@ -67,7 +67,11 @@ Next, work on
   * Kyle to provide list of supported output variables, and statement of how non-supported output variables are handled,
     https://github.com/NREL/Spawn/commit/e443d634ab4f15d5d69e487fcc206c7d4f403353
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
+  * Kyle to remove model.spawn. It has the same information as ModelicaBuildingsEnergyPlus.json (other than that
+    some path are absolute and some are relative in model.spawn).
   * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones.
+    Also avoid multiple copies, for example, tmp-simulation-OneZone.building has most files twice, including
+    the binaries (total 183 MB).
     Kyle will add a flag to be used to specify the output file directory.
   * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
     See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
