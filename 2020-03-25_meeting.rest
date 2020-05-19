@@ -70,12 +70,16 @@ Next, work on
     Should be addressed in next built.
   * Kyle to make EnergyPlus ignore RunPeriod (currently Spawn just hangs), https://github.com/lbl-srg/modelica-buildings/issues/1678.
     Should be addressed in next built.
+  * Kyle to remove model.spawn. It has the same information as ModelicaBuildingsEnergyPlus.json (other than that
+    some path are absolute and some are relative in model.spawn).
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
   * Michael/Kun to implement example with single zone model, https://github.com/lbl-srg/modelica-buildings/issues/1582
   * Kyle to trigger an error if condition 1 below is not satisfied (or we need to change the contract)
   * Kyle to make an FMU that does not compress the files.
     Should be addressed in next built, by default no compression, but also has option not to zip it.
   * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones.
+    Also avoid multiple copies, for example, tmp-simulation-OneZone.building has most files twice, including
+    the binaries (total 183 MB).
     Kyle will add a flag to be used to specify the output file directory.
   * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
     See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
