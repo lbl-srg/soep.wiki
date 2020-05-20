@@ -34,11 +34,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
+| Jianjun Hu
 | Stuart Mentzer
 | Joshua New
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -186,6 +186,9 @@ None.
 
 New action items
 ================
+
+Michael to move Modelica/EnergyPlus related open issues to
+Buildings Library repository issues for easier tracking.
 
 See next steps under "Refactoring room air balance".
 
