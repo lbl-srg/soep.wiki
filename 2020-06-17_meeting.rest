@@ -95,9 +95,12 @@ in all rooms, whether present or not in Modelica.
 
 Goal was to have a Buildings library release with Spawn before the peer-review.
 
-AOP 6/30: Couple controls I/O. (Blocked, see above.)
-AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
-FY20 task: Add support for radiative systems.
+LBL AOP 6/30: Couple controls I/O. (Blocked, see above.)
+
+LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
+
+LBL FY20 task: Add support for radiative systems.
+
 
 Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
 
