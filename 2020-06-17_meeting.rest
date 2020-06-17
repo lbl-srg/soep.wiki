@@ -1,7 +1,7 @@
 SOEP Coordination meeting
 =========================
 
-Date: May 20, 2020, 8:15am-9am Pacific Times
+Date: June 17, 2020, 8:15am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the Modelica integration for SOEP.
 
@@ -37,7 +37,7 @@ Participants
 | Kyle Benne
 | Jianjun Hu
 | Stuart Mentzer
-| Joshua New
+| Amir Roth
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -126,30 +126,13 @@ Posted specification (https://lbl-srg.github.io/soep/softwareArchitecture.html#c
 
 Kyle to review specification (since April 2020).
 
+No discussion.
+
 
 FMI-QSS
 -------
 
-Stuart to work on small example with time events (sampler) and with reinit.
-Need updated OCT distribution.
-
-Decide when to update output variables that have no state dependency.
-
-| u = if t > 1 then 1 else 2;
-| s = 2 * u; // local variable, not reported at a QSS step
-| dx/dt = s-x;
-
-Output variables:
-
-| s = 2 * u;
-| y = 2*x;
-
-Make evaluating all internal (non-output) variables an optional flag
-at discrete sample times (say 2 minutes),
-and then benchmark using a large model to see the cost.
-
-Optionally, allow all variables to be reported at each QSS step
-inside a user specified time interval.
+Stuart will share progress through email.
 
 CI testing (funnel)
 -------------------
@@ -160,12 +143,12 @@ No discussions.
 OS X
 ----
 
-xxx
+No discussions.
 
 Optimica license protection
 ---------------------------
 
-xxx
+No discussions.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
