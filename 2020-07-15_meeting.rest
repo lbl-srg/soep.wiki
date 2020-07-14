@@ -1,0 +1,179 @@
+SOEP Coordination meeting
+=========================
+
+Date: July 15, 2020, 8:15am-9am Pacific Times
+
+The purpose of this meeting is to coordinate the Modelica integration for SOEP.
+
+Meeting information
+-------------------
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/my/mwetter
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+
+Agenda
+------
+
+#. Previous action items.
+#. Kyle, Michael: Refactoring room air heat and mass balance.
+#. Kyle, Michael: EnergyPlus I/O variables.
+#. Michael, Kyle: Support for radiant systems.
+#. Stuart: FMI-QSS.
+#. Kyle, Michael: Optimica license protection.
+#. Jianjun: JSON representation for OS front-end to Modelica
+#. Other items
+
+
+Participants
+============
+
+*to be updated*
+
+| Kyle Benne
+| Jianjun Hu
+| Stuart Mentzer
+| Amir Roth
+| Hubertus Tummescheit
+| Michael Wetter
+
+Minutes
+=======
+
+
+Numerical investigations
+------------------------
+
+This needs analysis of a Modelon staff who can look into the solver.
+
+
+Refactoring room air balance
+----------------------------
+
+Branch `issue1129_energyPlus_zone` works for multiple buildings for
+JModelica, Dymola and OpenModelica.
+
+Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
+
+Next, work on
+
+  * Kyle to correct wrong radiation temperature, https://github.com/lbl-srg/modelica-buildings/issues/1954
+  * Michael to add validation for schedules and EMS actuators, https://github.com/lbl-srg/modelica-buildings/issues/1633
+
+    * Kyle to fix blocker: https://github.com/lbl-srg/modelica-buildings/issues/2002
+    * Kyle to look at blocker: https://github.com/lbl-srg/modelica-buildings/issues/2000
+      (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
+
+  * Kyle to provide description for user guide for how warmup works. (Email from May 5, 2020).
+  * Kyle to add filter level of info/error/fatal errors. See code near
+    ``const size_t nCat = fmi2_import_get_log_categories_num(bui->fmu);`` (Pending since October 2019)
+  * Kyle to look into numerical instability (walls may be initialized to wrong temperature).
+    See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop` or
+    `Experimental/EnergyPlus/Validation/OneZone` and set the initial room temperature to 10 degC.
+    (Pending since Nov. 2019)
+  * Kyle to provide list of supported output variables, and statement of how non-supported output variables are handled,
+    https://github.com/NREL/Spawn/commit/e443d634ab4f15d5d69e487fcc206c7d4f403353
+  * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
+  * Kyle to remove model.spawn. It has the same information as ModelicaBuildingsEnergyPlus.json (other than that
+    some path are absolute and some are relative in model.spawn).
+  * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones.
+    Also avoid multiple copies, for example, tmp-simulation-OneZone.building has most files twice, including
+    the binaries (total 183 MB).
+    Kyle will add a flag to be used to specify the output file directory.
+  * Kyle to create installer package for all three platforms.
+
+
+Need to refactor to freeze room air temperatures at initial temperature
+as requested from Modelica.
+Rooms not in Modelica will do warm-up to compute their room
+temperature. Warm-up stops when *all* inside-facing surface temperatures stabilized at mid-night
+in all rooms, whether present or not in Modelica.
+
+Goal was to have a Buildings library release with Spawn before the peer-review.
+
+LBL AOP 6/30: Couple controls I/O. (Blocked, see above.)
+
+LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
+
+LBL FY20 task: Add support for radiative systems.
+
+
+Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
+
+Contract:
+.........
+
+1. If there is a thermal zone in Modelica, then there need to be a Zone object in the idf file.
+   Otherwise the simulation stops with an error. EnergyPlus reports a Fatal Error to its error file
+   and to the FMI API call.
+2. If there is an Zone object in the idf file but no thermal zone in Modelica for this EnergyPlus zone,
+   then EnergyPlus simulates the zone using free floating temperature. There is no HVAC system, but may
+   be internal gains. EnergyPlus reports an information message to its error file and to the FMI API call.
+3. All HVAC objects in the idf file will be removed by the Spawn executable
+   before it writes the idf file to the FMU.
+4. For the EnergyPlus envelope, either the CTF transfer function or the finite difference
+   method can be used.
+5. Output variables and EMS actuators need not be present in the idf file.
+
+Radiant systems
+---------------
+
+Posted specification (https://lbl-srg.github.io/soep/softwareArchitecture.html#coupling-of-a-zone-surface).
+
+Kyle to review specification (since April 2020).
+
+No discussion.
+
+
+FMI-QSS
+-------
+
+xxx
+
+
+OS X
+----
+
+xxx
+
+Optimica license protection
+---------------------------
+
+xxx
+
+JSON representation for OS front-end to Modelica
+------------------------------------------------
+
+xxx
+
+To do:
+
+- Address TypeError issues reported in https://github.com/lbl-srg/modelica-json/issues/106.
+
+- Enable parsing packages in CDL mode (https://github.com/lbl-srg/modelica-buildings/issues/1779) -- closed.
+
+- Handling replaceable models.
+
+
+Other items
+-----------
+
+None.
+
+New action items
+================
+
+xxx
+
+
+Previous action items
+=====================
+
+Michael to keep working with Modelon on making dp of pressure drop elements
+a state rather than p using stateSelect.
