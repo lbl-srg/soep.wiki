@@ -34,13 +34,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Jianjun Hu
 | Stuart Mentzer
+| Joshua New
 | Amir Roth
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -80,14 +77,12 @@ Next, work on
   * Kyle to provide list of supported output variables, and statement of how non-supported output variables are handled,
     https://github.com/NREL/Spawn/commit/e443d634ab4f15d5d69e487fcc206c7d4f403353
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/pull/1663
-  * Kyle to remove model.spawn. It has the same information as ModelicaBuildingsEnergyPlus.json (other than that
+  * Kyle to move model.spawn to resources folder. It has the same information as
+    ModelicaBuildingsEnergyPlus.json (other than that
     some path are absolute and some are relative in model.spawn).
   * Kyle to look into generating all outputs in the folder tmp-simulation-TwoIdenticalZones.
     Also avoid multiple copies, for example, tmp-simulation-OneZone.building has most files twice, including
     the binaries (total 183 MB).
-    Kyle will add a flag to be used to specify the output file directory.
-  * Kyle to create installer package for all three platforms.
-
 
 Need to refactor to freeze room air temperatures at initial temperature
 as requested from Modelica.
@@ -101,7 +96,7 @@ LBL AOP 6/30: Couple controls I/O. (Blocked, see above.)
 
 LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
 
-LBL FY20 task: Add support for radiative systems.
+LBL FY20 task: Add support for radiative systems. Move milestone to Q2 FY21 for LBL and Q1 for NREL.
 
 
 Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
@@ -134,23 +129,27 @@ No discussion.
 FMI-QSS
 -------
 
-xxx
+Binning is working. Stuart to work on more test cases of Buildings library.
+Parallization is not promising at least for the current size of models.
+
+xml file does not have all event indicators for discrete variables
+that are not continuous state.
 
 
 OS X
 ----
 
-xxx
+No discussions.
 
 Optimica license protection
 ---------------------------
 
-xxx
+No discussions.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussions.
 
 To do:
 
@@ -169,7 +168,7 @@ None.
 New action items
 ================
 
-xxx
+Michael to add issue about "numerical instability" above.
 
 
 Previous action items
