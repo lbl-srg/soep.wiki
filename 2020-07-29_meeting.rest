@@ -22,7 +22,8 @@ Agenda
 ------
 
 #. Previous action items.
-#. SimBuild presentation
+#. SimBuild presentation.
+#. Release of Spawn coupling.
 #. Kyle, Michael: Refactoring room air heat and mass balance.
 #. Kyle, Michael: EnergyPlus I/O variables.
 #. Michael, Kyle: Support for radiant systems.
