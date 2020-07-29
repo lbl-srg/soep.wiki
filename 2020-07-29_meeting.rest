@@ -36,12 +36,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
+| Jianjun Hu
+| Hubertus Tummescheit
 | Stuart Mentzer
-| Joshua New
-| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -141,10 +139,11 @@ xml file does not have all event indicators for discrete variables
 that are not continuous state.
 
 
-OS X
-----
+OS X and Windows
+----------------
 
-No discussions.
+Binaries are also posted for OS X and Windows.
+These can be pulled into the Buildings library (first for Windows).
 
 Optimica license protection
 ---------------------------
@@ -171,11 +170,13 @@ None.
 New action items
 ================
 
-Michael to add issue about "numerical instability" above.
+xxx.
 
 
 Previous action items
 =====================
+
+Michael to add issue about "numerical instability" above.
 
 Michael to keep working with Modelon on making dp of pressure drop elements
 a state rather than p using stateSelect.
