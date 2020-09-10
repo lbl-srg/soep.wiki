@@ -35,12 +35,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Jianjun Hu
 | Hubertus Tummescheit
-| Stuart Mentzer
 | Michael Wetter
 
 Minutes
@@ -64,9 +60,9 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 Next, work on
 
   * Kyle to work on support of `QRad_flow`, https://github.com/lbl-srg/modelica-buildings/issues/1954
-  * Michael to add validation for schedules and EMS actuators, https://github.com/lbl-srg/modelica-buildings/issues/1633
+  * [Done] Michael to add validation for schedules and EMS actuators, https://github.com/lbl-srg/modelica-buildings/issues/1633
 
-    * [closed] Kyle to fix blocker: https://github.com/lbl-srg/modelica-buildings/issues/2002
+    * [Done] Kyle to fix blocker: https://github.com/lbl-srg/modelica-buildings/issues/2002
     * [For FY21] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
 
@@ -119,12 +115,17 @@ To be done in FY 21.
 FMI-QSS
 -------
 
-xxx
+Stuart works on estimate for how much function calls are reduced
+if there is no numerical noise from derivative approximation.
 
 OS X and Windows
 ----------------
 
-xxx
+OS X to be done in FY 21.
+
+Windows works on Modelica side up to the point where the, at this point missing,
+binaries are called.
+Kyle posted binaries this morning.
 
 Optimica license protection
 ---------------------------
@@ -151,7 +152,11 @@ None.
 New action items
 ================
 
-xxx
+Kyle to prioritize implementation of
+`QRad_flow`, https://github.com/lbl-srg/modelica-buildings/issues/1954
+and Windows testing.
+
+Michael to work on Windows testing.
 
 
 Previous action items
