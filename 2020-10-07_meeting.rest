@@ -36,7 +36,9 @@ Participants
 ============
 
 | Kyle Benne
-| Hubertus Tummescheit
+| Sen Huang
+| Stuart Mentzer
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -114,14 +116,12 @@ OS X and Windows
 
 OS X to be done in FY 21.
 
-Windows works on Modelica side up to the point where the, at this point missing,
-binaries are called.
-Kyle posted binaries this morning.
-
 Optimica license protection
 ---------------------------
 
 No discussions.
+
+Kyle to look into license protection provided by Modelon.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
@@ -155,3 +155,5 @@ Previous action items
 
 Michael to keep working with Modelon on making dp of pressure drop elements
 a state rather than p using stateSelect.
+
+Kyle to look into license protection provided by Modelon.
