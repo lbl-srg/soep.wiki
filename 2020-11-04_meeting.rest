@@ -35,12 +35,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Sen Huang
-| Stuart Mentzer
-| Amir Roth
+| Jianjun Hu
+| Joshua New
 | Michael Wetter
 
 Minutes
@@ -51,20 +48,16 @@ Release of Spawn coupling
 -------------------------
 
 See milestones.
-Linux 64 and Windows 64.
+Linux 64 and Windows 64 are working now.
 
 Refactoring room air balance
 ----------------------------
-
-Branch `issue1129_energyPlus_zone` works for multiple buildings for
-JModelica, Dymola and OpenModelica.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
 Next, work on
 
-  * [Completed.] Kyle to work on support of `QRad_flow`, https://github.com/lbl-srg/modelica-buildings/issues/1954
-  * [Completed, in PR.] Kyle to address https://github.com/lbl-srg/modelica-buildings/issues/2132#issuecomment-693673707
+  * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
   * [For FY21] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
   * [For FY21] Kyle to look into numerical instability (walls may be initialized to wrong temperature).
@@ -73,10 +66,15 @@ Next, work on
     (Pending since Nov. 2019)
   * Kyle to provide list of supported output variables, and statement of how non-supported output variables are handled,
     https://github.com/NREL/Spawn/commit/e443d634ab4f15d5d69e487fcc206c7d4f403353
+    Outputs not in idf but supported will work.
+    Outputs not supported just won't be in the xml file, Kyle will work on issuing a log
+    when spawn.exe is called with an output variable that does not exist.
+    Actuators are handled differently, may be addressed later.
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/issues/1502
   * Kyle to move model.spawn to resources folder. It has the same information as
     ModelicaBuildingsEnergyPlus.json (other than that
-    some path are absolute and some are relative in model.spawn). https://github.com/lbl-srg/modelica-buildings/issues/2215
+    some path are absolute and some are relative in model.spawn). https://github.com/lbl-srg/modelica-buildings/issues/2215.
+    Binaries are posted.
 
 LBL AOP 6/30: Couple controls I/O. (Ready.)
 
@@ -113,10 +111,13 @@ FMI-QSS
 Stuart works on estimate for how much function calls are reduced
 if there is no numerical noise from derivative approximation.
 
-OS X and Windows
-----------------
+Stuart works on benchmarking of events.
+
+OS X
+----
 
 OS X to be done in FY 21.
+Binaries are posted.
 
 Optimica license protection
 ---------------------------
@@ -145,17 +146,12 @@ None.
 New action items
 ================
 
-xxx
+Michael to make new issue about logging of schedule and rel. humidity.
+
+Michael to test on OpenModelica.
 
 Previous action items
 =====================
-
-[Completed.] Kyle to prioritize implementation of
-`QRad_flow`, https://github.com/lbl-srg/modelica-buildings/issues/1954
-and Windows testing.
-
-[In PR https://github.com/lbl-srg/modelica-buildings/pull/2216.] Michael to work on Windows testing.
-
 
 Michael to keep working with Modelon on making dp of pressure drop elements
 a state rather than p using stateSelect.
