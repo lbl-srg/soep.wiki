@@ -35,11 +35,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Jianjun Hu
 | Joshua New
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -50,7 +49,6 @@ Release of Spawn coupling
 -------------------------
 
 See milestones.
-Linux 64 and Windows 64 are working now.
 
 Refactoring room air balance
 ----------------------------
@@ -74,7 +72,7 @@ Next, work on
     when spawn.exe is called with an output variable that does not exist.
     Actuators are handled differently, may be addressed later.
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/issues/1502
-  * Kyle to move model.spawn to resources folder. It has the same information as
+  * [Completed] Kyle to move model.spawn to resources folder. It has the same information as
     ModelicaBuildingsEnergyPlus.json (other than that
     some path are absolute and some are relative in model.spawn). https://github.com/lbl-srg/modelica-buildings/issues/2215.
     Binaries are posted.
@@ -114,11 +112,6 @@ if there is no numerical noise from derivative approximation.
 
 Stuart works on benchmarking of events.
 
-OS X
-----
-
-OS X to be done in FY 21.
-Binaries are posted.
 
 Optimica license protection
 ---------------------------
@@ -147,13 +140,13 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
 
 Michael to keep working with Modelon on making dp of pressure drop elements
-a state rather than p using stateSelect.
+a state rather than p using stateSelect. Check tearing variables and make sure they don't go to zero.
 
 Kyle to look into license protection provided by Modelon.
 
