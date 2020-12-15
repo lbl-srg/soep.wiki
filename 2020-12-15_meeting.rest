@@ -35,11 +35,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
-| Kyle Benne
-| Jianjun Hu
+| Stuart Mentzer
 | Joshua New
-| Hubertus Tummescheit
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -58,7 +56,7 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 
 Next, work on
 
-  * EnergyPlus returns wrong schedule value at t=0 (https://github.com/lbl-srg/modelica-buildings/issues/2289)
+  * [Model corrected] EnergyPlus returns wrong schedule value at t=0 (https://github.com/lbl-srg/modelica-buildings/issues/2289)
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
   * [For FY21] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
@@ -74,12 +72,9 @@ Next, work on
     when spawn.exe is called with an output variable that does not exist.
     Actuators are handled differently, may be addressed later.
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/issues/1502
-  * [Completed] Kyle to move model.spawn to resources folder. It has the same information as
-    ModelicaBuildingsEnergyPlus.json (other than that
-    some path are absolute and some are relative in model.spawn). https://github.com/lbl-srg/modelica-buildings/issues/2215.
-    Binaries are posted.
 
 LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
+OK to release in early 2021.
 
 Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
 
@@ -114,6 +109,7 @@ if there is no numerical noise from derivative approximation.
 
 Stuart works on benchmarking of events.
 
+Stuart shared doc with problematic models, to be reviewed and then discussed with Modelon.
 
 Optimica license protection
 ---------------------------
@@ -121,6 +117,8 @@ Optimica license protection
 No discussions.
 
 Kyle to look into license protection provided by Modelon.
+
+Michael provided feedback to Modelon draft proposal. To be discussed in January.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
