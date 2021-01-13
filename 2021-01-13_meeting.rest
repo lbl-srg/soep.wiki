@@ -35,11 +35,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Stuart Mentzer
-| Joshua New
-| Amir Roth
+| Kyle Benne
 | Michael Wetter
 
 Minutes
@@ -59,13 +55,12 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 Next, work on
 
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
-  * [For FY21] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
+  * [For FY21, Q2] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
-  * [For FY21] Kyle to look into numerical instability (walls may be initialized to wrong temperature).
+  * [For FY21, Q2] Kyle to look into numerical instability (walls may be initialized to wrong temperature).
     See for example `Experimental/EnergyPlus/Examples/VAVReheatRefBldgSmallOffice/FloorOpenLoop`.
     The temperature in the attic should not raise in the first hour.
     (Pending since Nov. 2019)
-  * [Done.] Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/issues/1502
   * Add I/O variables for surfaces, https://github.com/lbl-srg/modelica-buildings/issues/2322
   * Michael: Change format of logging, https://github.com/lbl-srg/modelica-buildings/issues/2317
   * Simulation hangs if simulated past 363 days, https://github.com/lbl-srg/modelica-buildings/issues/2314
@@ -105,17 +100,17 @@ To be done in FY 21.
 FMI-QSS
 -------
 
-xxx
+No discuss.
 
 Optimica license protection
 ---------------------------
 
-xxx
+Michael works with Modelon on license protection.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussion.
 
 To do:
 
