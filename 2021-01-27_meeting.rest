@@ -36,16 +36,27 @@ Participants
 ============
 
 | Kyle Benne
+| Stuart Mentzer
+| Baptiste Ravache
+| Amir Roth
 | Michael Wetter
 
 Minutes
 =======
 
+Milestones
+----------
+
+| LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+. OK to release in early 2021.
+|  (https://github.com/lbl-srg/modelica-buildings/milestone/18)
+| LBL AOP 3/30: Implemented radiant slab coupling in Spawn.
+| LBL AOP 3/30: Release Buildings Library with radiant slab coupling.
+| LBL AOP 6/30 (go/no-go): Posted beta version of Spawn (jointly with NREL, Objexx and Modelon)
 
 Release of Spawn coupling
 -------------------------
 
-See milestones.
+
 
 Refactoring room air balance
 ----------------------------
@@ -98,7 +109,10 @@ To be done in FY 21.
 FMI-QSS
 -------
 
-xxx
+Improved derivative approximation to use forward derivatives after events.
+Next is to work on improved root finder for cubic equations.
+
+Works on more examples later this week to investigate what condidtions cause problems.
 
 Optimica license protection
 ---------------------------
@@ -108,7 +122,7 @@ Michael works with Modelon on license protection.
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussion.
 
 To do:
 
@@ -118,12 +132,12 @@ To do:
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
