@@ -43,6 +43,14 @@ Participants
 Minutes
 =======
 
+Milestones
+----------
+
+| LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+. OK to release in early 2021.
+|  (https://github.com/lbl-srg/modelica-buildings/milestone/18)
+| LBL AOP 3/30: Implemented radiant slab coupling in Spawn.
+| LBL AOP 3/30: Release Buildings Library with radiant slab coupling.
+| LBL AOP 6/30 (go/no-go): Posted beta version of Spawn (jointly with NREL, Objexx and Modelon)
 
 Release of Spawn coupling
 -------------------------
@@ -73,10 +81,8 @@ Next, work on
     Actuators are handled differently, may be addressed later.
   * Michael/Milica to use thermal zones in larger model, https://github.com/lbl-srg/modelica-buildings/issues/1502
 
-LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
-OK to release in early 2021.
-
 Kyle to work on emitting all EnergyPlus objects that are supported by Spawn.
+
 
 Contract:
 .........
