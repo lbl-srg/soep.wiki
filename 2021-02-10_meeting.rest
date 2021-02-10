@@ -35,11 +35,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Stuart Mentzer
 | Baptiste Ravache
-| Amir Roth
+| Joshua New
 | Michael Wetter
 
 Minutes
@@ -57,7 +55,7 @@ Milestones
 Release of Spawn coupling
 -------------------------
 
-xxx
+Planned in a few weeks.
 
 Refactoring room air balance
 ----------------------------
@@ -108,15 +106,12 @@ To be done in FY 21.
 FMI-QSS
 -------
 
-Improved derivative approximation to use forward derivatives after events.
-Next is to work on improved root finder for cubic equations.
-
-Works on more examples later this week to investigate what condidtions cause problems.
+No discussion.
 
 Optimica license protection
 ---------------------------
 
-Michael works with Modelon on license protection.
+Modelon is working on implementation.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
@@ -141,5 +136,4 @@ None.
 Previous action items
 =====================
 
-Michael to keep working with Modelon on making dp of pressure drop elements
-a state rather than p using stateSelect. Check tearing variables and make sure they don't go to zero.
+None.
