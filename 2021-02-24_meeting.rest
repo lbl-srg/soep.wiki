@@ -35,10 +35,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Baptiste Ravache
 | Joshua New
+| Amir Roth
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -56,10 +56,11 @@ Milestones
 Release of Spawn coupling
 -------------------------
 
-xxx
+Release about a couple of weeks past the E+ release to allow for testing and final documentations.
+Amir fine with move the Spawn release past the E+ date.
 
-Refactoring room air balance
-----------------------------
+Refactoring Spawn-Modelica coupling
+-----------------------------------
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
@@ -101,23 +102,21 @@ Radiant systems
 
 Specfication at https://lbl-srg.github.io/soep/softwareArchitecture.html#coupling-of-a-zone-surface.
 
-xxx
-
 
 FMI-QSS
 -------
 
-xxx
+Stuart to analyze why some discrete variables seem to be not correctly initialized.
 
 Optimica license protection
 ---------------------------
 
-xxx
+Hubertus to check/update status.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
 
-xxx
+No discussion.
 
 
 Other items
@@ -128,7 +127,7 @@ None.
 New action items
 ================
 
-None.
+Kyle to share binaries for the surface coupling testing (Linux only for now, outside of the regular CI testing).
 
 Previous action items
 =====================
