@@ -37,7 +37,7 @@ Participants
 
 | Kyle Benne
 | Joshua New
-| Amir Roth
+| Baptiste Ravache
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -57,7 +57,7 @@ Milestones
 Modelica Conference Paper
 -------------------------
 
-xxx
+To be developed with Kyle and Baptiste as co-author.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -74,9 +74,20 @@ Next, work on
     The temperature in the attic should not raise in the first hour.
     (Pending since Nov. 2019)
   * Add I/O variables for surfaces, https://github.com/lbl-srg/modelica-buildings/issues/2322
+    Initialiation to 0 K should be fixed in tonights built.
   * Remove warnings issued by EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/2220
   * Support negative start time in EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/1938
 
+
+Surface heat flux validation.
+
+Test 1: Use 2 zones, separated by one surface. Set surface temperatures on both sides, and different room air temperatures.
+Difference in heat flux at surfaces must be the heat flux that goes through the wall at steady state.
+
+Possible 2nd Test: Set the surface of an outside wall (room-side surface) and check heat conduction to outside.
+Maybe use steady-state heat conduction.
+
+Tests to be implemented in EnergyPlus CI testing by Kyle.
 
 LBL AOP 9/30 (go/no-go): Release that can couple Modelica-based control to E+.
 OK to release in early 2021.
@@ -105,7 +116,7 @@ Specfication at https://lbl-srg.github.io/soep/softwareArchitecture.html#couplin
 FMI-QSS
 -------
 
-Stuart to analyze why some discrete variables seem to be not correctly initialized.
+Separate call planned for next week.
 
 Optimica license protection
 ---------------------------
@@ -126,10 +137,12 @@ None.
 New action items
 ================
 
-xxx
+Kyle to add validation of setting surfaces in EnergyPlus.
+
+Michael to test the new binary for setting the surface temperature.
 
 Previous action items
 =====================
 
-Kyle to share binaries for the surface coupling testing (Linux only for now, outside of the regular CI testing).
+Done. Kyle to share binaries for the surface coupling testing (Linux only for now, outside of the regular CI testing).
 
