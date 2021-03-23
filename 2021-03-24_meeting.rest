@@ -67,6 +67,9 @@ Modelica Conference Paper
 
 To be developed with Kyle and Baptiste as co-author.
 
+Finish draft by March 29.
+Final revisions for last review by April 9.
+
 EnergyPlus-Modelica coupling
 ----------------------------
 
