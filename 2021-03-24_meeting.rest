@@ -74,6 +74,8 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 
 Next, work on
 
+  * Surface attributes, https://github.com/NREL/Spawn/pull/19
+  * Segmentation fault, https://github.com/NREL/Spawn/issues/15
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
   * [For FY21, Q2] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
