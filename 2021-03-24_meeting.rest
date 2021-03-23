@@ -122,6 +122,45 @@ Radiant systems
 
 Specfication at https://lbl-srg.github.io/soep/softwareArchitecture.html#coupling-of-a-zone-surface.
 
+How would the other side surface temperature be modeled if these objects where a radiant slab:
+```
+  BuildingSurface:Detailed,
+    Living:Floor,            !- Name
+    FLOOR,                   !- Surface Type
+    FLOOR:LIVING,            !- Construction Name
+    LIVING ZONE,             !- Zone Name
+    Surface,                 !- Outside Boundary Condition
+    Living:Floor,            !- Outside Boundary Condition Object
+    NoSun,                   !- Sun Exposure
+    NoWind,                  !- Wind Exposure
+    0,                       !- View Factor to Ground
+    4,                       !- Number of Vertices
+    0,0,0,  !- X,Y,Z ==> Vertex 1 {m}
+    0,10.778,0,  !- X,Y,Z ==> Vertex 2 {m}
+    17.242,10.778,0,  !- X,Y,Z ==> Vertex 3 {m}
+    17.242,0,0;  !- X,Y,Z ==> Vertex 4 {m}
+```
+For now, the above is modeled with the slab coupled to a ground model in Modelica, but could we use the ground model of EnergyPlus?
+
+How would we couple the outside facing surface of a radiant ceiling if it were used to model the construction below?
+```
+  BuildingSurface:Detailed,
+    WestRoof,                !- Name
+    ROOF,                    !- Surface Type
+    ROOF,                    !- Construction Name
+    ATTIC ZONE,              !- Zone Name
+    Outdoors,                !- Outside Boundary Condition
+    ,                        !- Outside Boundary Condition Object
+    SunExposed,              !- Sun Exposure
+    WindExposed,             !- Wind Exposure
+    0.9,                     !- View Factor to Ground
+    4,                       !- Number of Vertices
+    10.323,16.876,2.4384,  !- X,Y,Z ==> Vertex 1 {m}
+    10.323,10.778,2.4384,  !- X,Y,Z ==> Vertex 2 {m}
+    13.782,7.3172,3.8804,  !- X,Y,Z ==> Vertex 3 {m}
+    13.782,16.876,3.8804;  !- X,Y,Z ==> Vertex 4 {m}
+```
+
 
 FMI-QSS
 -------
