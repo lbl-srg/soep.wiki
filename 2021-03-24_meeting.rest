@@ -164,6 +164,9 @@ How would we couple the outside facing surface of a radiant ceiling if it were u
     13.782,16.876,3.8804;  !- X,Y,Z ==> Vertex 4 {m}
 ```
 
+See proposed specification at https://github.com/lbl-srg/soep/issues/60
+and implementation at
+https://github.com/lbl-srg/modelica-buildings/tree/issue2358_spawn_surface_2_sided
 
 FMI-QSS
 -------
