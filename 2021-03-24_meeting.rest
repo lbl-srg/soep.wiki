@@ -36,11 +36,13 @@ Agenda
 Participants
 ============
 
-*To be updated*
 | Kyle Benne
+| Hakan Lyngsjo
+| Stuart Mentzer
 | Joshua New
 | Baptiste Ravache
 | Hubertus Tummescheit
+| Jianjun Hu
 | Michael Wetter
 
 Minutes
@@ -73,12 +75,14 @@ Final revisions for last review by April 9.
 EnergyPlus-Modelica coupling
 ----------------------------
 
+Binary code freeze by April 2.
+
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
 Next, work on
 
   * Surface attributes, https://github.com/NREL/Spawn/pull/19
-  * Segmentation fault, https://github.com/NREL/Spawn/issues/15
+  * Blocker, segmentation fault, https://github.com/NREL/Spawn/issues/15
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
   * [For FY21, Q2] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
@@ -126,6 +130,7 @@ Radiant systems
 Specfication at https://lbl-srg.github.io/soep/softwareArchitecture.html#coupling-of-a-zone-surface.
 
 How would the other side surface temperature be modeled if these objects where a radiant slab:
+
 ```
   BuildingSurface:Detailed,
     Living:Floor,            !- Name
@@ -168,15 +173,18 @@ See proposed specification at https://github.com/lbl-srg/soep/issues/60
 and implementation at
 https://github.com/lbl-srg/modelica-buildings/tree/issue2358_spawn_surface_2_sided
 
+Discussion: Move ahead with implementation of the new object for the April 2 freeze data.
+Michael to post specification today.
+
 FMI-QSS
 -------
 
-xxx
+No discussion. Stuart is working on analysis with Modelon.
 
 Optimica license protection
 ---------------------------
 
-xxx
+Next week should be Modelon-side implementation of license protection.
 
 JSON representation for OS front-end to Modelica
 ------------------------------------------------
@@ -192,12 +200,11 @@ None.
 New action items
 ================
 
-xxx
+Kyle/Michael: Work on implementation of interface for both surfaces of a construction, keeping freeze
+date of April 2 in mind.
 
 Previous action items
 =====================
 
 Kyle to add validation of setting surfaces in EnergyPlus.
-
-Michael to test the new binary for setting the surface temperature.
 
