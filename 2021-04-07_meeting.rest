@@ -29,21 +29,16 @@ Agenda
 #. Michael, Kyle: Support for radiant systems.
 #. Stuart: FMI-QSS.
 #. Kyle, Michael: Optimica license protection.
-#. Jianjun: JSON representation for OS front-end to Modelica
 #. Other items
 
 
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Hakan Lyngsjo
 | Stuart Mentzer
-| Joshua New
 | Baptiste Ravache
 | Hubertus Tummescheit
-| Jianjun Hu
 | Michael Wetter
 
 Minutes
@@ -58,11 +53,6 @@ Milestones
 | LBL AOP 3/30: Release Buildings Library with radiant slab coupling.
 | LBL AOP 6/30 (go/no-go): Posted beta version of Spawn (jointly with NREL, Objexx and Modelon)
 
-
-DOE Lab Sharing Session
------------------------
-
-xxx
 
 Modelica Conference Paper
 -------------------------
@@ -138,23 +128,15 @@ https://github.com/lbl-srg/modelica-buildings/tree/issue2358_spawn_surface_2_sid
 FMI-QSS
 -------
 
-xxx
+Built problems with directional derivatives are blocking for now.
+Works on directional derivatives.
 
 Stuart is working on analysis with Modelon.
 
 Optimica license protection
 ---------------------------
 
-xxx
-
 Next week should be Modelon-side implementation of license protection.
-
-JSON representation for OS front-end to Modelica
-------------------------------------------------
-
-xxx
-
-No discussion.
 
 
 Other items
@@ -165,13 +147,13 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
 
-Kyle/Michael: Work on implementation of interface for both surfaces of a construction, keeping freeze
-date of April 2 in mind.
+Kyle/Michael: Work on implementation of interface for both surfaces of a construction,
+keeping freeze date of April 2 in mind.
 
 Kyle to add validation of setting surfaces in EnergyPlus.
 
