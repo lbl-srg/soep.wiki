@@ -34,9 +34,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Stuart Mentzer
+| Hakan Lyngsjo
 | Baptiste Ravache
 | Hubertus Tummescheit
 | Michael Wetter
@@ -60,13 +59,12 @@ Modelon
 Optimica license protection: Next week should be Modelon-side implementation of license protection.
 
 OS X and Linux builds.
+FMI beta3 has a solution for where to place OS X binaries.
 
+FMI Library should work on OS X. LBL to try to compile. OpenModelica seems to use it on OS X.
 
 FMI-QSS
 -------
-
-Built problems with directional derivatives are blocking for now.
-Works on directional derivatives.
 
 Stuart is working on analysis with Modelon.
 
@@ -78,6 +76,7 @@ To be developed with Kyle and Baptiste as co-author.
 
 Finish draft by March 29.
 Final revisions for last review by April 9.
+Deadline moved to May 10.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -158,4 +157,3 @@ Kyle/Michael: Work on implementation of interface for both surfaces of a constru
 keeping freeze date of April 2 in mind.
 
 Kyle to add validation of setting surfaces in EnergyPlus.
-
