@@ -34,8 +34,6 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
 | Kyle Benne
 | Hakan Lyngsjo
 | Baptiste Ravache
@@ -131,7 +129,7 @@ Contract:
 Radiant systems
 ---------------
 
-xxx
+This is ready for release.
 
 
 Other items
@@ -148,6 +146,6 @@ Previous action items
 =====================
 
 Kyle/Michael: Work on implementation of interface for both surfaces of a construction,
-keeping freeze date of April 2 in mind.
+keeping freeze date of April 2 in mind. Done.
 
-Kyle to add validation of setting surfaces in EnergyPlus.
+Kyle to add validation of setting surfaces in EnergyPlus. Done.
