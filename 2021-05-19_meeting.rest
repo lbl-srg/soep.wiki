@@ -133,7 +133,4 @@ None.
 Previous action items
 =====================
 
-Kyle/Michael: Work on implementation of interface for both surfaces of a construction,
-keeping freeze date of April 2 in mind. Done.
-
-Kyle to add validation of setting surfaces in EnergyPlus. Done.
+Work on open issues for release, https://github.com/lbl-srg/modelica-buildings/milestone/18
