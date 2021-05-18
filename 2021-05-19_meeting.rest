@@ -80,6 +80,8 @@ EnergyPlus-Modelica coupling
 
 Binary code freeze by April 2.
 
+Since E+ has different binaries for Ubuntu 18.04 and 20.04, is Spawn expected to only work on Ubuntu 18.04?
+
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
 Clarification on https://github.com/lbl-srg/modelica-buildings/issues/2492
