@@ -36,8 +36,9 @@ Participants
 | Kyle Benne
 | Josh New
 | Baptiste Ravache
-| Stuart Mentzer
+| Hakan Lyngsjo
 | Hubertus Tummescheit
+| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -58,7 +59,8 @@ Modelon
 
 Optimica license protection.
 
-OS X and Linux builds.
+Start separate discussion for how to give developers access to Buildings library.
+
 
 Compiler integration
 --------------------
@@ -69,14 +71,7 @@ Kyle works on JModelica integration, and once this works, swaps it against OCT.
 FMI-QSS
 -------
 
-Stuart is working on analysis with Modelon.
-
-Stuart got OCT update, updates status page on test repository.
-Works first on full review of all test models with new OCT, then goes back to benchmark.
-Then works on default settings for QSS and goes back to AC control models, then to SimpleHouse.
-
-Stuart to work on a small example that illustrates problems with zero crossing for discussion with Christian.
-Need a deterministic contract to handle them robustly.
+No discussion, will have separate call this week.
 
 
 EnergyPlus-Modelica coupling
@@ -86,6 +81,11 @@ Binary code freeze by April 2.
 
 New blocker came up: https://github.com/lbl-srg/modelica-buildings/issues/2512
 This shows that end-to-end testing is needed across all idf files distributed with EnergyPlus.
+
+Release moved to July/August after test suited in https://github.com/lbl-srg/modelica-buildings/issues/2512#issuecomment-852418589
+works for the "nonhandled errors". This will move the DOE milestone.
+
+Release of Buildings Library 7.0.1 may proceed in June.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
