@@ -3,6 +3,8 @@ Coordination meetings
 
 Coordination meetings are held bi-weekly.
 
+`2021-06-16 Coordination meeting <2021-06-16_meeting>`_.
+
 `2021-06-02 Coordination meeting <2021-06-02_meeting>`_.
 
 `2021-05-19 Coordination meeting <2021-05-19_meeting>`_.
