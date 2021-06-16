@@ -31,14 +31,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Josh New
+| Stuart Mentzer
 | Baptiste Ravache
-| Hakan Lyngsjo
 | Hubertus Tummescheit
-| Amir Roth
 | Michael Wetter
 
 Minutes
@@ -62,25 +58,30 @@ Started separate discussion for how to give developers access to Buildings libra
 Compiler integration
 --------------------
 
-xxx
+NREL milestone to show that OCT can work within Spawn.
+
+Uses grail to compile Java to machine code.
+
+Design how to parse options, how to distribute (should binary call be used to create FMU?).
 
 
 FMI-QSS
 -------
 
-xxx
+Stuart finished review of models and reported on https://github.com/NREL/SOEP-QSS-Test/issues
+
 
 
 EnergyPlus-Modelica coupling
 ----------------------------
-
-Binary code freeze by April 2.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
 Next, work on
 
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
+    Should spawn.exe call be replaced by a call to a library function, with spawn.exe a wrapper for debugging?
+  * Buildings library to report last E+ fatal error, https://github.com/lbl-srg/modelica-buildings/issues/2521
   * [For FY21, Q2] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
   * [For FY21, Q2] Kyle to look into numerical instability (walls may be initialized to wrong temperature).
@@ -104,4 +105,4 @@ None.
 Previous action items
 =====================
 
-xxx
+None.
