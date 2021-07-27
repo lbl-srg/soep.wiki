@@ -33,6 +33,7 @@ Participants
 ============
 
 *to be updated*
+
 | Kyle Benne
 | Stuart Mentzer
 | Baptiste Ravache
