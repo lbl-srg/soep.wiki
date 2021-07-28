@@ -32,10 +32,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
+| Sen Huang
 | Stuart Mentzer
+| Joshua New
 | Baptiste Ravache
 | Hubertus Tummescheit
 | Michael Wetter
@@ -53,27 +53,31 @@ Milestones
 Lab call
 --------
 
-xxxx
+Discussed rough outline of tasks and funding allocation.
+Michael to work on it further in August.
+
+Michael to set up a planning call with OpenStudio team to better understand integration.
 
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-Stuart finished review of models and reported on https://github.com/NREL/SOEP-QSS-Test/issues
-
+No discussion.
 
 
 EnergyPlus-Modelica coupling
 ----------------------------
+
+No discussion.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
