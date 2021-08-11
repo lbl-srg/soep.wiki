@@ -32,13 +32,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
 | Sen Huang
+| Jianjun Hu
 | Stuart Mentzer
 | Joshua New
 | Baptiste Ravache
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -54,7 +53,7 @@ Milestones
 Lab call
 --------
 
-xxx
+To be discussed next call.
 
 Modelon
 -------
@@ -69,7 +68,7 @@ No discussion.
 FMI-QSS
 -------
 
-No discussion.
+Stuart to work on Python binding until OCT is fixed.
 
 
 EnergyPlus-Modelica coupling
@@ -83,6 +82,7 @@ Next, work on
 
   * Spawn FMUs are not yet self contained, https://github.com/lbl-srg/modelica-buildings/issues/2054
     Should spawn.exe call be replaced by a call to a library function, with spawn.exe a wrapper for debugging?
+    Michael to write up a specification for the implementation.
   * Buildings library to report last E+ fatal error, https://github.com/lbl-srg/modelica-buildings/issues/2521
   * [For FY21, Q2] Kyle to fix schedule: https://github.com/lbl-srg/modelica-buildings/issues/2000
       (Kyle either fixes it, or proposes new wording for https://lbl-srg.github.io/soep/softwareArchitecture.html#sending-input-to-energyplus)
@@ -102,10 +102,11 @@ None.
 New action items
 ================
 
-None.
+Michael to write a specification for how to invoke spawn executable that allows multiple Modelica Buildings Libraries
+and associated Spawn versions.
 
 Previous action items
 =====================
 
-Michael to set up a planning call with OpenStudio team to better understand integration.
+Michael to set up a planning call with OpenStudio team to better understand integration. - Done.
 
