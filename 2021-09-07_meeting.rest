@@ -59,18 +59,26 @@ To be discussed next call.
 Modelon
 -------
 
-No discussion.
+Protection mechanism to be reviewed until end of September.
+
+Modelon needs example models that are not in Buildings but uses Buildings and should work.
+To be shared with Christian and Hakan.
+
 
 Compiler integration
 --------------------
 
-No discussion.
+See tickets submitted today.
 
 FMI-QSS
 -------
 
 Python binding.
+Stuart working on it, going fine.
+Also works on regression testing.
+
 QSS event handling.
+Update to event handling shared with Modelon for feedback.
 
 
 EnergyPlus-Modelica coupling
@@ -95,6 +103,17 @@ Next, work on
   * Remove warnings issued by EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/2220
   * Support negative start time in EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/1938
 
+Plan for Spawn 0.x release by end of September, with Buildings Library 8.0.1 release
+(that includes bug fix for QLat_flow as in https://github.com/lbl-srg/modelica-buildings/issues/2602).
+
+Modelica Workshop at Modelica Conference
+----------------------------------------
+
+1st block is Modelica IMPACT training.
+2nd block is Buildings Library training.
+
+Cloud registration will be through Modelon.
+Hubertus to ping Lena about registration process.
 
 Other items
 -----------
@@ -104,11 +123,13 @@ None.
 New action items
 ================
 
-Michael to write a specification for how to invoke spawn executable that allows multiple Modelica Buildings Libraries
-and associated Spawn versions.
-Posted at https://lbl-srg.github.io/soep/softwareArchitecture.html#distribution-of-spawn-and-the-modelica-buildings-library.
+Coordinate Modelica Buildings Library tutorial at Modelica Conference.
+
+Prepare upcoming release of Spawn and Buildings 8.0.1.
 
 Previous action items
 =====================
 
-Michael to set up a planning call with OpenStudio team to better understand integration. - Done.
+Michael to write a specification for how to invoke spawn executable that allows multiple Modelica Buildings Libraries
+and associated Spawn versions.
+Posted at https://lbl-srg.github.io/soep/softwareArchitecture.html#distribution-of-spawn-and-the-modelica-buildings-library. - Done.
