@@ -33,14 +33,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Sen Huang
-| Jianjun Hu
 | Stuart Mentzer
 | Joshua New
 | Baptiste Ravache
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -50,32 +48,44 @@ Milestones
 ----------
 
 | LBL AOP 9/30: Modelica Buildings Library release
-| NREL AOP 9/30: Software release including doc that defines how to conduct a Spawn simulation
 
 Lab call
 --------
 
-xxx
+Not out yet.
 
 Modelon
 -------
 
-xxx
+Michael to work on license protection test case.
+
+Agnes to start on QSS additions to OCT.
+
+Next OCT expected to ship MSL 3.2.3 and 4.0.0.
 
 Compiler integration
 --------------------
 
-xxx
+For next subcontract, Kyle likes to be able to use a public API.
 
 FMI-QSS
 -------
 
-xxx
+Stuart set up framework to emit PyFMI-style results.
+Next is to add .mat output format.
+
+Primary focus shifts to QSS correctness and performance.
+All demo models work fine, next is to better understand what causes the issues in the models
+from the Buildings library (related to events and sensitivity to derivatives).
+
+Use .mat files for QSS results. See also https://github.com/modelica-3rdparty/ExternData for drivers
+to read and write files.
+
+For current NREL subcontract, move PyFMI wrapper to next year in order to prioritize the QSS performance.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
-
-xxx
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
@@ -100,7 +110,7 @@ Plan for Spawn 0.x release by end of September, with Buildings Library 8.0.1 rel
 Modelica Workshop at Modelica Conference
 ----------------------------------------
 
-xxx
+Videos are going to be posted soon.
 
 Other items
 -----------
@@ -110,7 +120,11 @@ None.
 New action items
 ================
 
-xxx
+Kyle to make modifications to NREL subcontract.
+
+Michael to integrate new Spawn binaries.
+
+Michael to set up test cases for OCT protection mechanism.
 
 Previous action items
 =====================
