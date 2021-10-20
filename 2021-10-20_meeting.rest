@@ -35,6 +35,7 @@ Participants
 
 | Kyle Benne
 | Sen Huang
+| Hakan Lyngsjo
 | Stuart Mentzer
 | Joshua New
 | Baptiste Ravache
@@ -49,25 +50,25 @@ Milestones
 
 | LBL AOP 9/30: Modelica Buildings Library release
 
-Lab call
---------
+AOP
+---
 
-xxx
+Not clear about timeline, AOPs may be due Nov. 15.
 
 Modelon
 -------
 
-xxx
+Test cases for license protection have been shared.
 
 Compiler integration
 --------------------
 
-xxx
+Next is to execute plan to externalize binaries.
 
 FMI-QSS
 -------
 
-xxx
+Making progress on OCT extensions specification for event handling.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -101,15 +102,17 @@ None.
 New action items
 ================
 
-Kyle to make modifications to NREL subcontract.
-
-Michael to integrate new Spawn binaries.
-
-Michael to post videos of Modelica Conference training.
-
-Michael to set up test cases for OCT protection mechanism.
+Michael to look at unit tests for exposing people heat gain that should immediately cause latent heat gain.
 
 Previous action items
 =====================
 
-Prepare upcoming release of Spawn and Buildings 8.0.1.
+Kyle to make modifications to NREL subcontract. Started.
+
+Michael to integrate new Spawn binaries. In progress (CI testing stalled).
+
+Michael to post videos of Modelica Conference training. Done.
+
+Michael to set up test cases for OCT protection mechanism. Shared with Hakan.
+
+Prepare upcoming release of Spawn and Buildings 8.0.1. In progress.
