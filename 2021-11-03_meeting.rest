@@ -33,9 +33,7 @@ Participants
 
 | Kyle Benne
 | Sen Huang
-| Hakan Lyngsjo
 | Stuart Mentzer
-| Joshua New
 | Baptiste Ravache
 | Hubertus Tummescheit
 | Michael Wetter
@@ -52,17 +50,21 @@ Milestones
 Modelon
 -------
 
-xxx
+NREL sub modifications are now signed.
+
+Next release should have MSL 4.0 included, and improved diagnostics API.
 
 Compiler integration
 --------------------
 
-xxx
+Proceeding with current API.
+
 
 FMI-QSS
 -------
 
-xxx
+Next update from OCT is critical for QSS testing. Expected around Nov. 15.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -96,13 +98,13 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
 
-Kyle to make modifications to NREL subcontract. Started.
+Kyle to make modifications to NREL subcontract. Sub should be at Modelon.
 
-Michael to integrate new Spawn binaries. In progress (CI testing stalled).
+Michael to integrate new Spawn binaries. Done.
 
 Prepare upcoming release of Spawn and Buildings 8.0.1. In progress.
