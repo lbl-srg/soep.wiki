@@ -33,9 +33,8 @@ Participants
 
 | Kyle Benne
 | Sen Huang
-| Stuart Mentzer
+| Hakan Lyngsjo
 | Baptiste Ravache
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -50,22 +49,31 @@ Milestones
 Modelon
 -------
 
-xxx
+New OCT has been shared.
+Stuart is testing it.
+
+Michael to test new OCT release, and see if it works for MSL 4.0 (may need some setting).
+
+Michael to look into license protection.
+
+Michael to look into OCT compliance.
 
 Compiler integration
 --------------------
 
-xxx
+No specific update discussed.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on integration of new OCT dependency declaration.
 
 EnergyPlus-Modelica coupling
 ----------------------------
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
+
+Kyle works on clean up as most code is now on one branch.
 
 Next, work on
 
@@ -83,7 +91,6 @@ Next, work on
   * Support negative start time in EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/1938
 
 Plan for Spawn 0.x release by end of September, with Buildings Library 8.0.1 release
-(that includes bug fix for QLat_flow as in https://github.com/lbl-srg/modelica-buildings/issues/2602).
 
 
 Other items
@@ -94,11 +101,14 @@ None.
 New action items
 ================
 
-None.
+Michael to test new OCT release, and see if it works for MSL 4.0 (may need some setting).
+
+Michael to look into license protection.
+
+Michael to look into OCT compliance.
+
 
 Previous action items
 =====================
-
-Kyle to make modifications to NREL subcontract. Sub should be at Modelon.
 
 Prepare upcoming release of Spawn and Buildings 8.0.1. In progress.
