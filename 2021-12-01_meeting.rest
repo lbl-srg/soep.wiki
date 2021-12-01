@@ -31,12 +31,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Sen Huang
+| Stuart Mentzer
 | Hakan Lyngsjo
-| Baptiste Ravache
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -51,24 +50,30 @@ Milestones
 Modelon
 -------
 
-xxx
+OS X protection to be expected to be finished by end of 2021.
 
 Compiler integration
 --------------------
 
 Does Spawn distributable need Python 3.6 or 3.9?
+Kyle does not rely on either.
+Michael to tell when 3.6 is no longer needed, in the meantime, Modelon to provide 3.6 and 3.9 builts.
 
 FMI-QSS
 -------
 
-xxx
+New dependency information allows for change in decoupling if when-block is between dependency.
 
 EnergyPlus-Modelica coupling
 ----------------------------
 
+Buildings 9 release target for January or February, with EnergyPlus 9.6 and Spawn 0.3.x on Ubuntu 18.04.
+
 Search for spawn executable on SPAWNPATH and PATH (https://github.com/lbl-srg/modelica-buildings/pull/2765)
 is on master, but not on `maint_8.0.x`. Correct? (This would require some changes for 8.0.x C code to keep
-API backward compatible.)
+API backward compatible.) -- Yes, correct.
+
+Kyle to add a flag to spawn to emit EnergyPlus version.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
@@ -100,14 +105,15 @@ None.
 New action items
 ================
 
-Michael to test new OCT release, and see if it works for MSL 4.0 (may need some setting).
+Stuart to reach out to Michael about new dependency handling in QSS.
+
+Previous action items
+=====================
+
+Michael to test new OCT release, and see if it works for MSL 4.0 (may need some setting). - Done.
 
 Michael to look into license protection.
 
 Michael to look into OCT compliance.
 
-
-Previous action items
-=====================
-
-Prepare upcoming release of Spawn and Buildings 8.0.1. In progress.
+Prepare upcoming release of Spawn and Buildings 7.0.1 and 8.0.1. In progress.
