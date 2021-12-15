@@ -32,13 +32,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Sen Huang
 | Stuart Mentzer
 | Hakan Lyngsjo
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -47,23 +44,26 @@ Minutes
 Milestones
 ----------
 
-| LBL AOP 9/30: Modelica Buildings Library release
+| LBL AOP 9/30: Modelica Buildings Library release - Done.
 
 
 Modelon
 -------
 
-xxx
+Shared new OCT to be tested.
+Works on license protection.
+Will look at new models that fail (due to pump) in January.
 
 Compiler integration
 --------------------
 
-xxx
+No activity, will be picked up in January again.
 
 FMI-QSS
 -------
 
-xxx
+Works on stiffness detection for users; in the future this may
+allow switching some variables automatically to LIQSS.
 
 Modelica Buildings Library
 --------------------------
@@ -75,7 +75,7 @@ Update to Dymola 2022x.
 EnergyPlus-Modelica coupling
 ----------------------------
 
-Buildings 9 release target for January or February, with EnergyPlus 9.6 and Spawn 0.3.x on Ubuntu 18.04.
+Buildings 9 release target for January or February, with EnergyPlus 9.6 and Spawn 0.3.x on Ubuntu 20.04.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
@@ -94,8 +94,6 @@ Next, work on
   * Remove warnings issued by EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/2220
   * Support negative start time in EnergyPlus, https://github.com/lbl-srg/modelica-buildings/issues/1938
 
-Plan for Spawn 0.x release by end of September, with Buildings Library 8.0.1 release
-
 
 Other items
 -----------
@@ -105,17 +103,13 @@ None.
 New action items
 ================
 
-Stuart to reach out to Michael about new dependency handling in QSS.
+None.
 
 Previous action items
 =====================
 
 Kyle to add flag that emits E+ version.
 
-Michael to test new OCT release, and see if it works for MSL 4.0 (may need some setting). - Done.
-
-Michael to look into license protection.
-
 Michael to look into OCT compliance.
 
-Prepare upcoming release of Spawn and Buildings 7.0.1 and 8.0.1. In progress.
+Prepare upcoming release of Spawn and Buildings 7.0.1 and 8.1.0. Done.
