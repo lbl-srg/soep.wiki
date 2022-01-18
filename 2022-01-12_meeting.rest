@@ -50,22 +50,26 @@ Milestones
 Modelon
 -------
 
-xxx
+Michael to post new test results that use MSL 4.0.0.
 
 Compiler integration
 --------------------
 
-xxx
+Try to sign off on license agreement this month.
+URBANopt could then also use OPTIMICA rather than JModelica.
 
 FMI-QSS
 -------
 
-xxx
+Should have revised branch next week with the new dependency information.
+Phase a) won't have short-circuiting, and afterwards short-circuiting will be added
+to test effect.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Updated master to MSL 4.
+Will rename ThermalZones.EnergyPlus package to have version number of E+.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -79,7 +83,7 @@ Zone,
 ```
 Sen reports validation that indicate a problem with this construct.
 ("convection load we got from the ThermalZoneAdapter only returns the load for one single floor instead of that for the 10 floors")
-
+Sen to enter an issue in the Buildings library github site.
 
 Buildings 9 release target for January or February, with EnergyPlus 9.6 and Spawn 0.3.x on Ubuntu 20.04.
 
