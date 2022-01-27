@@ -33,9 +33,8 @@ Participants
 ============
 
 | Kyle Benne
-| Sen Huang
 | Stuart Mentzer
-| Hakan Lyngsjo
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -50,22 +49,25 @@ Milestones
 Modelon
 -------
 
-xxx
+OCT license development in discussion.
+Ratio check may include Modelica.Blocks.
+
+LBL and NREL fine with OCT on Python 3.9.
 
 Compiler integration
 --------------------
 
-xxx
+Kyle has been refining it.
 
 FMI-QSS
 -------
 
-xxx
+Refactored QSS for the new specification of the short-circuiting.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Enabled OpenModelica CI tests.
 
 Will rename ThermalZones.EnergyPlus package to have version number of E+.
 
@@ -105,5 +107,3 @@ Previous action items
 Kyle to add flag that emits E+ version.
 
 Michael to look into OCT compliance.
-
-Michael to post new test results that use MSL 4.0.0.
