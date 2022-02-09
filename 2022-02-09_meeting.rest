@@ -37,6 +37,8 @@ Participants
 | Kyle Benne
 | Stuart Mentzer
 | Hubertus Tummescheit
+| Sen Huang
+| Baptiste Ravache
 | Michael Wetter
 
 Minutes
@@ -45,22 +47,24 @@ Minutes
 Modelon
 -------
 
-xxx
+Next week new Impact version, then share with Baptiste.
+Will have git integration.
 
 Compiler integration
 --------------------
 
-xxx
+Updated to latest Optimica and Buildings library versions.
+Works on licensing terms between NREL/Modelon, close to finished.
 
 FMI-QSS
 -------
 
-xxx
+No activities.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Working on closing PR.
 
 EnergyPlus-Modelica coupling
 ----------------------------
