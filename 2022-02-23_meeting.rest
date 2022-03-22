@@ -34,8 +34,6 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
 | Stuart Mentzer
 | Hubertus Tummescheit
@@ -59,7 +57,8 @@ xxx
 Compiler integration
 --------------------
 
-xxx
+Kyle works with Modelon on library check.
+Christian is back now.
 
 FMI-QSS
 -------
@@ -108,4 +107,3 @@ Michael to add EnergyPlus version to Modelica package name, https://github.com/l
 
 Kyle to add flag that emits E+ version.
 
-Michael to look into OCT compliance.
