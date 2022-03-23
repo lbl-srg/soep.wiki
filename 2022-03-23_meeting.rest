@@ -34,10 +34,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Kyle Benne
 | Stuart Mentzer
+| Hakan Lyngsjo
 | Hubertus Tummescheit
 | Sen Huang
 | Baptiste Ravache
@@ -49,27 +47,30 @@ Minutes
 Lab call
 --------
 
-xxx
+Submitted.
 
 Modelon
 -------
 
-xxx
+Sen to request license file for OPTIMICA.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+Works on discretization of non-states, such as sin(time).
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Discussed challenge problems, https://ibpsa.github.io/modelica-challenge-problems/
+
+Baptiste could get access to notebook of IMPACT for debugging problems.
+Hubertus to talk to Nadin and connect to Baptiste.
 
 EnergyPlus-Modelica coupling
 ----------------------------
