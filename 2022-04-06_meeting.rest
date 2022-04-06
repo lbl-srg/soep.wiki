@@ -34,11 +34,7 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
-| Stuart Mentzer
-| Hakan Lyngsjo
-| Hubertus Tummescheit
+| Kyle Benne
 | Sen Huang
 | Baptiste Ravache
 | Michael Wetter
@@ -50,22 +46,23 @@ Minutes
 Modelon
 -------
 
-xxx
+Close to finalize new subcontract.
 
 Compiler integration
 --------------------
 
-xxx
+Most details worked out, including getting hash code of Buildings library.
 
 FMI-QSS
 -------
 
-xxx
+No update.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Testing Dymola 2023 beta3.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -92,4 +89,3 @@ Previous action items
 Michael to add EnergyPlus version to Modelica package name, https://github.com/lbl-srg/modelica-buildings/issues/2851
 
 Kyle to add flag that emits E+ version.
-
