@@ -34,9 +34,8 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
 | Sen Huang
-| Baptiste Ravache
+| Stuart Mentzer
 | Michael Wetter
 
 Minutes
@@ -46,22 +45,27 @@ Minutes
 Modelon
 -------
 
-xxx
+No update, on vacation.
 
 Compiler integration
 --------------------
 
-xxx
+No update, on vacation.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on new OCT release testing for QSS.
+Works on avoiding propagation of chances through discrete variables.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Testing new OCT version.
+
+Working on mover update.
+
+Sen works on auto tuning PID controller.
 
 
 EnergyPlus-Modelica coupling
