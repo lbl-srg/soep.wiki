@@ -34,9 +34,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Sen Huang
-| Stuart Mentzer
+| Kyle Benne
+| Hakan Lyngsjo
 | Michael Wetter
 
 Minutes
@@ -46,17 +46,18 @@ Minutes
 Modelon
 -------
 
-xxx
+License purchase is moving on.
+
 
 Compiler integration
 --------------------
 
-xxx
+Integration ongoing, nothing to coordinate right now.
 
 FMI-QSS
 -------
 
-xxx
+No update, separate meeting tomorrow.
 
 Modelica Buildings Library
 --------------------------
@@ -66,6 +67,8 @@ Testing new OCT version.
 Working on mover update.
 
 Sen works on auto tuning PID controller.
+
+Michael on state selection.
 
 
 EnergyPlus-Modelica coupling
@@ -90,4 +93,4 @@ None.
 Previous action items
 =====================
 
-Kyle to add flag that emits E+ version.
+Kyle to add flag that emits E+ version. [Should be done, to be tested.]
