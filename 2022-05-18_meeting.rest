@@ -34,10 +34,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Sen Huang
 | Kyle Benne
 | Hakan Lyngsjo
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -47,23 +47,23 @@ Minutes
 Modelon
 -------
 
-xxx
+No pending issues.
 
 
 Compiler integration
 --------------------
 
-xxx
+Ongoing re license purchase.
 
 FMI-QSS
 -------
 
-xxx
+Stuart working on it. High priority issues of OCT are resolved.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Prepare 9.0 release.
 
 
 EnergyPlus-Modelica coupling
@@ -89,4 +89,4 @@ None.
 Previous action items
 =====================
 
-None.
+Work on closing issues related to Buildings Library 9.0 milestone.
