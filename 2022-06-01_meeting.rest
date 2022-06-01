@@ -34,11 +34,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Sen Huang
 | Kyle Benne
 | Hakan Lyngsjo
 | Hubertus Tummescheit
+| Stuart Mentzer
 | Michael Wetter
 
 Minutes
@@ -48,23 +48,26 @@ Minutes
 Modelon
 -------
 
-xxx
+Subcontract issuing still in development at NREL.
 
 
 Compiler integration
 --------------------
 
-xxx
+No update, pending on above license purchasing.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on short-cutting for discrete variables, and updates to Buildings Library 9.0.
+
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Versions 8.1.3 and 9.0.0 are released.
+
+Michael works on state selection.
 
 
 EnergyPlus-Modelica coupling
