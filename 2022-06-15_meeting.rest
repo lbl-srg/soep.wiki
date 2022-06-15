@@ -34,11 +34,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Sen Huang
 | Kyle Benne
-| Hakan Lyngsjo
-| Hubertus Tummescheit
 | Stuart Mentzer
 | Michael Wetter
 
@@ -49,24 +46,26 @@ Minutes
 Modelon
 -------
 
-xxx
+Kyle will build CentOS builds as CentOS is usually used to host impact.
 
 
 Compiler integration
 --------------------
 
-xxx
+Nothing to discuss.
 
 FMI-QSS
 -------
 
-xxx
+Stuart run models on new built.
+Models with directional derivatives seem to run correctly now.
+Integrates Buildings library version 9.
 
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Usual development ongoing.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -79,6 +78,7 @@ Other items
 -----------
 
 Next meeting during vacation time?
+Cancel meetings during vacation.
 
 New action items
 ================
