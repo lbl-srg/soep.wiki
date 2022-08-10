@@ -22,7 +22,6 @@ Agenda
 ------
 
 #. Previous action items
-#. Lab call
 #. Modelon
 #. Compiler integration
 #. Stuart: FMI-QSS
@@ -34,10 +33,10 @@ Agenda
 Participants
 ============
 
-*To be updated*
-| Sen Huang
 | Kyle Benne
+| Hakan Lyngsjo
 | Stuart Mentzer
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -47,23 +46,29 @@ Minutes
 Modelon
 -------
 
-xxx
+Kyle made Spawn built for Impact (CentOS).
+Work ongoing to put fully into CI.
 
+CentOS needs a different E+ binary.
+Not clear if fmilib and compiled C code from Buildings Library work on CentOS and Ubuntu.
+
+Modelon review meeting will bevirtual, not as a trip to Sweden
+in December.
 
 Compiler integration
 --------------------
 
-xxx
+Jason Turner works on Windows distributable of Spawn.
 
 FMI-QSS
 -------
 
-xxx
+Expect new version of QSS in next 10 days.
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Usual development ongoing.
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -72,11 +77,13 @@ Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+
 
 Next, work on https://github.com/lbl-srg/modelica-buildings/projects/2
 
+OS compatibility matrix is at
+https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Matrix
+
 Other items
 -----------
 
-xxx
-
+None.
 
 New action items
 ================
