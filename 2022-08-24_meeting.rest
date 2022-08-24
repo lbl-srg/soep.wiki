@@ -33,10 +33,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
 | Hakan Lyngsjo
-| Stuart Mentzer
 | Hubertus Tummescheit
 | Michael Wetter
 
@@ -47,22 +45,27 @@ Minutes
 Modelon
 -------
 
-xxx
+Hakan to check if Christian can join next week to give
+half-year update.
+
+Otherwise no update, work proceeding on QSS.
 
 Compiler integration
 --------------------
 
-xxx
+Work ongoing for Windows support.
 
 FMI-QSS
 -------
 
-xxx
+Stuart working on numerical experiments.
+
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Focus on fan/pump model.
+PNNL working on fan coil model.
 
 EnergyPlus-Modelica coupling
 ----------------------------
