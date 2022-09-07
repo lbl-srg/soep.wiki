@@ -34,10 +34,8 @@ Agenda
 Participants
 ============
 
-*To be updated*
 | Kyle Benne
 | Hakan Lyngsjo
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -46,28 +44,34 @@ Minutes
 Next FY planning
 ----------------
 
-xxx
+Apply even reduction compared to 3 year proposal.
 
 Modelon
 -------
 
-xxx
+Plan on finishing ratio check.
 
 Compiler integration
 --------------------
 
-xxx
+See above.
+Works on cross OS built setup.
 
 FMI-QSS
 -------
 
-xxx
+Stuart working on numerical results, expects results later this week.
 
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+PNNL is finishing up the zone forced air units (i.e., fan coil unit).
+
+LBNL working Guideline 36 and on CDL revisions.
+
+For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
+For FY24, consider adding sizing information and send back to Modelica as parameters.
 
 EnergyPlus-Modelica coupling
 ----------------------------
