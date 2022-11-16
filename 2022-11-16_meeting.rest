@@ -33,9 +33,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Hakan Lyngsjo
 | Michael Wetter
 
 Minutes
@@ -45,23 +43,28 @@ Minutes
 Modelon
 -------
 
-xxx
+Check-in tomorrow about QSS.
 
 Compiler integration
 --------------------
 
-xxx
+Works on OpenModelica and Optimica integration.
+
+For OpenModelica environment variables, see
+https://github.com/lbl-srg/BuildingsPy/blob/master/buildingspy/development/openmodelica_run.template
+for what is used in the library CI testing.
 
 FMI-QSS
 -------
 
-xxx
+Check-in tomorrow about QSS.
 
 
 Modelica Buildings Library
 --------------------------
 
 Buildings Library 9.1 release (with G36 sequence), freeze date Nov. 30.
+Work focuses on testing and revising other models not related to EnergyPlus coupling.
 
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
@@ -81,7 +84,7 @@ https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Mat
 Other items
 -----------
 
-xxx
+None.
 
 New action items
 ================
