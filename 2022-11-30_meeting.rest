@@ -35,6 +35,8 @@ Participants
 ============
 
 | Kyle Benne
+| Yan Chen
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -43,30 +45,32 @@ Minutes
 Spawn journal paper
 -------------------
 
-xxx
+Write about examples that come with Buildings library so users can follow them.
 
-
+Maybe thermostat model.
 
 Modelon
 -------
 
-xxx
+Subcontract is in process.
+SVG file rendering is now supported.
 
 Compiler integration
 --------------------
 
-xxx
+Discussed last time.
 
 FMI-QSS
 -------
 
-xxx
+Stuart should soon have larger examples running.
 
 
 Modelica Buildings Library
 --------------------------
 
 Buildings Library 9.1 release (with G36 sequence), freeze date Nov. 30.
+https://github.com/lbl-srg/modelica-buildings/milestone/21
 
 
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
