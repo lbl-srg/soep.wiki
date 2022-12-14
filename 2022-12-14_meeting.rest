@@ -34,11 +34,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Yan Chen
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -47,22 +43,22 @@ Minutes
 Spawn journal paper
 -------------------
 
-xxx
+Plan to have solid draft by end of year.
 
 Modelon
 -------
 
-xxx
+NREL worked on subcontract, no issues.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+No discussion.
 
 
 Modelica Buildings Library
