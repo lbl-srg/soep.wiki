@@ -34,7 +34,10 @@ Agenda
 Participants
 ============
 
-| xxx
+| Kyle Benne
+| Hubertus Tummescheit
+| Sen Huang
+| Yan Cheng
 
 Minutes
 =======
@@ -42,23 +45,23 @@ Minutes
 Spawn journal paper
 -------------------
 
-Plan to have solid draft by end of year.
+Plan to have solid draft by end of February.
 Will do last edits and one more editorial revision.
 
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+No discussion.
 
 
 Modelica Buildings Library
@@ -67,7 +70,11 @@ Modelica Buildings Library
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
 
-PNNL keeps working on system model with Sen.
+PNNL and ORNL keeps working on system model with Sen.
+Presented slides with current systems being modeled.
+PNNL presented slides for room level AC units,
+ORNL presented slides for auto-tuning. Make sure low priority of damper is taken into account in controller.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
