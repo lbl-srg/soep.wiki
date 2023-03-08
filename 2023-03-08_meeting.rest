@@ -35,10 +35,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Kyle Benne
-| Hubertus Tummescheit
+| Stuart Mentzer
 | Sen Huang
 | Yan Cheng
 
@@ -48,7 +46,7 @@ Minutes
 DOE Peer Review
 ---------------
 
-xxx
+Michael to upload draft slides and assign section.
 
 Spawn journal paper
 -------------------
@@ -69,11 +67,18 @@ No discussion.
 FMI-QSS
 -------
 
-No discussion.
+Stuart working on relaxation schemes, has good progress for 1st derivative scaling.
 
 
 Modelica Buildings Library
 --------------------------
+
+Mainly small feature additions and work on controls.
+
+Karthik to share slides about heat pump modeling. Heat pump systems should be ready for LBL review by end of month.
+
+Sen addressed comments for auto-tuning, should be ready for review by Jianjun.
+Then starts working on energy recovery unit.
 
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
