@@ -35,11 +35,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
 | Stuart Mentzer
 | Sen Huang
-| Yan Cheng
 
 Minutes
 =======
@@ -47,10 +45,13 @@ Minutes
 DOE Peer Review
 ---------------
 
-xxx
+Slides shared with DOE.
+Michael to start on poster in the next days.
 
 Spawn journal paper
 -------------------
+
+Kyle to update the examples.
 
 Plan to have solid draft by end of February.
 Will do last edits and one more editorial revision.
@@ -58,21 +59,29 @@ Will do last edits and one more editorial revision.
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+Worked on outputs for the various variables, and on graph visualization.
+Updated to OCT 1.40 and FMIL 2.4.1.
+
+Michael to look into an example with ConservationEquation.mo to get derivative sensitivity.
 
 
 Modelica Buildings Library
 --------------------------
+
+Sen follows with Jianjun. Jianjun to review https://github.com/lbl-srg/modelica-buildings/pull/2957
+
+Antoine added to master Buildings.Fluid.HydronicConfigurations with hydronic configurations for all common systems.
+To be used in system modeling.
 
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
