@@ -36,7 +36,6 @@ Participants
 ============
 
 | Kyle Benne
-| Stuart Mentzer
 | Sen Huang
 
 Minutes
@@ -45,7 +44,7 @@ Minutes
 DOE Peer Review
 ---------------
 
-xxx
+Done.
 
 Spawn journal paper
 -------------------
@@ -55,17 +54,17 @@ Submitted.
 Modelon
 -------
 
-xxx
+No discussion other than QSS below.
 
 Compiler integration
 --------------------
 
-xxx
+Kyle to pick up OpenModelica integration.
 
 FMI-QSS
 -------
 
-xxx
+Stuart works on addressing oscillatory behavior of strongly coupled states.
 
 Modelica Buildings Library
 --------------------------
