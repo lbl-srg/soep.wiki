@@ -34,9 +34,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Sen Huang
+| Stuart Mentzer
+| Michael Wetter
 
 Minutes
 =======
@@ -49,17 +49,22 @@ Submitted.
 Modelon
 -------
 
-xxx.
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx.
+Kyle works on OpenModelica integration.
+Need to make sure if translation/simulation fails, all artifacts for reproducing
+in native tool are created.
 
 FMI-QSS
 -------
 
-xxx.
+Stuart works on detection of oscillatory behavior and uses it for relaxation as needed.
+Then wraps up QSS2 integration.
+
+Next integrates the above approach to LIQSS.
 
 Modelica Buildings Library
 --------------------------
