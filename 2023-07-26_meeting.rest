@@ -35,9 +35,9 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Hubertus Tummescheit
+| Karthik Devaprasad
+| Sen Huang
 | Michael Wetter
 
 Minutes
@@ -46,7 +46,8 @@ Minutes
 AOP alignment
 -------------
 
-xxx
+Michael to check with Amir if "Posted specification for coupling Modelica CFD with E+ envelope." (and CFD implementation)
+can be removed to make room for other work such as workflows and semantic interoperability.
 
 Spawn journal paper
 -------------------
@@ -56,22 +57,23 @@ Submitted.
 OpenStudio integration
 ----------------------
 
-xxx
+Had initial meetings about design.
 
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+New API (https://github.com/lbl-srg/modelica-buildings/issues/3466) looks good.
+May want to expose FMU type (ME/CS) and version.
 
 FMI-QSS
 -------
 
-xxxx
+Work on oscillatory behavior and on QSS3.
 
 Modelica Buildings Library
 --------------------------
@@ -104,7 +106,9 @@ None.
 New action items
 ================
 
-None.
+Michael to check with Amir if "Posted specification for coupling Modelica CFD with E+ envelope." (and CFD implementation)
+can be removed to make room for other work such as workflows and semantic interoperability.
+
 
 Previous action items
 =====================
