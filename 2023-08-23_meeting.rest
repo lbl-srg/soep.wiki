@@ -37,6 +37,7 @@ Participants
 
 | Kyle Benne
 | Karthik Devaprasad
+| Yan Chen
 | Sen Huang
 | Michael Wetter
 
@@ -47,7 +48,7 @@ AOP alignment
 -------------
 
 Michael to check with Amir if "Posted specification for coupling Modelica CFD with E+ envelope." (and CFD implementation)
-can be removed to make room for other work such as workflows and semantic interoperability.
+can be removed to make room for other work such as workflows and semantic interoperability. -- Amir is fine with this.
 
 Spawn journal paper
 -------------------
@@ -57,16 +58,17 @@ Last revisions.
 OpenStudio integration
 ----------------------
 
-xxx
+Discussions are ongoing for designing integration.
 
 Modelon
 -------
 
-xxx
+No discussion, work on QSS API ongoing.
 
 Compiler integration
 --------------------
-xxx
+
+Work ongoing, aims for Linux prototype for end of FY.
 
 FMI-QSS
 -------
@@ -83,11 +85,15 @@ Code freeze August 31, 2023.
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
 
+Karthik works on templates and will reach out to Antoine for zonal HVAC system.
+
+Sen works with Jianjun on finishing auto-tuning, and works on heat recovery wheel.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
 
-Update to EnergyPlus 23.1.0
+Update to EnergyPlus 23.1.0, after 10.0.0 release and fixes of some spawn issues below.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
@@ -105,7 +111,7 @@ New action items
 ================
 
 Michael to check with Amir if "Posted specification for coupling Modelica CFD with E+ envelope." (and CFD implementation)
-can be removed to make room for other work such as workflows and semantic interoperability.
+can be removed to make room for other work such as workflows and semantic interoperability. -- Amir is fine with removing this.
 
 
 Previous action items
