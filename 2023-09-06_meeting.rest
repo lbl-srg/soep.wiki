@@ -35,10 +35,9 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
 | Karthik Devaprasad
-| Yan Chen
 | Sen Huang
+| Stuart Mentzer
 | Michael Wetter
 
 Minutes
@@ -47,7 +46,7 @@ Minutes
 AOP alignment
 -------------
 
-xxx
+Coordination ongoing between PNNL and ORNL.
 
 Spawn journal paper
 -------------------
@@ -62,17 +61,21 @@ Discussions are ongoing for designing integration.
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
 Aims for Linux prototype for end of FY.
 
+No discussion.
+
 FMI-QSS
 -------
 
 Work on oscillatory behavior and on QSS3.
+Updated code with the differences variances, including numerical vs analytical derivatives.
+Works on relaxation for QSS2.
 
 Modelica Buildings Library
 --------------------------
@@ -81,10 +84,14 @@ Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
 Buildings 9.1.1 and 10.0.0, and BuildingsPy 5.0.0 have been released.
 
+
 For end of FY23, release Spawn with only interaction being to actuators, schedules, output variables, and keep EnergyPlus HVAC system.
 For FY24, consider adding sizing information and send back to Modelica as parameters.
 
 Karthik works on templates and will reach out to Antoine for zonal HVAC system.
+Meeting to coordinate on heat pump templating with PNNL and Antoine is set up.
+
+Sen presented draft equations for air filter model.
 
 Sen works with Jianjun on finishing auto-tuning, and works on heat recovery wheel.
 
