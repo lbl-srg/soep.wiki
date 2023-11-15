@@ -35,11 +35,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Karthik Devaprasad
 | Sen Huang
 | Stuart Mentzer
+| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -48,43 +47,48 @@ Minutes
 AOP alignment
 -------------
 
-xxx
+LBNL: By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
 
+LBNL: By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus.
+NREL: 6/21/24: release auto-sizing.
+
+LBNL: By 9/30/24, demonstrated OpenStudio workflow from Spawn.
 
 OpenStudio integration
 ----------------------
 
-xxx
+Kyle to restart meeting series.
 
 Modelon
 -------
 
-xxx
+Move towards Ubuntu, exact flavor TBD regarding hardening the kernel.
 
 Compiler integration
 --------------------
 
-xxx
+Works on OpenModelica integration this quarter.
 
 FMI-QSS
 -------
 
-xxx
+Works on relaxation implementation for next couple of weeks, and afterwards writes up SOW for next phase.
+
 
 Modelica Buildings Library
 --------------------------
 
 Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
-By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
-
-By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus
-
-By 9/30/24, demonstrated OpenStudio workflow from Spawn.
-
 Karthik works on templates and will reach out to Antoine for zonal HVAC system.
 
 Sen works with Jianjun on finishing auto-tuning, and works on heat recovery wheel and on air filter.
+
+Autotuning: Discussed with Jianjun and will work on finishing it.
+
+Heat recovery wheel: Sen will create PR in next few days.
+
+Air filter: Sen will send slide with model description and validation.
 
 
 EnergyPlus-Modelica coupling
@@ -107,7 +111,7 @@ None.
 New action items
 ================
 
-xxx
+Kyle to restart meeting series for OpenStudio.
 
 Previous action items
 =====================
