@@ -47,12 +47,11 @@ Minutes
 AOP alignment
 -------------
 
-LBNL: By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
-
-LBNL: By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus.
-NREL: 6/21/24: release auto-sizing.
-
-LBNL: By 9/30/24, demonstrated OpenStudio workflow from Spawn.
+| NREL: By 12/15/23, published release that includes OpenModelica support.
+| LBNL: By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
+| LBNL: By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus.
+| NREL: By 6/28/24, published release that includes auto-sizing.
+| LBNL: By 9/30/24, demonstrated OpenStudio workflow from Spawn.
 
 OpenStudio integration
 ----------------------
