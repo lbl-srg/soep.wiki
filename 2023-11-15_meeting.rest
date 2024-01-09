@@ -48,7 +48,11 @@ Minutes
 AOP alignment
 -------------
 
-xxx
+LBNL: By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
+
+LBNL: By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus
+
+LBNL: By 9/30/24, demonstrated OpenStudio workflow from Spawn.
 
 
 OpenStudio integration
@@ -75,12 +79,6 @@ Modelica Buildings Library
 --------------------------
 
 Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
-
-By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
-
-By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus
-
-By 9/30/24, demonstrated OpenStudio workflow from Spawn.
 
 Karthik works on templates and will reach out to Antoine for zonal HVAC system.
 
