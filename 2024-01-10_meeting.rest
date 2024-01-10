@@ -35,12 +35,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
+| Kyle Benne
 | Karthik Devaprasad
 | Sen Huang
 | Stuart Mentzer
-| Hubertus Tummescheit
 | Michael Wetter
 
 Minutes
@@ -58,33 +56,49 @@ AOP alignment
 OpenStudio integration
 ----------------------
 
-xxx
+Kyle to restart series of meeting in February (not President's week).
 
 Modelon
 -------
 
-xxx
+Working on QSS integration with Stuart.
 
 Compiler integration
 --------------------
 
-xxx
+Kyle release version with OpenModelica compiler integration.
+
+Would be important to add solver options to API.
 
 FMI-QSS
 -------
 
-xxx
+Working on setting up benchark suite. High priority for next 3 months.
 
 
 Modelica Buildings Library
 --------------------------
 
-Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
-xxx
+Karthik added feedback from Antoine on hydronic configurations.
+
+Antoine made staging branch for interfaces that are being used for HP plants.
+
+Karthik looks into operation mode control and switching mode control (cooling, heating, heat recovery, storage).
+
+Karthik will look into new HP model from RWTH Aachen.
+
+Sen submitted PR for heat recovery wheel and works now on sensible wheel.
+
+For this quarter, ORNL will also develop a desiccant dehumidifier.
+
+Auto-tuning PID is in review by Jianjun.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
+
+Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
 Update to EnergyPlus 23.1.0, after 10.0.0 release and fixes of some spawn issues below.
 
@@ -95,6 +109,9 @@ Next, work on https://github.com/lbl-srg/modelica-buildings/projects/2
 OS compatibility matrix is at
 https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Matrix
 
+
+Kyle to work on the Spawn issues.
+
 Other items
 -----------
 
@@ -103,7 +120,7 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
