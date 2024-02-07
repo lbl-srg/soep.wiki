@@ -37,7 +37,6 @@ Participants
 
 | Kyle Benne
 | Karthik Devaprasad
-| Sen Huang
 | Stuart Mentzer
 | Michael Wetter
 
@@ -56,30 +55,32 @@ AOP alignment
 OpenStudio integration
 ----------------------
 
-xxx
+Meeting series scheduled.
 
 Modelon
 -------
 
-xxx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 
 FMI-QSS
 -------
 
-xxx
+Working in benchmark problems.
 
 
 Modelica Buildings Library
 --------------------------
 
+Various issues fixed.
 
-xxx
+Heat pump plant design under discussion, need to internally review and verify with MEP.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------
@@ -98,6 +99,13 @@ https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Mat
 
 Kyle to work on the Spawn issues.
 
+Negative start time, start day of the week, and initialization for non-zero start time
+are handled as one fix as they are somewhat related.
+
+What if startTime is changed programmatically?
+EnergyPlus start time corresponds to Jan 1, e.g., Modelica time 0.
+For users, RunPeriod user entries of original idf file are ignored.
+
 Other items
 -----------
 
@@ -111,4 +119,4 @@ None.
 Previous action items
 =====================
 
-Kyle to restart meeting series for OpenStudio.
+None.

@@ -73,7 +73,7 @@ Would be important to add solver options to API.
 FMI-QSS
 -------
 
-Working on setting up benchark suite. High priority for next 3 months.
+Working on setting up benchmark suite. High priority for next 3 months.
 
 
 Modelica Buildings Library
