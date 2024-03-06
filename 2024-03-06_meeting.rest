@@ -55,29 +55,34 @@ AOP alignment
 OpenStudio integration
 ----------------------
 
-xxx
+Coordination call scheduled.
 
 Modelon
 -------
 
-xxx
+Michael testing latest OCT.
 
 Compiler integration
 --------------------
 
-xxx
-
+No work lately.
 
 FMI-QSS
 -------
 
-xxx
+Stuart working on setting up benchmarking.
 
 
 Modelica Buildings Library
 --------------------------
 
-xxx
+Backlog on fixing various issue.
+
+See https://github.com/ibpsa/modelica-ibpsa/pull/1628 for heat pump EER vs COP.
+
+PNNL has milestones for end of FY for heat pump water heater.
+
+ORNL has dehumidifier as deliverable end of this month. Sen to send slides.
 
 
 EnergyPlus-Modelica coupling
@@ -85,7 +90,10 @@ EnergyPlus-Modelica coupling
 
 Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
-Update to EnergyPlus 23.1.0, after 10.0.0 release and fixes of some spawn issues below.
+Update to EnergyPlus 24.1.0, after 10.0.0 release and fixes of some spawn issues below.
+
+Michael blocked March 26 to prepare release 9.x and 10.x (backward compatible changes).
+Target for backward compatible E+ changes is Wed 3/13, Michael to test 3/14.
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
 
