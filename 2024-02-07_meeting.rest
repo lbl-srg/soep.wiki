@@ -35,9 +35,8 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
 | Karthik Devaprasad
-| Stuart Mentzer
+| Xing Liu
 | Michael Wetter
 
 Minutes
@@ -71,7 +70,7 @@ No discussion.
 FMI-QSS
 -------
 
-Working in benchmark problems.
+No discussion.
 
 
 Modelica Buildings Library
@@ -79,7 +78,14 @@ Modelica Buildings Library
 
 Various issues fixed.
 
-Heat pump plant design under discussion, need to internally review and verify with MEP.
+Working on library release.
+
+PNNL presented implementation of heat pump water heater. High level items to consider
+
+- can number of nodes in tank be reduced
+- check what data record can be defaulted so that only published data need to be used to configure model
+- check if COP and EIR curves can be automatically converted (perhaps via the polynominal support points) to allow the same data as is used in EnergyPlus
+- make graphic bigger to avoid less crowded diagram
 
 
 EnergyPlus-Modelica coupling
