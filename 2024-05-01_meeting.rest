@@ -37,7 +37,6 @@ Participants
 
 | Kyle Benne
 | Karthik Devaprasad
-| Stuart Mentzer
 | Michael Wetter
 
 Minutes
@@ -46,8 +45,6 @@ Minutes
 AOP alignment
 -------------
 
-| LBNL: By 3/31/24, spec and proof of concept for semantic model to CDL export via templates.
-| LBNL: By 3/30/24, released Modelica Buildings Library with templates for heat pump plants.
 | LBNL: By 6/30/24, released Modelica Buildings Library that gets autosizing data from EnergyPlus.
 | NREL: By 6/28/24, published release that includes auto-sizing.
 | LBNL: By 9/30/24, demonstrated OpenStudio workflow from Spawn.
@@ -60,12 +57,12 @@ Coordination call scheduled.
 Modelon
 -------
 
-xxx
+No discussion, had separate call on Monday.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
@@ -79,8 +76,9 @@ Modelica Buildings Library
 Backlog on fixing various issue.
 
 PNNL has milestones for end of FY for heat pump water heater.
+Karthik works on slides to discuss HP curve determination.
 
-ORNL has dehumidifier as deliverable end of this month. Sen to send slides.
+ORNL has dehumidifier as deliverable end of this month. Sen sent slides.
 
 
 EnergyPlus-Modelica coupling
@@ -98,7 +96,7 @@ OS compatibility matrix is at
 https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Matrix
 
 
-Kyle to work on the Spawn issues.
+Kyle to work on the Spawn issues. Worked on tests and needs to wrap up distribution.
 
 Negative start time, start day of the week, and initialization for non-zero start time
 are handled as one fix as they are somewhat related.
@@ -106,6 +104,17 @@ are handled as one fix as they are somewhat related.
 What if startTime is changed programmatically?
 EnergyPlus start time corresponds to Jan 1, e.g., Modelica time 0.
 For users, RunPeriod user entries of original idf file are ignored.
+
+Sizing
+......
+
+Need peak zone loads, and for systems, the coinciding loads. This would require sending to EnergyPlus a string that shows to what system the zone belongs to.
+Needs design work.
+Sizing data must be parameters, following the same patter as is used for the zone volume.
+
+Todo:
+
+- Michael to design required data and write json snippet.
 
 Other items
 -----------
@@ -115,7 +124,7 @@ None.
 New action items
 ================
 
-None.
+Design auto-sizing integration.
 
 Previous action items
 =====================
