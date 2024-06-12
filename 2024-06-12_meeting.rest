@@ -35,7 +35,11 @@ Agenda
 Participants
 ============
 
-| xxx
+| Kyle Benne
+| Hubertus Tummescheit
+| Sen Huang
+| Karthik Devaprasad
+| Michael Wetter
 
 
 Minutes
@@ -52,29 +56,31 @@ Sizing
 ......
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
-Need to refine
+Need to update specs based on feedback.
+
+Ask to move LBL milestone to allow for setting up examples and do testing.
 
 
 
 OpenStudio integration
 ----------------------
 
-xxx
+No discussion.
 
 Modelon
 -------
 
-xxx
+Updated CI testing for Modelica Buildings Library to OCT 1.51.6.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+Benchmarking is ongoing.
 
 
 Modelica Buildings Library
@@ -117,7 +123,7 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
