@@ -35,9 +35,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
-| Hubertus Tummescheit
+| Hakan Lyngsjo
 | Sen Huang
 | Karthik Devaprasad
 | Michael Wetter
@@ -58,21 +57,33 @@ Sizing
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
+Kyle pushed 24.1.0 to a Buildings Library fork for testing, should be done today,
+and then work again on autosizing.
+
+Sequence
+
+1. 9.6.0
+2. 24.1.0 without auto-sizing (watch changes to CMake list)
+3. 24.1.0 with auto-sizing.
+
 
 OpenStudio integration
 ----------------------
 
-xxx
+Kyle advocates to remove to next fiscal year due to bandwith limitations on OpenStudio this FY.
+Kyle to send email to Amir.
 
 Modelon
 -------
 
-xxx
+Mac support. Kyle suggest to wait with ARM due to funding limitations.
+Kyle to look into how to retire the Mac Mini (Intel architecture).
+Current Intel Mac binaries is that last to be supported.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
@@ -110,7 +121,14 @@ Kyle to work on the Spawn issues. Worked on tests and needs to wrap up distribut
 
 Negative start time, start day of the week, and initialization for non-zero start time
 are handled as one fix as they are somewhat related.
+This should be finished for 9.6.0, Kyle to work on creating binaries, then coding ready for testing.
+Then, first 24.1.0 without auto-sizing, then add autosizing to 24.1.0.
 
+Yan to send update on HP templates and the updates to the control models.
+
+Sen: PR issued for thermal wheel (assigned to Jianjun), the dedicated air system template depends on this.
+Auto-tuning PID updated PR with new changes.
+Air filter PR has been reviewed by Jianjun, next Sen works on improvements (see PR).
 
 Other items
 -----------
