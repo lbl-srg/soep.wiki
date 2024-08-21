@@ -80,6 +80,8 @@ Karthik works on slides to discuss HP curve determination.
 
 ORNL has dehumidifier as deliverable end of this month. Sen sent slides.
 
+Sen works on thermal wheel and will update PR for Buildings library.
+
 
 EnergyPlus-Modelica coupling
 ----------------------------

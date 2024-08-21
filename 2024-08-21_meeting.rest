@@ -69,22 +69,22 @@ Sequence
 OpenStudio integration
 ----------------------
 
-xxx
+To be discussed next time for AOP 25 planning and current milestones.
 
 Modelon
 -------
 
-xxx
+No discussions.
 
 Compiler integration
 --------------------
 
-xxx
+No discussions.
 
 FMI-QSS
 -------
 
-xxx
+Michael to organize separate meeting with Stuart and Modelon.
 
 
 Modelica Buildings Library
@@ -95,7 +95,10 @@ Backlog on fixing various issue.
 PNNL has milestones for end of FY for heat pump water heater.
 Karthik works on slides to discuss HP curve determination.
 
-ORNL has dehumidifier as deliverable end of this month. Sen sent slides.
+ORNL has dehumidifier as deliverable end of this month.
+ORNL works on autotuning PID, waiting for Jianjun's comment.
+Heat exchanger documentation has been updated.
+Work on air filter model is ongoing (to support multiple contaminants).
 
 
 EnergyPlus-Modelica coupling
@@ -113,7 +116,9 @@ OS compatibility matrix is at
 https://github.com/NREL/OpenStudio/wiki/OpenStudio-SDK-Version-Compatibility-Matrix
 
 
-xxx
+Autosizing added variables except for the coincident loads, which is hold up because of
+a refactoring of exchanged variables, and then picked up again, tentatively with a first implementation
+in 2 weeks.
 
 
 Other items
@@ -124,7 +129,7 @@ None.
 New action items
 ================
 
-None.
+Think about priorities for FY25.
 
 Previous action items
 =====================
