@@ -36,7 +36,6 @@ Participants
 ============
 
 | Kyle Benne
-| Hakan Lyngsjo
 | Sen Huang
 | Karthik Devaprasad
 | Michael Wetter
