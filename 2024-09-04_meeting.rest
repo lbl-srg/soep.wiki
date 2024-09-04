@@ -79,6 +79,7 @@ OpenStudio integration
 ----------------------
 
 To be discussed next time for AOP 25 planning and current milestones.
+Discuss with Amir about FY 25 priorities and go/no-go.
 
 Modelon
 -------
@@ -104,7 +105,8 @@ Backlog on fixing various issue.
 New actuator travel time. https://github.com/lbl-srg/modelica-buildings/issues/3965
 
 PNNL has milestones for end of FY for heat pump water heater.
-Karthik works on slides to discuss HP curve determination.
+PNNL to make verification of heat pump water heater.
+
 
 ORNL has dehumidifier as deliverable end of this month.
 ORNL works on autotuning PID, waiting for Jianjun's comment.
