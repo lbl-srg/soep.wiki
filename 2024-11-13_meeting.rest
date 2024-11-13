@@ -37,6 +37,7 @@ Participants
 
 | Kyle Benne
 | Sen Huang
+| Jianjun Hu
 | Karthik Devaprasad
 | Michael Wetter
 
@@ -63,12 +64,27 @@ Sequence
 2. Done: 24.2.0 without auto-sizing (watch changes to CMake list). Make this a priority.
 3. 24.2.0 with auto-sizing.
 
+Current build has most auto-sizing code, but variables are not yet exposed in modelDescription.xml.
+
+Kyle will send a separate build.
+
+Michael to add the following parameters at design conditions.
+
+- wind speed
+- wind direction
+- room temperature set point
+
+The DesignSpecification:OutdoorAir specifies how much outdoor air need to be delivered for each zone and the system.
+
+Michael to look into whether string parameters are supported in FMI.
+
+Update: It is supported through fmi2GetString.
 
 OpenStudio integration
 ----------------------
 
 To be discussed next time for AOP 25 planning and current milestones.
-Discuss with Amir about FY 25 priorities and go/no-go.
+David Goldwasser works with Amir on AOP, high priority for FY25.
 
 Modelon
 -------
@@ -91,6 +107,8 @@ Modelica Buildings Library
 
 Backlog on fixing various issue.
 
+PNNL priority is zone side templates.
+
 PNNL has milestones for end of FY to implement heat pump water heater, mostly using existing classes.
 PNNL to make verification of heat pump water heater.
 PNNL to have internal review next week.
@@ -104,8 +122,6 @@ Dehumidifer depends on thermal wheel, https://github.com/lbl-srg/modelica-buildi
 ORNL works on autotuning PID, waiting for Jianjun's comment,
 https://github.com/lbl-srg/modelica-buildings/pull/2957
 
-
-Heat exchanger documentation has been updated.
 
 Work on air filter model is ongoing (to support multiple contaminants),
 https://github.com/lbl-srg/modelica-buildings/pull/3676
@@ -138,6 +154,8 @@ New action items
 ================
 
 Focus on finishing pending PRs.
+
+Michael to make issue on github to list spawn binary versions (version, hash etc.).
 
 Previous action items
 =====================
