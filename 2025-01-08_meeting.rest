@@ -38,7 +38,6 @@ Participants
 | Kyle Benne
 | Sen Huang
 | Jianjun Hu
-| Karthik Devaprasad
 | Michael Wetter
 
 
@@ -56,6 +55,8 @@ Sizing
 ......
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
+
+Next time, see if `DesignSpecification:OutdoorAir:SpaceList` should cause the idf to be rejected.
 
 Sequence
 
@@ -81,7 +82,7 @@ No discussions.
 FMI-QSS
 -------
 
-xxx
+No update.
 
 
 Modelica Buildings Library
