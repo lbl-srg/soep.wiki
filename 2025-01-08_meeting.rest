@@ -51,6 +51,13 @@ AOP alignment
 | LBNL: 4/30/25, Modelica Buildings Library ready for first OpenStudio workflow from Spawn that includes an auto-sized HVAC system.
 
 
+| NREL: 3/28/2025, Synchronize Spawn with the most current EnergyPlus source code. The latest EnergyPlus code, which is a key Spawn dependency, is committed (https://github.com/NREL/Spawn/tree/develop/energyplus) to the Spawn project, and Spawn code is updated to align. This update will also provide compatibility with Linux systems based on arm64 architecture.
+| NREL: 6/27/2025, Code review with a subset of the EnergyPlus developer team. A new GitHub branch is created to hold changes proposed during the code review. A Pull Request is created to track and discuss these changes. Accepted changes from the branch/PR are merged into the project.
+| NREL: 9/30/2025, Portions of Spawn’s software implementation are migrated to EnergyPlus in the form of a Pull Request. Any code identified during the previous code review that is suitable for incorporation into EnergyPlus itself is made into a branch and associated Pull Request on the EnergyPlus project.
+| NREL: 12/15/2025, Synchronize Spawn with the most current EnergyPlus source code. The latest EnergyPlus code is incorporated into the Spawn GitHub project. This update shall integrate any code “repatriated” to the EnergyPlus project as a result of the previous milestones.
+
+
+
 Sizing
 ......
 
