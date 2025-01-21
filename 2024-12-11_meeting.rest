@@ -64,8 +64,6 @@ Sequence
 2. Done: 24.2.0 without auto-sizing (watch changes to CMake list). Make this a priority.
 3. 24.2.0 with auto-sizing.
 
-xxx
-
 OpenStudio integration
 ----------------------
 
@@ -85,7 +83,7 @@ No discussions.
 FMI-QSS
 -------
 
-xxx
+No update.
 
 
 Modelica Buildings Library
