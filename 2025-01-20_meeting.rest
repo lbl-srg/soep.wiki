@@ -67,22 +67,22 @@ Sequence
 OpenStudio integration
 ----------------------
 
-xxx
+No discussion.
 
 Modelon
 -------
 
-xx
+No discussion.
 
 Compiler integration
 --------------------
 
-xxx
+No discussion.
 
 FMI-QSS
 -------
 
-xxx
+No discussion.
 
 
 Modelica Buildings Library
@@ -131,7 +131,7 @@ None.
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
