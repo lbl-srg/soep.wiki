@@ -25,7 +25,6 @@ Agenda
 #. AOP alignment
 #. OpenStudio integration
 #. Modelon
-#. Compiler integration
 #. Stuart: FMI-QSS
 #. Modelica Buildings Library
 #. Kyle, Michael: EnergyPlus-Modelica coupling.
@@ -60,17 +59,13 @@ Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 OpenStudio integration
 ----------------------
 
-No discussion.
+Ongoing meetings.
 
 Modelon
 -------
 
-No discussion.
+Updated CI testing to 1.55.11 version.
 
-Compiler integration
---------------------
-
-No discussion.
 
 FMI-QSS
 -------
