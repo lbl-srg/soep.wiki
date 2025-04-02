@@ -35,9 +35,7 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
 | Sen Huang
-| Jianjun Hu
 | Michael Wetter
 
 
@@ -59,6 +57,10 @@ Sizing
 ......
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
+
+Kyle works on updating binaries.
+
+Dave will work on Modelica integration of auto-sizing.
 
 
 OpenStudio integration
@@ -88,16 +90,22 @@ PNNL priority is zone side templates.
 PNNL has milestones for end of FY to implement heat pump water heater, mostly using existing classes.
 PNNL to make verification of heat pump water heater.
 
-ORNL has dehumidifier as deliverable end of October,
+ORNL dehumidifer: This will be update after the thermal wheel is done due to dependencies:
 https://github.com/lbl-srg/modelica-buildings/pull/3475
 
 Dehumidifer depends on thermal wheel, https://github.com/lbl-srg/modelica-buildings/pull/3554
+Sen will follow up with Jianjun to see if there are further comments.
 
 Autotuning PID to be reviewed by Michael,
 https://github.com/lbl-srg/modelica-buildings/pull/2957
 
-Work on air filter model is ongoing (to support multiple contaminants),
-https://github.com/lbl-srg/modelica-buildings/pull/3676
+Work on air filter.
+Sen made a new PR with references and updated documentation.
+This is the PR https://github.com/lbl-srg/modelica-buildings/pull/4178
+Jianjun to review this PR.
+PR to master is https://github.com/lbl-srg/modelica-buildings/pull/3676
+
+Current Sen is working on template for DOAS.
 
 
 EnergyPlus-Modelica coupling
