@@ -34,7 +34,9 @@ Agenda
 Participants
 ============
 
+| Kyle Benne
 | Sen Huang
+| Jianjun Hu
 | Michael Wetter
 
 
@@ -56,16 +58,19 @@ Kyle works on updating binaries.
 
 Dave will work on Modelica integration of auto-sizing.
 
+Will require Sizing:Zone input object in idf, and this adds programmatically an ideal air system used for sizing only.
+Kyle to add error message if sizing is required but not idf object is present.
+
 
 OpenStudio integration
 ----------------------
 
-xxx
+No activity, will restart once other items are done.
 
 Modelon
 -------
 
-xxx
+Kick-off meeting for next subcontract scheduled.
 
 
 
