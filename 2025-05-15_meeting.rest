@@ -33,8 +33,6 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
-| David Blum
 | Sen Huang
 | Jianjun Hu
 | Michael Wetter
@@ -51,6 +49,8 @@ AOP alignment
 
 Sizing
 ......
+
+No discussions.
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
@@ -70,7 +70,7 @@ No activity, will restart once other items are done.
 Modelon
 -------
 
-Kick-off meeting for next subcontract scheduled.
+Had kick-off meeting last week.
 
 
 
@@ -84,11 +84,13 @@ PNNL priority is zone side templates.
 PNNL has milestones for end of FY to implement heat pump water heater, mostly using existing classes.
 PNNL to make verification of heat pump water heater.
 
-ORNL dehumidifer: This will be update after the thermal wheel is done due to dependencies:
+ORNL latent wheel: This will be update after the thermal wheel is done due to dependencies:
+
+First Jianjun to finish https://github.com/lbl-srg/modelica-buildings/pull/3554, then
 https://github.com/lbl-srg/modelica-buildings/pull/3475
 
-Dehumidifer depends on thermal wheel, https://github.com/lbl-srg/modelica-buildings/pull/3554
-Sen will follow up with Jianjun to see if there are further comments.
+** These PR are in critical path for ORNL HVAC templates. **
+
 
 Work on air filter.
 Sen made a new PR with references and updated documentation.
