@@ -102,6 +102,9 @@ Current Sen is working on template for DOAS.
 EnergyPlus-Modelica coupling
 ----------------------------
 
+Spawn appears to have too high free floating room temperatures,
+https://github.com/lbl-srg/modelica-buildings/issues/4197
+
 Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
 Issues are at https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3Aspawn
