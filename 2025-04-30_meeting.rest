@@ -34,6 +34,7 @@ Participants
 ============
 
 | Kyle Benne
+| David Blum
 | Sen Huang
 | Jianjun Hu
 | Michael Wetter
