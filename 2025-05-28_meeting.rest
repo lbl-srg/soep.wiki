@@ -34,6 +34,7 @@ Agenda
 Participants
 ============
 
+| Kyle Benne
 | Sen Huang
 | Jianjun Hu
 | Michael Wetter
@@ -57,11 +58,9 @@ AOP alignment
 Sizing
 ------
 
-No discussions.
-
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Kyle works on updating binaries.
+Kyle reproduced problem that Dave saw and is working on an end-to-end test.
 
 Dave will work on Modelica integration of auto-sizing.
 
@@ -95,6 +94,8 @@ ORNL latent wheel: This will be update after the thermal wheel is done due to de
 
 First Jianjun to finish https://github.com/lbl-srg/modelica-buildings/pull/3554, then
 https://github.com/lbl-srg/modelica-buildings/pull/3475
+
+Separate meeting to take place between Sen and Jianjun to work through the pull requests.
 
 ** These PR are in critical path for ORNL HVAC templates. **
 
