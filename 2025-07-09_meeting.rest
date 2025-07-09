@@ -55,6 +55,7 @@ Sizing
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
 Dave works on Modelica integration of auto-sizing.
+Move autosize_HVAC to zone level and set to `true` as default.
 
 Kyle to add test coverage for groups on EnergyPlus side.
 
@@ -92,7 +93,7 @@ Work on air filter.
 Sen made a new PR with references and updated documentation.
 This is the PR https://github.com/lbl-srg/modelica-buildings/pull/4178
 Jianjun to review this PR.
-PR to master is https://github.com/lbl-srg/modelica-buildings/pull/3676
+PR to master is https://github.com/lbl-srg/modelica-buildings/pull/3676 (air filter)
 
 Current Sen is working on template for DOAS.
 
