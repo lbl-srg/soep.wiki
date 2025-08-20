@@ -36,6 +36,7 @@ Participants
 | Kyle Benne
 | David Blum
 | Karthik Devaprasad
+| Jianjun Hu
 | Sen Huang
 | Michael Wetter
 
@@ -54,13 +55,16 @@ Sizing
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Dave works on Modelica integration of auto-sizing.
-Move autosize_HVAC to zone level and set to `true` as default.
+Pending: If Modelica askes for sizing of a zone that has not the sizing information, need to improve logging to user.
+Documentation still needs to be revised.
 
-Kyle to add test coverage for groups on EnergyPlus side.
+Dave: Boolean about sizing is now moved from buildings to zone level. Sizing can be toogled zone by zone, and zone associated to a system.
+Kyle to point Dave to sizing options and then Dave to write selected option to JSON.
 
-Will require Sizing:Zone input object in idf, and this adds programmatically an ideal air system used for sizing only.
-Kyle to add error message if sizing is required but not idf object is present.
+Autosizing requires zones to be assigned to a system.
+System has the flag to autosize or not.
+If a zone is not assigned to a system, it is not autosized.
+
 
 
 OpenStudio integration
