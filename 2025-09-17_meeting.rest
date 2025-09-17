@@ -58,19 +58,13 @@ Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 Pending: If Modelica askes for sizing of a zone that has not the sizing information, need to improve logging to user.
 Documentation still needs to be revised.
 
-Dave: Boolean about sizing is now moved from buildings to zone level. Sizing can be toogled zone by zone, and zone associated to a system.
-Kyle to point Dave to sizing options and then Dave to write selected option to JSON.
-
-Autosizing requires zones to be assigned to a system.
-System has the flag to autosize or not.
-If a zone is not assigned to a system, it is not autosized.
-
-
+Update C code for new json file.
 
 OpenStudio integration
 ----------------------
 
 No discussion.
+Made progress on MVP; discuss in two weeks.
 
 Modelon
 -------
