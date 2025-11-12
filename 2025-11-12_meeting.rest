@@ -33,7 +33,7 @@ Agenda
 Participants
 ============
 
-| Kyle Benne
+| David Blum
 | Karthik Devaprasad
 | Jianjun Hu
 | Sen Huang
@@ -54,18 +54,15 @@ Sizing
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Kyle to work this week on fixing code.
+Need to add output for return temperature, needed to compute heat for outside air.
 
 Pending: If Modelica askes for sizing of a zone that has not the sizing information, need to improve logging to user.
 Documentation still needs to be revised.
 
-Update C code for new json file.
-
 OpenStudio integration
 ----------------------
 
-Made progress on MVP.
-Can add RTU for each zone. Next step would be multi-zone system.
+No discussion.
 
 Modelon
 -------
