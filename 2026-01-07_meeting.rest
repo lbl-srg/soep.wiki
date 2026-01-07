@@ -33,8 +33,9 @@ Agenda
 Participants
 ============
 
+| Yeonjin Bae
 | David Blum
-| Karthik Devaprasad
+| Kyle Benne
 | Jianjun Hu
 | Michael Wetter
 
@@ -56,6 +57,7 @@ Quarterly reporting
 -------------------
 
 Need to assembly FY26 Q1 quarterly report of all labs (new format).
+Add contributions to google doc and google presentation by COB this Monday.
 
 Sizing
 ------
@@ -63,9 +65,10 @@ Sizing
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
 Need to add output for return temperature, needed to compute heat for outside air.
-Kyle will add to EnergyPlus outputs.
+Kyle added code to EnergyPlus.
+Issue: not all zones may have a set point. In that case, inject thermostat and humidistat,
+and log a warning.
 
-Pending: If Modelica asks for sizing of a zone that has not the sizing information, need to improve logging to user.
 Documentation still needs to be revised.
 
 OpenStudio integration
@@ -99,7 +102,7 @@ https://github.com/lbl-srg/modelica-buildings/pull/3755
 
 Finish air filter,
 PR to master is https://github.com/lbl-srg/modelica-buildings/pull/3676 (air filter)
-Next: Michael to review
+Next: Jianjun works on integrating feedbacks.
 
 ORNL is working on template for DOAS.
 Depends on air filter and dx dehumidifier.
