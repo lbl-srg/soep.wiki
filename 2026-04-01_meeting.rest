@@ -33,10 +33,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | David Blum
-| Kyle Benne
 | Jianjun Hu
 | Michael Wetter
 
@@ -57,18 +54,16 @@ FY26 AOPs.
 Quarterly reporting
 -------------------
 
-Need to assembly FY26 Q2 quarterly report of all labs (new format).
+Need to assembly FY26 Q3 quarterly report of all labs (new format).
 Add contributions to google doc and google presentation by COB this Monday.
+Michael to set up later this or early next week.
 
 Sizing
 ------
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Need to add output for return temperature, needed to compute heat for outside air.
-Kyle added code to EnergyPlus.
-Issue: not all zones may have a set point. In that case, inject thermostat and humidistat,
-and log a warning.
+Issue: Latent cooling load is not yet properly reported.
 
 Documentation still needs to be revised.
 
@@ -100,11 +95,6 @@ https://github.com/lbl-srg/modelica-buildings/pull/3475
 
 Finish direct evaporative cooler
 https://github.com/lbl-srg/modelica-buildings/pull/3755
-
-
-Finish air filter,
-PR to master is https://github.com/lbl-srg/modelica-buildings/pull/3676 (air filter)
-Next: Jianjun works on integrating feedbacks.
 
 ORNL is working on template for DOAS.
 Depends on air filter and dx dehumidifier.
