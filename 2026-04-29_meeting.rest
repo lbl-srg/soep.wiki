@@ -23,9 +23,7 @@ Agenda
 ------
 
 #. Previous action items
-#. Quarterly reporting
 #. Auto-sizing
-#. OpenStudio integration
 #. Modelica Buildings Library
 #. Other items
 
@@ -34,6 +32,7 @@ Participants
 ============
 
 | David Blum
+| Kyle Benne
 | Jianjun Hu
 | Michael Wetter
 
@@ -56,26 +55,17 @@ Sizing
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Issue: Latent cooling load is not yet properly reported.
+Issue: Latent cooling load is now properly reported.
 
 Documentation still needs to be revised.
 
-OpenStudio integration
-----------------------
-
-No discussion.
-
-Modelon
--------
-
-No discussion.
 
 Modelica Buildings Library
 --------------------------
 
 Cooling tower model refactoring, and dry cooler model:
 https://github.com/lbl-srg/modelica-buildings/pull/4568
-Jianjun to rewiew.
+Jianjun to review.
 
 Backlog on fixing various issue, focus on
 https://github.com/lbl-srg/modelica-buildings/milestone/30
