@@ -31,7 +31,6 @@ Agenda
 Participants
 ============
 
-| David Blum
 | Kyle Benne
 | Jianjun Hu
 | Michael Wetter
@@ -48,7 +47,7 @@ FY26 AOPs.
 
 
 LBNL: 9/30/26:
-Released Modelica Buildings Library with additional models 
+Released Modelica Buildings Library with additional models
 for high performance heating and cooling plants,
 and with HVAC auto-sizing capability based on automated EnergyPlus load calculation
 
@@ -57,9 +56,10 @@ and with HVAC auto-sizing capability based on automated EnergyPlus load calculat
 Sizing
 ------
 
-Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
+No discussion, as Dave is still working on it.
 
-Issue: Latent cooling load is now properly reported.
+
+Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
 Documentation still needs to be revised.
 
@@ -78,7 +78,7 @@ PNNL priority is zone side templates.
 PNNL has milestones for end of FY to implement heat pump water heater, mostly using existing classes.
 Karthik works on finishing it for the PR.
 
-Finish DX dehumidifier. Karthik and Jianjun to finish.
+Finish DX dehumidifier. Jianjun to update model, see review comments.
 https://github.com/lbl-srg/modelica-buildings/pull/3475
 
 Finish direct evaporative cooler. Karthik to address feedback.
@@ -109,7 +109,7 @@ None.
 New action items
 ================
 
-Focus on release 13 milestone: https://github.com/lbl-srg/modelica-buildings/milestone/30
+Finish the adiabatic cooler model https://github.com/lbl-srg/modelica-buildings/pull/3755
 
 Previous action items
 =====================
