@@ -78,6 +78,8 @@ https://github.com/lbl-srg/modelica-buildings/pull/3696
 Backlog on fixing various issue, focus on
 https://github.com/lbl-srg/modelica-buildings/milestone/30
 
+Block "summary" with main variables.
+
 PNNL priority is zone side templates.
 
 PNNL has milestones for end of FY to implement heat pump water heater, mostly using existing classes.
