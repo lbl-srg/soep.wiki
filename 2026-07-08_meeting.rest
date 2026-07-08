@@ -33,9 +33,7 @@ Agenda
 Participants
 ============
 
-*To be updated*
-
-| Kyle Benne
+| David Blum
 | Jianjun Hu
 | Michael Wetter
 
@@ -58,12 +56,12 @@ and with HVAC auto-sizing capability based on automated EnergyPlus load calculat
 DOE quarterly report
 --------------------
 
-xxx
+Finish contribution by COB this Friday.
 
 Sizing
 ------
 
-No discussion, as Dave is still working on it.
+No discussion, Kyle was not able to join the call.
 
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
@@ -77,7 +75,7 @@ Modelica Buildings Library
 Changes to pressure drop model (now on master):
 https://github.com/lbl-srg/modelica-buildings/pull/4633
 
-Tough coupling, Jianjun to address feedback:
+Tough coupling, Michael to review and merge:
 https://github.com/lbl-srg/modelica-buildings/pull/3696
 
 Backlog on fixing various issue, focus on
@@ -121,7 +119,7 @@ None.
 New action items
 ================
 
-xxx
+
 
 Previous action items
 =====================
