@@ -32,7 +32,7 @@ Agenda
 Participants
 ============
 
-*To be updated*
+| Kyle Benne
 | David Blum
 | Jianjun Hu
 | Michael Wetter
@@ -60,7 +60,11 @@ Sizing
 
 Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
-Documentation still needs to be revised.
+Documentation is updated. Examples are running.
+One item to add is a parameter in Modelica for zone infiltration, as
+currently infiltration is not regarded.
+
+Once that is done, it is close to be wrapped up and merged.
 
 
 Modelica Buildings Library
