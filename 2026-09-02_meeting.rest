@@ -62,11 +62,13 @@ Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
 Documentation is updated. Examples are running.
 
-Change ACH to ACS as input with displayUnit=1/h.
-Propagate media properties to C code.
+Change ACH to ACS as input with displayUnit=1/h is done.
+Propagate media properties to C code is done.
 
 Zone and system multipliers are not supported and trigger an error, see https://github.com/lbl-srg/soep/pull/69/changes
 Support for this should be proposed for the next AOP.
+
+Jianjun to compile and test code on Windows.
 
 Once that is done, it is close to be wrapped up and merged.
 
@@ -120,6 +122,6 @@ New action items
 Previous action items
 =====================
 
-Finish the adiabatic cooler model https://github.com/lbl-srg/modelica-buildings/pull/3755 (Jianjun and Weiping work on a merge with their model)
+Finish the adiabatic cooler model https://github.com/lbl-srg/modelica-buildings/pull/3755 (Jianjun and Weiping work on a merge with their model). This is all new code, so won't need to be in 14.0.0 release
 
 Focus on finishing pending PRs and addressing outstanding tickets.
