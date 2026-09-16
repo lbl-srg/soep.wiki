@@ -62,13 +62,12 @@ Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
 
 Documentation is updated. Examples are running.
 
-Change ACH to ACS as input with displayUnit=1/h is done.
-Propagate media properties to C code is done.
-
 Zone and system multipliers are not supported and trigger an error, see https://github.com/lbl-srg/soep/pull/69/changes
 Support for this should be proposed for the next AOP.
 
-Jianjun to compile and test code on Windows.
+Bug on E+ side remains to be fixed. (Simulation start time affects sizing results.)
+
+Then, Jianjun to compile and test code on Windows.
 
 Once that is done, it is close to be wrapped up and merged.
 
