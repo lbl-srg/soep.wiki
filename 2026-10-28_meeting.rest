@@ -48,13 +48,11 @@ AOP alignment
 
 FY27 AOPs.
 
-
-Sizing
-------
-
-
-Draft specification at https://lbl-srg.github.io/soep/softwareArchitecture.html.
-
+- Regarding EnergyPlus
+  - Update to latest version.
+  - Consider supporting zone multiplier and 'spaces'. OpenStudio uses EnergyPlus 'space'.
+    OpenStudio 4.0 is expected for end of calendar year 2027. Note that 'spaces'
+    can have multiple thermal zones.
 
 Modelica Buildings Library
 --------------------------
