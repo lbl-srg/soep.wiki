@@ -32,7 +32,6 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Kyle Benne
 | David Blum
 | Jianjun Hu
@@ -80,7 +79,7 @@ Depends on air filter and dx dehumidifier.
 EnergyPlus-Modelica coupling
 ----------------------------
 
-Consider WASM version.
+Consider WASM version. Look into it in the next months.
 
 Spawn related PR at https://github.com/lbl-srg/modelica-buildings/projects/2
 
